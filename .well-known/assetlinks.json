@@ -47,5 +47,30 @@
         "1A:9B:FA:43:4B:C0:0F:94:C4:B2:D0:39:86:43:56:41:3A:E7:56:0E:0A:00:43:3D:48:50:32:A8:01:29:77:18"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fciapp.dailyjapanese",
+      "sha256_cert_fingerprints": [
+        "EC:01:FD:04:43:29:A4:98:2C:8F:4F:76:12:FF:D4:3B:18:F4:35:11:FD:16:6A:35:66:BD:F6:A4:0B:C1:39:33",
+        "6A:7E:CB:4D:DE:92:3E:F4:B1:6A:DD:7F:AE:4E:49:FE:9B:14:B6:A8:C8:29:27:6C:71:65:AA:65:DD:85:A6:2C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fciapp.dailychinese",
+      "sha256_cert_fingerprints": [
+        "E2:73:9A:A4:B0:9D:BD:31:B9:6D:86:39:FE:48:36:7C:EE:65:A8:9B:F4:A7:29:DB:7B:76:0E:DA:F8:99:22:F3"
+      ]
+    }
   }
 ]
