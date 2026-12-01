@@ -14,7 +14,13 @@ with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
  for entry in tar:
   if entry.name.split('/')[0] in ('website','scripts','.github','Manual','concepts','backup260814') or entry.name.endswith('.md'):
    continue
-  tar.extract(entry,out,filter='data')
+  if hasattr(tarfile,'data_filter'):
+   tar.extract(entry,out,filter='data')
+  else:
+   # Python < 3.12 (macOS default python3 3.9): no extraction filter, so refuse unsafe paths ourselves.
+   if entry.name.startswith('/') or '..' in Path(entry.name).parts or entry.issym() or entry.islnk():
+    raise SystemExit('Unsafe archive entry: '+entry.name)
+   tar.extract(entry,out)
 for item in (root/'website').iterdir():
  if item.name.endswith('.md'): continue
  target=out/item.name
