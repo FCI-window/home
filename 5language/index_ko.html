@@ -94,6 +94,14 @@
     .app-card .mascot strong { color:var(--dark); }
     .app-card .mascot span { color:var(--muted); font-size:.82rem; }
     .app-card .soon-tag { justify-self:center; }
+    .shot-thumb { justify-self:center; display:grid; gap:6px; justify-items:center; margin-top:6px; padding:0; border:0; background:none; color:var(--dark); font:inherit; font-size:.84rem; font-weight:700; cursor:zoom-in; }
+    .shot-thumb img { display:block; width:96px; height:auto; border:1px solid var(--line); border-radius:12px; box-shadow:0 6px 16px rgba(23,48,90,.12); transition:transform .15s; }
+    .shot-thumb:hover img { transform:translateY(-2px); }
+    .lightbox-nav { position:absolute; top:50%; transform:translateY(-50%); width:46px; height:46px; border:1px solid rgba(255,255,255,.7); border-radius:50%; background:rgba(255,255,255,.94); color:var(--dark); font-size:1.6rem; line-height:1; cursor:pointer; }
+    .lightbox-nav.prev { left:22px; }
+    .lightbox-nav.next { right:22px; }
+    .lightbox-nav[hidden], .lightbox-count[hidden] { display:none; }
+    .lightbox-count { position:absolute; bottom:18px; left:50%; transform:translateX(-50%); padding:4px 12px; border-radius:999px; background:rgba(255,255,255,.94); color:var(--dark); font-size:.88rem; font-weight:700; }
     .soon-tag { display:inline-block; margin-top:4px; padding:4px 10px; border-radius:999px; background:var(--soft); color:var(--dark); font-size:.82rem; font-weight:800; }
     .note-line { margin-top:6px !important; padding:14px 16px; border-left:4px solid var(--primary); background:#edf7f0; color:var(--dark); font-weight:700; }
     .download-panel { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-top:20px; padding:22px 24px; border-radius:16px; background:linear-gradient(135deg,var(--dark),var(--primary)); color:#fff; box-shadow:var(--shadow); }
@@ -119,9 +127,14 @@
       .steps-boxed { grid-template-columns:1fr; }
       .steps-boxed li:nth-child(n) { grid-column:auto; grid-row:auto; }
       .app-card { grid-template-columns:64px 1fr; text-align:left; align-items:center; column-gap:14px; }
-      .lang-badge { grid-row:span 4; margin:0; }
+      .lang-badge { grid-row:span 5; align-self:start; margin:0; }
       .app-card .store-links { justify-content:flex-start; }
       .app-card .soon-tag { justify-self:start; }
+      .shot-thumb { justify-self:start; }
+      .lightbox-nav { top:auto; bottom:14px; transform:none; width:42px; height:42px; }
+      .lightbox-nav.prev { left:14px; }
+      .lightbox-nav.next { right:14px; }
+      .lightbox-count { bottom:22px; }
       .download-panel { padding:18px 16px; gap:12px; }
       .download-panel h2 { font-size:clamp(1rem,4.6vw,1.3rem); }
       .download-panel p { font-size:.86rem; }
@@ -181,7 +194,7 @@
               <p>짧은 동영상 한 편 볼 시간이면 충분합니다.</p>
               <div class="criteria when">
                 <article class="criterion"><h3>아침에</h3><p>오늘의 5문제를 풀어요.</p></article>
-                <article class="criterion"><h3>이동하면서</h3><p>오늘 문제의 문장을 듣고 따라 해요.</p></article>
+                <article class="criterion"><h3>이동하면서</h3><p>오늘 문제의 문장을 들으며 따라 읽어요.</p></article>
                 <article class="criterion"><h3>틈새 시간에</h3><p>새 단어 5개를 외워요.</p></article>
                 <article class="criterion"><h3>저녁에</h3><p>오늘 문제와 단어를 한 번 더 복습해요.</p></article>
               </div>
@@ -222,6 +235,7 @@
                   <p class="level">JLPT N5 · N4 · N3</p>
                   <p class="mascot">마스코트 <strong>요토보 ヨトボ</strong><br><span>読む · 解く · 覚える</span></p>
                   <div class="store-links"><a href="#"><img src="../images/Download_apple.png" alt="5일본어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese" target="_blank" rel="noopener"><img src="../images/Download_google.png" alt="5일본어 Google Play에서 다운로드"></a></div>
+                  <button class="shot-thumb" type="button" data-shots="./images/screens/ja-01.jpg,./images/screens/ja-02.jpg,./images/screens/ja-03.jpg,./images/screens/ja-04.jpg,./images/screens/ja-05.jpg,./images/screens/ja-06.jpg,./images/screens/ja-07.jpg" data-name="5일본어" aria-label="5일본어 앱 화면 7장 크게 보기"><img src="./images/screens/ja-01.jpg" alt="5일본어 앱 화면" loading="lazy"><span>화면 7장 보기</span></button>
                 </article>
                 <article class="app-card">
                   <img class="lang-badge lang-icon" src="./images/5chinese-icon.png" alt="5중국어 앱 아이콘">
@@ -229,6 +243,7 @@
                   <p class="level">HSK 1 · HSK 2 · HSK 3</p>
                   <p class="mascot">마스코트 <strong>두지에지 读解记</strong><br><span>读 · 解 · 记</span></p>
                   <div class="store-links"><a href="#"><img src="../images/Download_apple.png" alt="5중국어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailychinese" target="_blank" rel="noopener"><img src="../images/Download_google.png" alt="5중국어 Google Play에서 다운로드"></a></div>
+                  <button class="shot-thumb" type="button" data-shots="./images/screens/zh-01.jpg,./images/screens/zh-02.jpg,./images/screens/zh-03.jpg,./images/screens/zh-04.jpg,./images/screens/zh-05.jpg,./images/screens/zh-06.jpg,./images/screens/zh-07.jpg" data-name="5중국어" aria-label="5중국어 앱 화면 7장 크게 보기"><img src="./images/screens/zh-01.jpg" alt="5중국어 앱 화면" loading="lazy"><span>화면 7장 보기</span></button>
                 </article>
               </div>
               <p class="note-line">세 마스코트 모두 "읽고, 풀고, 외우기"에서 이름을 따왔어요. 같은 방법, 다른 언어.</p>
@@ -244,9 +259,12 @@
     </main>
     <footer class="footer"><span>© FCI Inc. Factory of Creative Imagination.</span></footer>
   </div>
-  <div class="image-lightbox" id="image-lightbox" hidden role="dialog" aria-modal="true" aria-label="일러스트 크게 보기">
+  <div class="image-lightbox" id="image-lightbox" hidden role="dialog" aria-modal="true" aria-label="크게 보기">
     <button class="lightbox-close" type="button" aria-label="닫기">×</button>
+    <button class="lightbox-nav prev" type="button" aria-label="이전 화면" hidden>‹</button>
     <img class="lightbox-image" alt="">
+    <button class="lightbox-nav next" type="button" aria-label="다음 화면" hidden>›</button>
+    <span class="lightbox-count" hidden></span>
   </div>
   <script>
     document.querySelectorAll('details').forEach((detail) => {
@@ -260,20 +278,58 @@
     });
     const lightbox = document.getElementById('image-lightbox');
     const lightboxImage = lightbox.querySelector('.lightbox-image');
-    const closeLightbox = () => { lightbox.hidden = true; document.body.style.overflow = ''; };
+    const prevButton = lightbox.querySelector('.prev');
+    const nextButton = lightbox.querySelector('.next');
+    const counter = lightbox.querySelector('.lightbox-count');
+    let gallery = [];
+    let galleryName = '';
+    let index = 0;
+    const show = () => {
+      lightboxImage.src = gallery[index];
+      lightboxImage.alt = galleryName + ' 앱 화면 ' + (index + 1);
+      counter.textContent = (index + 1) + ' / ' + gallery.length;
+    };
+    const openLightbox = (src, alt, shots, name) => {
+      gallery = shots || [];
+      galleryName = name || '';
+      const many = gallery.length > 1;
+      prevButton.hidden = nextButton.hidden = counter.hidden = !many;
+      if (many) { index = 0; show(); } else { lightboxImage.src = src; lightboxImage.alt = alt; }
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+      lightbox.querySelector('.lightbox-close').focus();
+    };
+    const step = (delta) => {
+      if (gallery.length < 2) return;
+      index = (index + delta + gallery.length) % gallery.length;
+      show();
+    };
+    const closeLightbox = () => { lightbox.hidden = true; gallery = []; document.body.style.overflow = ''; };
     document.querySelectorAll('.story-image').forEach((image) => {
-      image.addEventListener('click', () => {
-        lightboxImage.src = image.currentSrc || image.src;
-        lightboxImage.alt = image.alt;
-        lightbox.hidden = false;
-        document.body.style.overflow = 'hidden';
-        lightbox.querySelector('.lightbox-close').focus();
-      });
+      image.addEventListener('click', () => openLightbox(image.currentSrc || image.src, image.alt));
     });
+    document.querySelectorAll('.shot-thumb').forEach((button) => {
+      button.addEventListener('click', () => openLightbox('', '', button.dataset.shots.split(','), button.dataset.name));
+    });
+    prevButton.addEventListener('click', (event) => { event.stopPropagation(); step(-1); });
+    nextButton.addEventListener('click', (event) => { event.stopPropagation(); step(1); });
     lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
     lightbox.addEventListener('click', (event) => { if (event.target === lightbox) closeLightbox(); });
     lightboxImage.addEventListener('click', (event) => event.stopPropagation());
-    document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+    let touchX = null;
+    lightbox.addEventListener('touchstart', (event) => { touchX = event.touches[0].clientX; }, { passive: true });
+    lightbox.addEventListener('touchend', (event) => {
+      if (touchX === null) return;
+      const dx = event.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (lightbox.hidden) return;
+      if (event.key === 'Escape') closeLightbox();
+      if (event.key === 'ArrowLeft') step(-1);
+      if (event.key === 'ArrowRight') step(1);
+    });
   </script>
 </body>
 </html>
