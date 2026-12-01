@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DRE&M : 습관을 만드는 작은 기록. 내일의 DREAM을 위한 오늘의 DRE&M. 일기, 독서, 운동, 작은 습관을 함께 기록하고 지속하는 성장 플랫폼입니다.">
-  <meta property="og:title" content="DRE&M : 습관을 만드는 작은 기록">
-  <meta property="og:description" content="내일의 DREAM을 위한 오늘의 DRE&M">
-  <meta property="og:image" content="https://www.fciapp.com/dream/images/DREAM_icon.png">
-  <title>DRE&amp;M：养成习惯的小记录</title>
+  <meta name="description" content="4Habits - DRE&amp;M 习惯记录。日记、阅读、运动、小习惯，四件事放在一起，每样一点点。从每天四格的小小记录开始。">
+  <meta property="og:title" content="4Habits - DRE&amp;M 习惯记录">
+  <meta property="og:description" content="为了明天的 DREAM，今天的 DRE&amp;M">
+  <meta property="og:image" content="https://www.fciapp.com/dream/images/v110-og-zh-CN.png">
+  <title>4Habits - DRE&amp;M 习惯记录 | 四个好习惯的小小记录</title>
   <link rel="shortcut icon" href="images/favicon_FCILOGO_W.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/assets/fci-large-text.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f7f8fb;
@@ -1621,78 +1621,157 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 @media(max-width:820px){.fci-header-inner{height:82px;padding:0 24px;gap:18px}.fci-header img{width:100px}.fci-controls button{padding:8px 10px;font-size:12px}.page{padding:0 24px 20px}.intro{padding:40px 0 35px}.brand-row{gap:16px}.app-icon{width:56px;height:56px}h1{font-size:30px}.hero-copy{font-size:14px}.storyline{padding-top:28px}.storyline summary{padding:22px 0;grid-template-columns:28px minmax(0,1fr) 22px;gap:12px}.storyline summary h2{font-size:17px}.answer{font-size:16px;line-height:1.9}}
 
 .footer-legal{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-left:auto}.footer-legal a{font-size:12px;text-decoration:none}.footer-legal a:hover{text-decoration:underline}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-legal{margin-left:0}}
-.language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}body{word-break:normal}.download-panel p{white-space:normal}</style>
+.language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}
+    /* 1.1.0: 네 가지 습관 */
+    .four-habits-copy { color: #42536a; font-size: 0.98rem; line-height: 1.7; }
+    .four-habits-copy section + section { margin-top: 12px; }
+    .four-habits-copy h3 { margin: 0 0 2px; color: var(--text); font-size: 1rem; line-height: 1.4; }
+    .four-habits-copy p { margin: 0; }
+    .fh-d { color: #0859C9; } .fh-r { color: #A45BA8; } .fh-e { color: #E86A3A; } .fh-m { color: #0F9A99; }
+    .four-squares { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .four-squares .sq { position: relative; overflow: hidden; min-height: 122px; padding: 14px 13px; border-radius: 12px; }
+    .four-squares .sq b { position: absolute; right: -2px; top: -14px; font-size: 4.6rem; font-weight: 800; line-height: 1; opacity: .14; }
+    .four-squares .sq strong { display: block; font-size: 1.15rem; font-weight: 800; }
+    .four-squares .sq span { display: block; margin-top: 8px; color: #5c6178; font-size: .74rem; line-height: 1.45; }
+    .sq-d { background: #DDE8F8; color: #0859C9; } .sq-r { background: #EEE1F4; color: #A45BA8; }
+    .sq-e { background: #FDE0D2; color: #E86A3A; } .sq-m { background: #D5F1EE; color: #0F9A99; }
+    .new-badge { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 5px; background: #FF8050; color: #fff; font-size: .7rem; font-weight: 800; vertical-align: 1px; }
+    .widget-figure { margin: 10px 0 0; width: 100%; }
+    .widget-figure img { width: 100%; display: block; border-radius: 18px; cursor: zoom-in; }
+    .widget-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .78rem; font-weight: 700; }
+    .together-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 220px; justify-self: end; }
+    .together-shots .screen-shot { padding: 6px; }
+    .together-shots .screen-shot img { height: 170px; }
+    @media (max-width: 820px) {
+      .four-squares .sq { min-height: 104px; }
+      .together-shots { width: 220px; justify-self: start; }
+    }
+    .four-squares-shot { border: 0 !important; box-shadow: 0 12px 26px rgba(32,36,56,.10) !important; border-radius: 14px !important; }
+    .manual-panel.with-shots { grid-template-columns: minmax(0, 1fr) 300px; }
+    .store-shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; align-self: start; }
+    .store-shots img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 8px 18px rgba(32,36,56,.08); cursor: zoom-in; }
+    @media (max-width: 820px) {
+      .manual-panel.with-shots { grid-template-columns: 1fr; }
+      .store-shots { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 420px; }
+    }
+    .manual-side { align-self: start; }
+    .fh-line { margin: 0; }
+    .fh-line + .fh-line { margin-top: 10px; }
+    .fh-line strong { color: var(--text); font-weight: 700; }
+    @media (max-width: 640px) { .fh-sep { display: none; } .fh-desc { display: block; } }
+    .story-image-grid .story-image.four-squares-shot { width: auto; height: 200px; justify-self: center; border-radius: 8px !important; }
+    @media (max-width: 640px) { .four-habits-copy { font-size: 0.82rem; line-height: 1.55; } .four-habits-copy .fh-line + .fh-line { margin-top: 8px; } }
+    .manual-copy .merge-lead { margin: 0 0 16px; }
+    .today-figure { margin: 0 0 12px; text-align: center; }
+    .today-figure img { height: 220px; width: auto; max-width: 100%; display: inline-block; border-radius: 12px; box-shadow: 0 10px 22px rgba(32,36,56,.10); cursor: zoom-in; }
+    .today-figure figcaption, .widget-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .78rem; font-weight: 700; text-align: center; }
+    .store-shots + .widget-figure { margin-top: 12px; }
+    @media (max-width: 820px) { .manual-side { max-width: 420px; } }
+
+    /* zh-CN: CJK font and line breaking */
+    html[lang] body { font-family: Arial, "Noto Sans SC", system-ui, sans-serif; word-break: normal; line-break: strict; }
+</style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
-<header class="fci-header"><div class="fci-header-inner"><a href="../index_zh-CN.html" aria-label="FCI 홈페이지"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_zh-CN.html">← 首页</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="큰 글씨">가+</button></div></div></header>
+<header class="fci-header"><div class="fci-header-inner"><a href="../index_zh-CN.html" aria-label="FCI 首页"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_zh-CN.html">← 首页</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="放大文字">가+</button></div></div></header>
   <div class="page">
     <main class="hero">
-      <section class="intro" aria-label="DRE&amp;M介绍">
+      <section class="intro" aria-label="4Habits 简介">
         <div class="brand-row">
-          <img class="app-icon" src="./images/DREAM_icon.png" alt="DRE&amp;M应用图标">
+          <img class="app-icon" src="images/DREAM_icon.png" alt="4Habits 应用图标">
           <div class="brand-title">
-            <span class="kicker">Diary · Reading · Exercise &amp; Micro Habits</span>
-            <h1>DRE&amp;M：<span class="hero-title-tagline">养成习惯的小记录</span></h1>
+            <span class="kicker">DRE&amp;M · Diary · Reading · Exercise &amp; Micro-Habit</span>
+            <h1>4Habits : <span class="hero-title-tagline">四个好习惯的小小记录</span></h1>
           </div>
-          
+
         </div>
-        <p class="hero-copy">为了明天的DREAM，从今天的DRE&amp;M开始</p>
+        <p class="hero-copy">4Habits（DRE&amp;M）是一款把四个习惯装进每天四个格子里的应用。</p>
       </section>
 
-      <section class="storyline" aria-label="DRE&amp;M故事">
-        <p class="section-heading">用6个简短故事，认识DRE&amp;M。</p>
+      <section class="storyline" aria-label="4Habits 的故事">
+                <p class="section-heading">用 6 个小故事认识 4Habits。</p>
 
         <details>
           <summary>
             <span class="number">01</span>
-            <h2>人们所说的“好习惯”，究竟是什么？</h2>
+            <h2>说到“好习惯”，你会想到什么？</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
           <div class="answer-grid">
-            <p class="answer">有人说，充实的人生始于好习惯。<br><br>记录一天的感恩日记、拓宽思维的阅读、唤醒身体的运动，以及生活中的小小日常——这些简单的行动，能不能让我们的每一天变得不一样？</p>
-            <img class="question-illustration zoomable" src="./images/good-habits-question.png" alt="An illustration of someone wondering about good habits, with symbols of journaling, reading, exercise, and small routines">
+            <p class="answer">减肥、每月读一本书、感恩日记、多喝水、早起……<br class="sentence-break">每个人都不一样，<br>但心里总会有那么一个。</p>
+            <img class="question-illustration zoomable" src="./images/good-habits-question.png" alt="一个人在想好习惯，周围是代表日记、阅读、运动和小习惯的插画">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">02</span>
-            <h2>为什么我们总是难以坚持好习惯？</h2>
+            <h2>归纳一下，其实不就是这四种吗？</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="friction-grid">
-            <p class="answer">想养成好习惯，其实并不容易。<br><br>一天、两天没有做到，就很难重新开始。想记录，却觉得过程很复杂；一个人坚持时，动力也很容易慢慢消失。</p>
-            <img class="friction-illustration zoomable" src="./images/habit-friction.png" alt="An illustration of someone overwhelmed by habit-tracking apps and notifications">
+          <div class="answer-grid four-habits-grid">
+            <div class="four-habits-copy">
+              <p class="fh-line"><strong><span class="fh-d">心灵</span> · Diary</strong><span class="fh-sep"> · </span><span class="fh-desc">回顾一天，心里就清爽了。</span></p>
+              <p class="fh-line"><strong><span class="fh-r">大脑</span> · Reading</strong><span class="fh-sep"> · </span><span class="fh-desc">多读一页，视野就宽一点。</span></p>
+              <p class="fh-line"><strong><span class="fh-e">身体</span> · Exercise</strong><span class="fh-sep"> · </span><span class="fh-desc">身体动起来，一天才跟着动起来。</span></p>
+              <p class="fh-line"><strong><span class="fh-m">日常</span> · Micro-Habit</strong><span class="fh-sep"> · </span><span class="fh-desc">大改变，从小习惯开始。</span></p>
+            </div>
+            <img class="question-illustration zoomable" src="./images/dream-story-four.jpg" alt="日记、阅读、运动和小习惯被整理进四个格子，一个人指着它们微笑的插画">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">03</span>
-            <h2>怎样才能坚持下去？</h2>
+            <h2>那么，只有其中一个重要吗？</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="dream-intro">
-            <div class="dream-intro-copy">
-              <p class="answer">如果能把日记、阅读、运动和生活中的小习惯，集中在一个地方，用非常简单的方式记录下来，会怎么样？<br><br>一个人坚持也很好，但如果能建立小组，互相鼓励、一起实践呢？<br><br>最重要的是，即使中断一两天，也能没有负担地重新开始，不是更好吗？</p>
-            </div>
-            <img class="dream-cycle zoomable" src="./images/dream-story-imagination.png" alt="A single thought cloud with journaling, reading, exercise, and checklists, alongside someone who is exhausted from trying alone and someone waking up late">
+          <div class="friction-grid">
+            <p class="answer">其实每一个都重要。<br class="sentence-break">可要四件事都做，<br>就得用四个应用、记四次。<br class="sentence-break">一开始干劲十足，一旦断了一两天，<br>就更难重新开始了。</p>
+            <img class="friction-illustration zoomable" src="./images/habit-friction.png" alt="被一堆习惯记录应用和通知弄得心烦的人物插画">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">04</span>
-            <h2>DRE&amp;M，帮助你坚持下去。</h2>
+            <h2>四件事放在一起，每样一点点</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="sustainability-panel story-image-grid">
-            <p class="sustainability-lead">
-              DRE&amp;M是一款把每天的习惯记录在同一个地方，帮助你持续下去的应用。
-              <span>轻松记录感恩日记、阅读、运动和生活中的小习惯，回顾今天，为明天做好准备。<br><br>还可以创建小组，一起实践，并通过排行榜互相鼓励。即使中断几天也没关系。通过回顾过去7天和30天的记录，随时都可以重新开始。<br><br>回顾过去的记录，也能帮助你制定接下来的计划。<br><br>应用界面和详细内容，请通过下方的App Store或Google Play查看。</span>
-            </p>
-            <div class="sustainability-visuals single-visual" aria-label="DRE&amp;M插图">
-              <img class="story-image zoomable" src="./images/dream-story-reality.png" alt="Four habits connected to DRE&amp;M, with friends supporting one another and starting again today">
+          <div class="manual-panel with-shots">
+            <div class="manual-copy">
+              <p class="merge-lead">一张照片、一页书、一次运动、一次打卡，今天的四格就填满了。<br>断了几天也没关系，从今天的一格重新开始就好。</p>
+              <strong>目标只有一个：<br>“做一点，然后记下来！”</strong>
+              <section>
+                <h3><span class="fh-d">心灵</span> · Diary</h3>
+                <p>一张照片，一句话。在<strong>汇总查看</strong>中，一眼回顾过去的每一天。</p>
+              </section>
+              <section>
+                <h3><span class="fh-r">大脑</span> · Reading</h3>
+                <p>翻开书，哪怕只读一页。有<strong>阅读计时器</strong>陪着你，每本书的进度都会一点点累积。</p>
+              </section>
+              <section>
+                <h3><span class="fh-e">身体</span> · Exercise</h3>
+                <p>你只管运动，<strong>次数靠动作和声音</strong>自动计数。</p>
+              </section>
+              <section>
+                <h3><span class="fh-m">日常</span> · Micro-Habit</h3>
+                <p>给定好的小习惯打个卡。打卡越多，<strong>日历</strong>就越满。</p>
+              </section>
+              <section>
+                <h3>主屏幕小组件</h3>
+                <p>不用打开应用，也能看到今天的四格。</p>
+              </section>
+            </div>
+            <div class="manual-side">
+            <figure class="today-figure"><img class="zoomable" src="./images/v110-four-squares.jpg" alt="分为 Diary、Reading、Exercise、Micro-Habit 四格的今日页面"><figcaption>今天的四格</figcaption></figure>
+            <div class="store-shots" aria-label="4Habits 应用界面">
+              <img class="zoomable" src="./images/v110-store-diary-zh-CN.jpg" alt="心灵 · Diary: 一张照片，一句话，心也清爽了">
+              <img class="zoomable" src="./images/v110-store-reading-zh-CN.jpg" alt="大脑 · Reading: 每天一页，思路更开阔">
+              <img class="zoomable" src="./images/v110-store-exercise-zh-CN.jpg" alt="身体 · Exercise: 每天动一次，身体醒过来">
+              <img class="zoomable" src="./images/v110-store-micro-zh-CN.jpg" alt="日常 · Micro-Habit: 小小习惯，让每天有节奏">
+            </div>
+            <figure class="widget-figure"><img class="zoomable" src="./images/v110-widget41.png" alt="4×1 主屏幕小组件"><figcaption>主屏幕小组件</figcaption></figure>
             </div>
           </div>
         </details>
@@ -1700,35 +1779,34 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
         <details>
           <summary>
             <span class="number">05</span>
-            <h2>今天的小小记录，帮助你走向更好的明天。</h2>
+            <h2>一个人坚持太难？那就一起来吧。</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="together-panel">
-            <div class="together-lead-wrap story-image-grid">
-              <p class="together-lead"><strong>DRE&amp;M不是只为特别的人准备的应用。</strong>每个人都可以按照自己的节奏培养小习惯，简单地记录下来。每天阅读一页，或完成一次小小的实践，都已经足够。<br><br>随着记录不断积累，今天的生活会一点点改变，也会帮助你创造更好的明天。</p>
-              <img class="story-image zoomable" src="./images/dream-story-morning.png" alt="A person smiling and stretching in bed at dawn">
-            </div>
+          <div class="answer-grid">
+            <p class="answer">建一个小组，互相看看记录、彼此加油。<br>还能用最近 7 天、30 天的记录轻松比一比。<br class="sentence-break">还没有小组的话，<br>就去<strong class="dream-word">大家的 DRE&amp;M</strong>看看别人的一天吧。</p>
+            <img class="question-illustration zoomable" src="./images/dream-story-reality.png" alt="朋友们一起运动、互相加油，四个习惯连成一体的画面">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">06</span>
-            <h2>要不要试试DRE&amp;M？</h2>
+            <h2>今天的小小记录，成就明天的你。</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="poster-gallery" aria-label="DRE&amp;M getting started posters">
-            <figure class="promo-image">
-              <img class="zoomable" src="./images/dream-start-100days-zh.png" alt="100天、8个小习惯的开始海报">
-            </figure>
+          <div class="together-panel">
+            <div class="together-lead-wrap story-image-grid">
+              <p class="together-lead"><strong>4Habits 不是只为自律达人准备的应用。</strong><br class="sentence-break">每天四格，汇成一周、一个月，<br>不知不觉就是 100 天。<br class="sentence-break">100 天后的你，<br>会不会和今天的你有点不一样呢？</p>
+              <img class="story-image zoomable" src="./images/dream-story-morning.png" alt="早上在床上醒来，笑着伸懒腰的人">
+            </div>
           </div>
         </details>
 
-        <section class="download-panel" aria-label="下载DRE&amp;M">
-          <div class="download-copy"><h2>养成习惯的小记录</h2><p>为了明天的DREAM，从今天的DRE&amp;M开始</p></div>
+        <section class="download-panel" aria-label="下载 4Habits">
+          <div class="download-copy"><h2>为了明天的 DREAM，今天的 DRE&amp;M</h2><p>每天四格，从小小的记录开始</p></div>
           <div class="store-links">
-            <a href="https://apps.apple.com/app/id6775331954" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="从App Store下载"></a>
-            <a href="https://play.google.com/store/apps/details?id=com.fciapp.dream" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="在Google Play获取"></a>
+            <a href="https://apps.apple.com/app/id6775331954" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="在 App Store 下载"></a>
+            <a href="https://play.google.com/store/apps/details?id=com.fciapp.dream" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="在 Google Play 下载"></a>
           </div>
         </section>
       </section>
@@ -1739,19 +1817,19 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
     <div class="footer-legal"><a href="/documents/DREAM_Privacy_Policy_ZH_CN.html">隐私政策</a><a href="/documents/DREAM_TermsandConditions_ZH_CN.html">使用条款</a></div><button class="footer-language" type="button" aria-label="Select language">Language ⌄</button></footer>
   </div>
 
-  <dialog class="image-modal" aria-label="이미지 크게 보기">
+  <dialog class="image-modal" aria-label="查看大图">
     <div class="modal-inner">
-      <button class="modal-close" type="button" aria-label="닫기">×</button>
-      <button class="modal-nav prev" type="button" aria-label="이전 이미지">‹</button>
+      <button class="modal-close" type="button" aria-label="关闭">×</button>
+      <button class="modal-nav prev" type="button" aria-label="上一张">‹</button>
       <img class="modal-image" src="" alt="">
-      <button class="modal-nav next" type="button" aria-label="다음 이미지">›</button>
+      <button class="modal-nav next" type="button" aria-label="下一张">›</button>
     </div>
   </dialog>
 
   
 
   
-<script src="../assets/large-text.js?v=all-languages2"></script><script>
+<script src="../assets/large-text.js"></script><script>
 (() => {
 const button=document.querySelector('[aria-label="Select language"]');
 const wrapper=document.createElement('div');wrapper.className='language-control';button.before(wrapper);wrapper.append(button);

@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DRE&M : 습관을 만드는 작은 기록. 내일의 DREAM을 위한 오늘의 DRE&M. 일기, 독서, 운동, 작은 습관을 함께 기록하고 지속하는 성장 플랫폼입니다.">
-  <meta property="og:title" content="DRE&M : 습관을 만드는 작은 기록">
-  <meta property="og:description" content="내일의 DREAM을 위한 오늘의 DRE&M">
-  <meta property="og:image" content="https://www.fciapp.com/dream/images/DREAM_icon.png">
-  <title>DRE&amp;M: Pequeños registros, hábitos duraderos</title>
+  <meta name="description" content="4Habits - DRE&amp;M Hábitos. Diario, lectura, ejercicio y pequeños hábitos: los cuatro en un solo lugar, poco a poco. Empieza con cuatro pequeñas casillas al día.">
+  <meta property="og:title" content="4Habits - DRE&amp;M Hábitos">
+  <meta property="og:description" content="Para el DREAM de mañana, el DRE&amp;M de hoy">
+  <meta property="og:image" content="https://www.fciapp.com/dream/images/v110-og-es.png">
+  <title>4Habits - DRE&amp;M Hábitos | Pequeños registros de cuatro buenos hábitos</title>
   <link rel="shortcut icon" href="images/favicon_FCILOGO_W.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/assets/fci-large-text.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1621,78 +1621,154 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 @media(max-width:820px){.fci-header-inner{height:82px;padding:0 24px;gap:18px}.fci-header img{width:100px}.fci-controls button{padding:8px 10px;font-size:12px}.page{padding:0 24px 20px}.intro{padding:40px 0 35px}.brand-row{gap:16px}.app-icon{width:56px;height:56px}h1{font-size:30px}.hero-copy{font-size:14px}.storyline{padding-top:28px}.storyline summary{padding:22px 0;grid-template-columns:28px minmax(0,1fr) 22px;gap:12px}.storyline summary h2{font-size:17px}.answer{font-size:16px;line-height:1.9}}
 
 .footer-legal{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-left:auto}.footer-legal a{font-size:12px;text-decoration:none}.footer-legal a:hover{text-decoration:underline}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-legal{margin-left:0}}
-.language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}body{word-break:normal}.download-panel p{white-space:normal}</style>
+.language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}
+    /* 1.1.0: 네 가지 습관 */
+    .four-habits-copy { color: #42536a; font-size: 0.98rem; line-height: 1.7; }
+    .four-habits-copy section + section { margin-top: 12px; }
+    .four-habits-copy h3 { margin: 0 0 2px; color: var(--text); font-size: 1rem; line-height: 1.4; }
+    .four-habits-copy p { margin: 0; }
+    .fh-d { color: #0859C9; } .fh-r { color: #A45BA8; } .fh-e { color: #E86A3A; } .fh-m { color: #0F9A99; }
+    .four-squares { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .four-squares .sq { position: relative; overflow: hidden; min-height: 122px; padding: 14px 13px; border-radius: 12px; }
+    .four-squares .sq b { position: absolute; right: -2px; top: -14px; font-size: 4.6rem; font-weight: 800; line-height: 1; opacity: .14; }
+    .four-squares .sq strong { display: block; font-size: 1.15rem; font-weight: 800; }
+    .four-squares .sq span { display: block; margin-top: 8px; color: #5c6178; font-size: .74rem; line-height: 1.45; }
+    .sq-d { background: #DDE8F8; color: #0859C9; } .sq-r { background: #EEE1F4; color: #A45BA8; }
+    .sq-e { background: #FDE0D2; color: #E86A3A; } .sq-m { background: #D5F1EE; color: #0F9A99; }
+    .new-badge { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 5px; background: #FF8050; color: #fff; font-size: .7rem; font-weight: 800; vertical-align: 1px; }
+    .widget-figure { margin: 10px 0 0; width: 100%; }
+    .widget-figure img { width: 100%; display: block; border-radius: 18px; cursor: zoom-in; }
+    .widget-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .78rem; font-weight: 700; }
+    .together-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 220px; justify-self: end; }
+    .together-shots .screen-shot { padding: 6px; }
+    .together-shots .screen-shot img { height: 170px; }
+    @media (max-width: 820px) {
+      .four-squares .sq { min-height: 104px; }
+      .together-shots { width: 220px; justify-self: start; }
+    }
+    .four-squares-shot { border: 0 !important; box-shadow: 0 12px 26px rgba(32,36,56,.10) !important; border-radius: 14px !important; }
+    .manual-panel.with-shots { grid-template-columns: minmax(0, 1fr) 300px; }
+    .store-shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; align-self: start; }
+    .store-shots img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 8px 18px rgba(32,36,56,.08); cursor: zoom-in; }
+    @media (max-width: 820px) {
+      .manual-panel.with-shots { grid-template-columns: 1fr; }
+      .store-shots { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 420px; }
+    }
+    .manual-side { align-self: start; }
+    .fh-line { margin: 0; }
+    .fh-line + .fh-line { margin-top: 10px; }
+    .fh-line strong { color: var(--text); font-weight: 700; }
+    @media (max-width: 640px) { .fh-sep { display: none; } .fh-desc { display: block; } }
+    .story-image-grid .story-image.four-squares-shot { width: auto; height: 200px; justify-self: center; border-radius: 8px !important; }
+    @media (max-width: 640px) { .four-habits-copy { font-size: 0.82rem; line-height: 1.55; } .four-habits-copy .fh-line + .fh-line { margin-top: 8px; } }
+    .manual-copy .merge-lead { margin: 0 0 16px; }
+    .today-figure { margin: 0 0 12px; text-align: center; }
+    .today-figure img { height: 220px; width: auto; max-width: 100%; display: inline-block; border-radius: 12px; box-shadow: 0 10px 22px rgba(32,36,56,.10); cursor: zoom-in; }
+    .today-figure figcaption, .widget-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .78rem; font-weight: 700; text-align: center; }
+    .store-shots + .widget-figure { margin-top: 12px; }
+    @media (max-width: 820px) { .manual-side { max-width: 420px; } }
+</style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
-<header class="fci-header"><div class="fci-header-inner"><a href="../index_es.html" aria-label="FCI 홈페이지"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_es.html">← Inicio</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="큰 글씨">가+</button></div></div></header>
+<header class="fci-header"><div class="fci-header-inner"><a href="../index_es.html" aria-label="Página de inicio de FCI"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_es.html">← Inicio</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="Texto más grande">가+</button></div></div></header>
   <div class="page">
     <main class="hero">
-      <section class="intro" aria-label="Acerca de DRE&amp;M">
+      <section class="intro" aria-label="Presentación de 4Habits">
         <div class="brand-row">
-          <img class="app-icon" src="./images/DREAM_icon.png" alt="Icono de la aplicación DRE&amp;M">
+          <img class="app-icon" src="images/DREAM_icon.png" alt="Icono de la app 4Habits">
           <div class="brand-title">
-            <span class="kicker">Diary · Reading · Exercise &amp; Micro Habits</span>
-            <h1>DRE&amp;M : <span class="hero-title-tagline">Pequeños registros, hábitos duraderos</span></h1>
+            <span class="kicker">DRE&amp;M · Diary · Reading · Exercise &amp; Micro-Habit</span>
+            <h1>4Habits : <span class="hero-title-tagline">pequeños registros de cuatro buenos hábitos</span></h1>
           </div>
-          
+
         </div>
-        <p class="hero-copy">El DRE&amp;M de hoy para el DREAM de mañana</p>
+        <p class="hero-copy">4Habits (DRE&amp;M) es una app que reúne cuatro hábitos en cuatro casillas al día.</p>
       </section>
 
-      <section class="storyline" aria-label="La historia de DRE&amp;M">
-        <p class="section-heading">Toca un título para descubrir cada parte de la historia.</p>
+      <section class="storyline" aria-label="La historia de 4Habits">
+                <p class="section-heading">Descubre 4Habits en seis historias breves.</p>
 
         <details>
           <summary>
             <span class="number">01</span>
-            <h2>¿Qué son, en realidad, los «buenos hábitos»?</h2>
+            <h2>Cuando piensas en «buenos hábitos», ¿qué te viene a la mente?</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
           <div class="answer-grid">
-            <p class="answer">A menudo se dice que una vida plena comienza con buenos hábitos.<br><br>Escribir una línea de gratitud, leer una página, mover el cuerpo un poco o seguir una pequeña rutina diaria… ¿podrían estas acciones sencillas transformar nuestros días?</p>
-            <img class="question-illustration zoomable" src="./images/good-habits-question.png" alt="An illustration of someone wondering about good habits, with symbols of journaling, reading, exercise, and small routines">
+            <p class="answer">Perder peso, leer un libro al mes, un diario de gratitud, beber más agua, madrugar…<br class="sentence-break">Cada persona es distinta,<br>pero todos tenemos al menos uno en mente.</p>
+            <img class="question-illustration zoomable" src="./images/good-habits-question.png" alt="Ilustración de una persona pensando en buenos hábitos, con símbolos de diario, lectura, ejercicio y pequeños hábitos">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">02</span>
-            <h2>¿Por qué nos cuesta tanto mantener los buenos hábitos?</h2>
+            <h2>Si los agrupamos, ¿no se reducen a estos cuatro?</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="friction-grid">
-            <p class="answer">La vida se llena de cosas.<br><br>Si dejamos pasar uno o dos días, puede ser difícil volver a empezar. Registrar lo que hacemos puede parecer complicado, y la motivación se desvanece cuando intentamos hacerlo todo a solas.<br><br>El problema no siempre es la fuerza de voluntad. A veces, simplemente necesitamos una forma mejor de continuar.</p>
-            <img class="friction-illustration zoomable" src="./images/habit-friction.png" alt="An illustration of someone overwhelmed by habit-tracking apps and notifications">
+          <div class="answer-grid four-habits-grid">
+            <div class="four-habits-copy">
+              <p class="fh-line"><strong><span class="fh-d">Mente</span> · Diary</strong><span class="fh-sep"> · </span><span class="fh-desc">Repasar tu día te ayuda a poner en orden la mente.</span></p>
+              <p class="fh-line"><strong><span class="fh-r">Cerebro</span> · Reading</strong><span class="fh-sep"> · </span><span class="fh-desc">Cada página amplía un poco tu mundo.</span></p>
+              <p class="fh-line"><strong><span class="fh-e">Cuerpo</span> · Exercise</strong><span class="fh-sep"> · </span><span class="fh-desc">Cuando el cuerpo se mueve, el día se pone en marcha.</span></p>
+              <p class="fh-line"><strong><span class="fh-m">Rutina</span> · Micro-Habit</strong><span class="fh-sep"> · </span><span class="fh-desc">Los grandes cambios empiezan con pequeños hábitos.</span></p>
+            </div>
+            <img class="question-illustration zoomable" src="./images/dream-story-four.jpg" alt="Ilustración de una persona sonriente que señala el diario, la lectura, el ejercicio y los pequeños hábitos ordenados en cuatro casillas">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">03</span>
-            <h2>¿Y si fuera más sencillo y no tuviéramos que hacerlo a solas?</h2>
+            <h2>Entonces, ¿solo importa uno de ellos?</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="dream-intro">
-            <div class="dream-intro-copy">
-              <p class="answer">¿Y si pudiéramos registrar en un solo lugar una nota de diario, una página de lectura, algo de ejercicio y un pequeño hábito diario?<br><br>¿Y si pudiéramos crear grupos, animarnos mutuamente y practicar juntos?<br><br>Y cuando la vida se interponga, ¿y si pudiéramos volver a empezar sin sentirnos culpables?</p>
-            </div>
-            <img class="dream-cycle zoomable" src="./images/dream-story-imagination.png" alt="A single thought cloud with journaling, reading, exercise, and checklists, alongside someone who is exhausted from trying alone and someone waking up late">
+          <div class="friction-grid">
+            <p class="answer">En realidad, todos importan.<br class="sentence-break">Pero si quieres hacer los cuatro,<br>son cuatro apps y cuatro registros.<br class="sentence-break">Empiezas con muchas ganas, fallas un día o dos,<br>y volver a empezar cuesta todavía más.</p>
+            <img class="friction-illustration zoomable" src="./images/habit-friction.png" alt="Ilustración de una persona agobiada por demasiadas apps de hábitos y notificaciones">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">04</span>
-            <h2>DRE&amp;M te ayuda a seguir adelante.</h2>
+            <h2>Los cuatro en un solo lugar, poco a poco</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="sustainability-panel story-image-grid">
-            <p class="sustainability-lead">
-              DRE&amp;M reúne cuatro hábitos cotidianos en un solo lugar: Diario, Lectura, Ejercicio y Microhábitos.
-              <span>Registra una línea, una página, un entrenamiento o una pequeña acción sin presión. Mira lo que has hecho hoy y prepárate para mañana.<br><br>Crea un grupo, anímense mutuamente y mantengan la motivación mediante una competencia sana. ¿Has dejado pasar algunos días? No pasa nada. Revisa tu progreso de los últimos 7 y 30 días y vuelve a empezar cuando estés listo.<br><br>Mirar tus registros también puede ayudarte a planificar tus próximos pasos.<br><br>Para ver las pantallas y los detalles de la aplicación, utiliza los enlaces de App Store o Google Play que aparecen abajo.</span>
-            </p>
-            <div class="sustainability-visuals single-visual" aria-label="Ilustración de DRE&amp;M">
-              <img class="story-image zoomable" src="./images/dream-story-reality.png" alt="Cuatro hábitos conectados con DRE&amp;M, con amigos que se apoyan y vuelven a empezar hoy">
+          <div class="manual-panel with-shots">
+            <div class="manual-copy">
+              <p class="merge-lead">Una foto, una página, un ejercicio y una marca, y las cuatro casillas de hoy quedan completas.<br>¿Te has saltado unos días? No pasa nada. Vuelve a empezar hoy con una casilla.</p>
+              <strong>Solo hay un objetivo:<br>«¡Haz un poco y anótalo!»</strong>
+              <section>
+                <h3><span class="fh-d">Mente</span> · Diary</h3>
+                <p>Una foto y una frase. En la <strong>vista de Diary</strong>, repasa tus días de un vistazo.</p>
+              </section>
+              <section>
+                <h3><span class="fh-r">Cerebro</span> · Reading</h3>
+                <p>Abre el libro, aunque sea por una página. El <strong>temporizador de lectura</strong> te acompaña y el progreso de cada libro se va sumando.</p>
+              </section>
+              <section>
+                <h3><span class="fh-e">Cuerpo</span> · Exercise</h3>
+                <p>Tú solo haz ejercicio. <strong>El movimiento y el sonido cuentan</strong> las repeticiones por ti.</p>
+              </section>
+              <section>
+                <h3><span class="fh-m">Rutina</span> · Micro-Habit</h3>
+                <p>Marca con un toque el pequeño hábito que te has propuesto. Cuanto más marcas, más se llena el <strong>calendario</strong>.</p>
+              </section>
+              <section>
+                <h3>Widget de pantalla de inicio</h3>
+                <p>Mira las cuatro casillas de hoy sin abrir la app.</p>
+              </section>
+            </div>
+            <div class="manual-side">
+            <figure class="today-figure"><img class="zoomable" src="./images/v110-four-squares.jpg" alt="Pantalla de hoy dividida en cuatro casillas: Diary, Reading, Exercise y Micro-Habit"><figcaption>Las cuatro casillas de hoy</figcaption></figure>
+            <div class="store-shots" aria-label="Pantallas de la app 4Habits">
+              <img class="zoomable" src="./images/v110-store-diary-es.jpg" alt="Mente · Diary: Una foto, una frase. Una mente más clara.">
+              <img class="zoomable" src="./images/v110-store-reading-es.jpg" alt="Cerebro · Reading: Una página al día mantiene la mente activa">
+              <img class="zoomable" src="./images/v110-store-exercise-es.jpg" alt="Cuerpo · Exercise: Muévete una vez al día. Despierta tu cuerpo.">
+              <img class="zoomable" src="./images/v110-store-micro-es.jpg" alt="Rutina · Micro-Habit: Pequeños hábitos. Días con ritmo.">
+            </div>
+            <figure class="widget-figure"><img class="zoomable" src="./images/v110-widget41.png" alt="Widget 4×1 de pantalla de inicio"><figcaption>Widget de pantalla de inicio</figcaption></figure>
             </div>
           </div>
         </details>
@@ -1700,34 +1776,33 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
         <details>
           <summary>
             <span class="number">05</span>
-            <h2>Los pequeños registros pueden abrir el camino hacia un mañana mejor.</h2>
+            <h2>¿Cuesta hacerlo solo? Hazlo en compañía.</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="together-panel">
-            <div class="together-lead-wrap story-image-grid">
-              <p class="together-lead"><strong>DRE&amp;M no es solo para quienes ya tienen todo resuelto.</strong> Cualquiera puede avanzar a su propio ritmo y registrar un pequeño hábito de forma sencilla. Una página de lectura o una pequeña acción al día es suficiente.<br><br>Con el tiempo, esos registros pueden cambiar cómo se sienten tus días y ayudarte a avanzar hacia un mañana mejor.</p>
-              <img class="story-image zoomable" src="./images/dream-story-morning.png" alt="Una persona sonríe y se estira en la cama al amanecer">
-            </div>
+          <div class="answer-grid">
+            <p class="answer">Crea un pequeño grupo para ver los registros de los demás y animaros mutuamente.<br>También podéis competir de forma amistosa con los registros de los últimos 7 o 30 días.<br class="sentence-break">¿Aún no tienes grupo?<br>Echa un vistazo al día de otras personas en <strong class="dream-word">DRE&amp;M de todos</strong>.</p>
+            <img class="question-illustration zoomable" src="./images/dream-story-reality.png" alt="Amigos haciendo ejercicio juntos y dándose ánimos, con los cuatro hábitos unidos en uno">
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">06</span>
-            <h2>¿Probamos DRE&amp;M?</h2>
+            <h2>Los pequeños registros de hoy forman a la persona que serás mañana.</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="poster-gallery" aria-label="Póster para empezar con DRE&amp;M">
-            <figure class="promo-image">
-              <img class="zoomable" src="./images/dream-start-100days-es.png" alt="Ocho pequeños hábitos para los próximos 100 días">
-            </figure>
+          <div class="together-panel">
+            <div class="together-lead-wrap story-image-grid">
+              <p class="together-lead"><strong>4Habits no es solo para personas con una fuerza de voluntad de hierro.</strong><br class="sentence-break">Cuatro casillas al día se convierten en una semana, luego en un mes<br>y, casi sin darte cuenta, en 100 días.<br class="sentence-break">Dentro de 100 días,<br>¿no crees que algo habrá cambiado en ti?</p>
+              <img class="story-image zoomable" src="./images/dream-story-morning.png" alt="Una persona que se despierta por la mañana en la cama, sonríe y se estira">
+            </div>
           </div>
         </details>
 
-        <section class="download-panel" aria-label="Descargar DRE&amp;M">
-          <div class="download-copy"><h2>Pequeños registros, hábitos duraderos</h2><p>El DRE&amp;M de hoy para el DREAM de mañana</p></div>
+        <section class="download-panel" aria-label="Descargar 4Habits">
+          <div class="download-copy"><h2>Para el DREAM de mañana, el DRE&amp;M de hoy</h2><p>Cuatro casillas al día, empezando por algo pequeño</p></div>
           <div class="store-links">
-            <a href="https://apps.apple.com/app/id6775331954" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="Descargar desde App Store"></a>
+            <a href="https://apps.apple.com/app/id6775331954" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="Descargar en el App Store"></a>
             <a href="https://play.google.com/store/apps/details?id=com.fciapp.dream" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Disponible en Google Play"></a>
           </div>
         </section>
@@ -1739,19 +1814,19 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
     <div class="footer-legal"><a href="/documents/DREAM_Privacy_Policy_ES.html">Política de privacidad</a><a href="/documents/DREAM_TermsandConditions_ES.html">Términos de uso</a></div><button class="footer-language" type="button" aria-label="Select language">Language ⌄</button></footer>
   </div>
 
-  <dialog class="image-modal" aria-label="이미지 크게 보기">
+  <dialog class="image-modal" aria-label="Ver imagen ampliada">
     <div class="modal-inner">
-      <button class="modal-close" type="button" aria-label="닫기">×</button>
-      <button class="modal-nav prev" type="button" aria-label="이전 이미지">‹</button>
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <button class="modal-nav prev" type="button" aria-label="Imagen anterior">‹</button>
       <img class="modal-image" src="" alt="">
-      <button class="modal-nav next" type="button" aria-label="다음 이미지">›</button>
+      <button class="modal-nav next" type="button" aria-label="Imagen siguiente">›</button>
     </div>
   </dialog>
 
   
 
   
-<script src="../assets/large-text.js?v=all-languages2"></script><script>
+<script src="../assets/large-text.js"></script><script>
 (() => {
 const button=document.querySelector('[aria-label="Select language"]');
 const wrapper=document.createElement('div');wrapper.className='language-control';button.before(wrapper);wrapper.append(button);
