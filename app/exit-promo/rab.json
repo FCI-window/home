@@ -1,4 +1,5 @@
 {
+  "_comment": "Top-level campaign is for app 2.0.5 and older. App 2.0.6+ uses only 'campaigns'.",
   "enabled": true,
   "campaignId": "dream-exit-2026-07",
   "imageUrl": "https://www.fciapp.com/app/exit-promo/dream_promo.png",
@@ -6,5 +7,77 @@
   "startAt": "2026-07-09T00:00:00+09:00",
   "endAt": "2026-12-31T23:59:59+09:00",
   "showEveryExitCount": 2,
-  "hideAfterClick": true
+  "hideAfterClick": true,
+  "showEveryCompleteCount": 4,
+  "campaigns": [
+    {
+      "campaignId": "rohd-2026-12",
+      "linkUrl": "https://www.fciapp.com/rohd",
+      "imageUrls": {
+        "ko": "https://www.fciapp.com/app/exit-promo/rohd_ko.jpg",
+        "en": "https://www.fciapp.com/app/exit-promo/rohd_en.jpg",
+        "ja": "https://www.fciapp.com/app/exit-promo/rohd_ja.jpg",
+        "zh-hans": "https://www.fciapp.com/app/exit-promo/rohd_zh-hans.jpg",
+        "zh-hant": "https://www.fciapp.com/app/exit-promo/rohd_zh-hant.jpg",
+        "es": "https://www.fciapp.com/app/exit-promo/rohd_es.jpg"
+      },
+      "startAt": "2026-12-01T00:00:00+09:00",
+      "endAt": "2027-06-30T23:59:59+09:00",
+      "hideAfterClick": true
+    },
+    {
+      "campaignId": "4habits-2026-12",
+      "linkUrl": "https://www.fciapp.com/dream",
+      "imageUrls": {
+        "ko": "https://www.fciapp.com/app/exit-promo/4habits_ko.jpg",
+        "en": "https://www.fciapp.com/app/exit-promo/4habits_en.jpg",
+        "ja": "https://www.fciapp.com/app/exit-promo/4habits_ja.jpg",
+        "zh-hans": "https://www.fciapp.com/app/exit-promo/4habits_zh-hans.jpg",
+        "zh-hant": "https://www.fciapp.com/app/exit-promo/4habits_zh-hant.jpg",
+        "es": "https://www.fciapp.com/app/exit-promo/4habits_es.jpg"
+      },
+      "startAt": "2026-12-01T00:00:00+09:00",
+      "endAt": "2027-06-30T23:59:59+09:00",
+      "hideAfterClick": true
+    },
+    {
+      "campaignId": "paran-2026-12",
+      "linkUrl": "https://www.fciapp.com/paran",
+      "imageUrls": {
+        "ko": "https://www.fciapp.com/app/exit-promo/paran_ko.jpg"
+      },
+      "countries": [
+        "KR"
+      ],
+      "startAt": "2026-12-01T00:00:00+09:00",
+      "endAt": "2027-06-30T23:59:59+09:00",
+      "hideAfterClick": true
+    },
+    {
+      "campaignId": "5japanese-2026-12",
+      "linkUrl": "https://www.fciapp.com/5language",
+      "imageUrls": {
+        "ko": "https://www.fciapp.com/app/exit-promo/5japanese_ko.jpg"
+      },
+      "countries": [
+        "KR"
+      ],
+      "startAt": "2026-12-01T00:00:00+09:00",
+      "endAt": "2027-06-30T23:59:59+09:00",
+      "hideAfterClick": true
+    },
+    {
+      "campaignId": "5chinese-2026-12",
+      "linkUrl": "https://www.fciapp.com/5language",
+      "imageUrls": {
+        "ko": "https://www.fciapp.com/app/exit-promo/5chinese_ko.jpg"
+      },
+      "countries": [
+        "KR"
+      ],
+      "startAt": "2026-12-01T00:00:00+09:00",
+      "endAt": "2027-06-30T23:59:59+09:00",
+      "hideAfterClick": true
+    }
+  ]
 }
