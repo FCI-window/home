@@ -57,7 +57,8 @@
       "package_name": "com.fciapp.dailyjapanese",
       "sha256_cert_fingerprints": [
         "EC:01:FD:04:43:29:A4:98:2C:8F:4F:76:12:FF:D4:3B:18:F4:35:11:FD:16:6A:35:66:BD:F6:A4:0B:C1:39:33",
-        "6A:7E:CB:4D:DE:92:3E:F4:B1:6A:DD:7F:AE:4E:49:FE:9B:14:B6:A8:C8:29:27:6C:71:65:AA:65:DD:85:A6:2C"
+        "6A:7E:CB:4D:DE:92:3E:F4:B1:6A:DD:7F:AE:4E:49:FE:9B:14:B6:A8:C8:29:27:6C:71:65:AA:65:DD:85:A6:2C",
+        "83:A6:39:5A:44:75:5A:B5:CE:3B:B6:D1:8E:82:C5:44:13:80:8F:8D:3A:02:A4:02:2B:1C:33:08:6B:D8:66:09"
       ]
     }
   },
