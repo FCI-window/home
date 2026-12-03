@@ -7,55 +7,59 @@
   document.write('<meta name="apple-itunes-app" content="app-id=6837183291, app-argument=https://www.fciapp.com/5language/japanese/join/?code=' + JOIN_CODE + '">');
 </script>
 <style>
-  body { font-family: -apple-system, "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: #F5F4ED; color: #3A2F5C; margin: 0; padding: 24px; text-align: center; }
-  main { max-width: 420px; margin: 40px auto; }
-  img { width: 84px; height: 84px; border-radius: 18px; }
+  body { font-family: -apple-system, "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; background: #F5F4ED; color: #3A2F5C; margin: 0; padding: 24px; text-align: center; word-break: keep-all; }
+  main { max-width: 420px; margin: 32px auto; }
+  .logo { width: 84px; height: 84px; border-radius: 18px; }
   h1 { font-size: 24px; margin: 14px 0 6px; }
-  .code { font-size: 38px; font-weight: 800; letter-spacing: 6px; margin: 16px 0; }
+  .code { font-size: 38px; font-weight: 800; letter-spacing: 6px; margin: 14px 0 80px; }
   p { line-height: 1.6; }
   .muted { color: #6E6884; font-size: 14px; }
-  .open { display: block; margin: 20px auto 8px; padding: 15px 20px; border-radius: 14px; background: #3A2F5C; color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; }
-  .stores { display: flex; gap: 10px; justify-content: center; margin-top: 18px; }
-  .stores a { flex: 1; padding: 11px 8px; border-radius: 12px; border: 1px solid #CFCBDD; color: #3A2F5C; font-size: 14px; font-weight: 600; text-decoration: none; background: #fff; }
+  .open { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 0 20px; border-radius: 16px;
+    background: #00A3AF; color: #fff; font-size: 18px; font-weight: 800; text-decoration: none;
+    box-shadow: 0 6px 0 #007C86, 0 10px 18px rgba(0, 163, 175, 0.35); transition: transform .08s, box-shadow .08s; -webkit-tap-highlight-color: transparent; }
+  .open:active { transform: translateY(4px); box-shadow: 0 2px 0 #007C86, 0 4px 8px rgba(0, 163, 175, 0.3); }
+  .open img { width: 30px; height: 30px; border-radius: 8px; background: #fff; }
+  .open .arrow { font-size: 26px; line-height: 1; margin-left: 2px; }
+  .or { margin-top: 26px; font-size: 15px; }
+  .install { margin-top: 28px; color: #8A8499; font-size: 13px; }
+  .install a { color: #6E6884; font-weight: 700; }
   [hidden] { display: none !important; }
 </style></head><body><main>
-<img src="/dailyjapanese/images/yotobo-180.png" alt="">
+<img class="logo" src="/dailyjapanese/images/yotobo-180.png" alt="">
 <h1>5日本語 그룹 참여</h1>
 <div class="code" id="code">······</div>
-<a class="open" id="open" href="#" hidden>5日本語 앱에서 열기</a>
-<p class="muted" id="hint" hidden></p>
-<p>또는 5日本語 앱에서 <b>함께하기</b> → <b>그룹 참여</b>를 누르고 위 코드를 입력하세요.</p>
-<div class="stores">
-  <a id="appstore" href="https://apps.apple.com/kr/app/id6837183291">App Store</a>
-  <a id="play" href="https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese">Google Play</a>
-</div>
-<p class="muted">앱이 없으면 먼저 설치한 뒤, 이 링크를 다시 눌러 주세요.</p>
+<a class="open" id="open" href="#" hidden><img src="/dailyjapanese/images/yotobo-180.png" alt=""><span>5日本語 앱에서 열기</span><span class="arrow">›</span></a>
+<p class="or">또는 5日本語 앱에서 <b>함께하기</b> → <b>그룹 참여</b>를 누르고<br>위 코드를 입력하세요.</p>
+<p class="install">앱이 없나요? <a id="store" href="https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese">Google Play에서 설치</a><br>설치한 뒤 이 링크를 다시 눌러 주세요.</p>
 <script>
   var code = JOIN_CODE;
   document.getElementById('code').textContent = code || '······';
   var ua = navigator.userAgent;
   var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var kakao = /KAKAOTALK/i.test(ua);
   var page = 'https://www.fciapp.com/5language/japanese/join/?code=' + code;
   var play = 'https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese';
-  var open = document.getElementById('open'), hint = document.getElementById('hint');
+  var appStore = 'https://apps.apple.com/kr/app/id6837183291';
+  var open = document.getElementById('open'), store = document.getElementById('store');
   if (android) {
     // Opens the app with the link (also inside KakaoTalk); without the app, Google Play opens instead.
     open.href = 'intent://www.fciapp.com/5language/japanese/join/?code=' + code + '#Intent;scheme=https;package=com.fciapp.dailyjapanese;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
     open.hidden = false;
-    document.getElementById('appstore').hidden = true;
   } else if (ios) {
-    document.getElementById('play').hidden = true;
-    if (kakao) {
-      // KakaoTalk's browser cannot open apps: open this page in Safari, where the banner at the top opens the app.
-      open.textContent = 'Safari에서 열기';
-      open.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(page);
-      open.hidden = false;
-      hint.textContent = 'Safari가 열리면 화면 위쪽 5日本語 배너의 "열기"를 눌러 주세요.';
-    } else {
-      hint.textContent = '화면 위쪽 5日本語 배너의 "열기"를 누르면 앱에서 바로 참여할 수 있어요.';
-    }
-    hint.hidden = false;
+    // The app's own address opens it even inside KakaoTalk; the app reads the code from it (1.0.2 and later).
+    // If nothing opens it (no app), the App Store opens after a moment.
+    store.href = appStore; store.textContent = 'App Store에서 설치';
+    open.href = 'dailyjapanese://join?code=' + code;
+    open.hidden = false;
+    open.addEventListener('click', function () {
+      var timer = setTimeout(function () { location.href = appStore; }, 2500);
+      var cancel = function () { clearTimeout(timer); };
+      window.addEventListener('pagehide', cancel, { once: true });
+      window.addEventListener('blur', cancel, { once: true });
+      document.addEventListener('visibilitychange', function () { if (document.hidden) cancel(); }, { once: true });
+    });
+  } else {
+    // A computer: both stores.
+    store.parentNode.innerHTML = '앱이 없나요? <a href="' + appStore + '">App Store</a> · <a href="' + play + '">Google Play</a>';
   }
 </script>
 </main></body></html>
