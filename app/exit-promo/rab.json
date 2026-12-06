@@ -12,6 +12,7 @@
   "campaigns": [
     {
       "campaignId": "rohd-2026-12",
+      "enabled": false,
       "linkUrl": "https://www.fciapp.com/rohd",
       "imageUrls": {
         "ko": "https://www.fciapp.com/app/exit-promo/rohd_ko.jpg",
@@ -27,6 +28,7 @@
     },
     {
       "campaignId": "4habits-2026-12",
+      "enabled": false,
       "linkUrl": "https://www.fciapp.com/dream",
       "imageUrls": {
         "ko": "https://www.fciapp.com/app/exit-promo/4habits_ko.jpg",
@@ -42,6 +44,7 @@
     },
     {
       "campaignId": "paran-2026-12",
+      "enabled": false,
       "linkUrl": "https://www.fciapp.com/paran",
       "imageUrls": {
         "ko": "https://www.fciapp.com/app/exit-promo/paran_ko.jpg"
@@ -55,6 +58,7 @@
     },
     {
       "campaignId": "5japanese-2026-12",
+      "enabled": false,
       "linkUrl": "https://www.fciapp.com/5language",
       "imageUrls": {
         "ko": "https://www.fciapp.com/app/exit-promo/5japanese_ko.jpg"
@@ -68,6 +72,7 @@
     },
     {
       "campaignId": "5chinese-2026-12",
+      "enabled": false,
       "linkUrl": "https://www.fciapp.com/5language",
       "imageUrls": {
         "ko": "https://www.fciapp.com/app/exit-promo/5chinese_ko.jpg"
