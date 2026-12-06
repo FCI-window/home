@@ -9,6 +9,7 @@
   "showEveryExitCount": 2,
   "hideAfterClick": true,
   "showEveryCompleteCount": 4,
+  "minDaysBetween": 1,
   "ads": {
     "native": {
       "enabled": true,
