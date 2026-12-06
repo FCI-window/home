@@ -9,6 +9,12 @@
   "showEveryExitCount": 2,
   "hideAfterClick": true,
   "showEveryCompleteCount": 4,
+  "ads": {
+    "native": {
+      "enabled": true,
+      "placements": ["home", "record", "contest"]
+    }
+  },
   "campaigns": [
     {
       "campaignId": "rohd-2026-12",
