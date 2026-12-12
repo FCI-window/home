@@ -79,6 +79,16 @@
     .story-art-logo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
     .solution-videos { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
     .solution-videos h3 { margin: 0 0 12px; color: var(--gold-deep); font-size: 1rem; }
+    .shot-strip { display: flex; gap: 10px; margin: 0 0 16px; padding: 0 0 8px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; }
+    .shot-strip { align-items: flex-start; -webkit-overflow-scrolling: touch; }
+    .shot-strip li { flex: 0 0 auto; scroll-snap-align: start; }
+    .shot-strip .video-item { width: min(78vw, 300px); }
+    .shot-btn { display: block; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; overflow: hidden; cursor: zoom-in; }
+    .shot-btn img { display: block; width: 110px; height: auto; }
+    .shot-dialog { max-width: min(92vw, 420px); max-height: 92vh; padding: 0; border: 0; border-radius: 12px; background: transparent; overflow: visible; }
+    .shot-dialog::backdrop { background: rgba(0, 0, 0, .75); }
+    .shot-dialog img { display: block; max-width: 100%; max-height: 90vh; margin: 0 auto; border-radius: 12px; }
+    .shot-close { position: absolute; top: -14px; right: -6px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #fff; color: #333; font-size: 22px; line-height: 1; cursor: pointer; }
     .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .video-card { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
     .video-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #201a13; }
@@ -174,7 +184,8 @@
         font-size: calc(clamp(11px, 4.4vw, 20px) * var(--fci-large-text-scale-2));
       }
     }
-</style>
+    .patent-line { margin: 12px 0 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+  </style>
 </head>
 <body>
   <div class="page">
@@ -185,6 +196,7 @@
           <div class="brand-copy"><h1>성경낭독녹음</h1><p class="hero-copy">손가락으로 짚고, 눈으로 보고, 입으로 읽고, 귀로 듣는 말씀</p></div>
           <a class="brand-fci-home" href="../home/index_ko.html" aria-label="FCI 홈으로 이동"><picture><source media="(max-width: 640px)" srcset="../images/FCI_basic_logo.png"><img src="../images/FCILOGOwithText.png" alt="FCI Factory of Creative Imagination"></picture></a>
         </div>
+      <p class="patent-line">등록 특허 제10-2322160호 「성경 낭독 녹음이 가능한 전자장치 및 이를 이용한 성경 낭독 녹음 방법」</p>
       </section>
 
       <section class="storyline" aria-label="성경낭독녹음 이야기">
@@ -193,21 +205,21 @@
         <div class="story-list">
           <details class="story-card">
             <summary><span class="story-number">01</span><h2 class="story-title">성경, 읽어 보셨나요?</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
-            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>눈으로만 읽거나 귀로만 듣는 것이 아니라, 소리 내어 읽어 보신 적 있으신가요?</p><p>성경은 원래 소리 내어 읽는 말씀이 아니었을까요?</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-01.png" alt="닫힌 성경책 위에 물음표가 있는 모습"></div></div></div>
+            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>시작하기도 힘들지만, 막상 읽는 동안 생각은 자꾸 다른 곳을 헤매고, 덮고 나면 무엇을 읽었는지 떠오르지 않을 때가 있지 않으셨나요?</p><p>눈으로만 읽거나 귀로만 듣는 것이 아니라, 소리 내어 읽어 보신 적 있으신가요?</p><p>성경은 원래 소리 내어 읽는 말씀이 아니었을까요?</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-01.png" alt="닫힌 성경책 위에 물음표가 있는 모습"></div></div></div>
           </details>
           <details class="story-card">
-            <summary><span class="story-number">02</span><h2 class="story-title">성경을 읽는다는 것, 쉽지 않으시죠?</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
-            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>눈은 성경을 보고 있지만, 생각은 자꾸 다른 곳을 헤매고 있지는 않으셨나요?</p><p>성경을 덮고 돌아서면, 방금 무슨 내용을 읽었는지조차 떠오르지 않을 때도 없으셨나요?</p><p>말씀이 마음에 닿기도 전에 쉽게 지나가 버린 듯한 느낌이 들 때도 있으셨죠?</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-02.png" alt="성경을 펼쳐 놓고 고민하는 사람"></div></div></div>
+            <summary><span class="story-number">02</span><h2 class="story-title">성경낭독녹음, 성경을 읽는 새로운 방법입니다.</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
+            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>한 절씩 손가락으로 짚어 가며, 눈으로 보고, 입으로 읽고, 귀로 듣기 때문에 온전히 말씀에 집중할 수 있습니다.</p><p>하루 3분만이라도, 하나님과 나만의 시간을 만들어 보세요. 중요한 것은 녹음 파일을 남기는 것만이 아니라, 말씀에 집중하는 시간을 만드는 것입니다.</p><p>혹시 누군가 듣게 되어 어색하더라도 “녹음 중이에요.”라고 말하면 이해해 주실 것입니다.</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03.png" alt="휴대폰을 들고 한 절을 짚으며 소리 내어 읽는 여성"></div></div></div>
           </details>
           <details class="story-card">
-            <summary><span class="story-number">03</span><h2 class="story-title">성경낭독녹음, 성경을 읽는 새로운 방법입니다.</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
-            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>한 절씩 손가락으로 짚어가며, 눈으로 보고, 입으로 읽고, 귀로 듣기 때문에 온전히 말씀에 집중할 수 있습니다.</p><p>하루 3분만이라도, 하나님과 나만의 시간을 만들어, 성경낭독녹음을 해 보세요.</p><p>중요한 것은 녹음 파일을 남기는 것만이 아니라, 말씀에 집중하는 시간을 만드는 것입니다.</p><p>혹시 누군가 듣게 되어 어색하더라도 “녹음 중이에요.”라고 말하면 이해해 주실 것입니다.</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03.png" alt="휴대폰을 들고 한 절을 짚으며 소리 내어 읽는 여성"></div></div></div>
+            <summary><span class="story-number">03</span><h2 class="story-title">이제, 끝까지 함께 읽어 갑니다.</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
+            <div class="story-content"><div class="story-layout"><div class="story-copy"><p>3개월에서 3년 사이, 원하는 기간을 정하면 오늘 읽을 말씀을 날마다 알려 드립니다.</p><p>하루하루의 기록은 달력에 남고, 일독 리포트는 이미지로 저장해 가족, 친구, 공동체와 나눌 수 있습니다.</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="기간을 정해 함께 성경을 읽어 가는 모습"></div></div></div>
           </details>
           <details class="story-card">
             <summary><span class="story-number">04</span><h2 class="story-title">오늘부터 한 절씩 시작해 보세요.</h2><span class="chevron" aria-hidden="true">⌄</span></summary>
             <div class="story-content"><div class="story-layout"><div class="story-copy"><p>읽은 말씀은 내 목소리로 녹음되어 저장됩니다.</p><p>Google Drive 백업과 복원을 통해 휴대폰을 바꾸어도 소중한 기록을 지킬 수 있습니다.</p><p>교회와 공동체에서는 함께 성경을 읽고, 성경읽기 대회로 서로 권면할 수도 있습니다.</p><p>한 절이 모여 한 장이 되고, 한 장이 모여 한 권이 되어, 온전히 나에게 주시는 말씀이 됩니다.</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="여러 사람이 스마트폰으로 함께 성경을 읽는 모습"><span class="story-art-logo"><img src="../images/Logo_RAB.png" alt="성경낭독녹음 로고"></span></div></div>
               <!-- 다국어 버전 제작 시 아래 solution-videos 블록과 관련 스크립트를 제거합니다. 한국어 버전에만 영상을 제공합니다. -->
-              <div class="solution-videos"><h3>성경낭독녹음은 이렇게 시작됩니다.</h3><div class="video-grid"><article class="video-card"><div class="video-frame"><button class="video-poster" type="button" data-video-id="wHFEWlhePFA" aria-label="성경을 소리 내어 읽고 녹음하는 영상 재생" style="background-image:url('https://i.ytimg.com/vi/wHFEWlhePFA/hqdefault.jpg')"><span class="play" aria-hidden="true"></span></button></div><p class="video-title">성경을 소리 내어 읽고 녹음하는 이야기</p></article><article class="video-card"><div class="video-frame"><button class="video-poster" type="button" data-video-id="ojqtIRVxbxk" aria-label="목소리로 남기는 성경 이야기 영상 재생" style="background-image:url('https://i.ytimg.com/vi/ojqtIRVxbxk/hqdefault.jpg')"><span class="play" aria-hidden="true"></span></button></div><p class="video-title">내 목소리로 남기는 성경 이야기</p></article></div></div></div>
+              <div class="solution-videos"><h3>성경낭독녹음은 이렇게 시작됩니다.</h3><ul class="shot-strip" aria-label="앱 화면과 영상 (옆으로 넘겨 보세요)"><li><button type="button" class="shot-btn" data-full="assets/shots/ko_01.jpg" aria-label="앱 화면 1번 크게 보기"><img src="assets/shots/ko_01_thumb.jpg" alt="성경낭독녹음 앱 화면 1" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_02.jpg" aria-label="앱 화면 2번 크게 보기"><img src="assets/shots/ko_02_thumb.jpg" alt="성경낭독녹음 앱 화면 2" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_03.jpg" aria-label="앱 화면 3번 크게 보기"><img src="assets/shots/ko_03_thumb.jpg" alt="성경낭독녹음 앱 화면 3" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_04.jpg" aria-label="앱 화면 4번 크게 보기"><img src="assets/shots/ko_04_thumb.jpg" alt="성경낭독녹음 앱 화면 4" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_05.jpg" aria-label="앱 화면 5번 크게 보기"><img src="assets/shots/ko_05_thumb.jpg" alt="성경낭독녹음 앱 화면 5" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_06.jpg" aria-label="앱 화면 6번 크게 보기"><img src="assets/shots/ko_06_thumb.jpg" alt="성경낭독녹음 앱 화면 6" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_07.jpg" aria-label="앱 화면 7번 크게 보기"><img src="assets/shots/ko_07_thumb.jpg" alt="성경낭독녹음 앱 화면 7" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ko_08.jpg" aria-label="앱 화면 8번 크게 보기"><img src="assets/shots/ko_08_thumb.jpg" alt="성경낭독녹음 앱 화면 8" loading="lazy" width="300" height="652"></button></li><li class="video-item"><article class="video-card"><div class="video-frame"><button class="video-poster" type="button" data-video-id="wHFEWlhePFA" aria-label="성경을 소리 내어 읽고 녹음하는 영상 재생" style="background-image:url('https://i.ytimg.com/vi/wHFEWlhePFA/hqdefault.jpg')"><span class="play" aria-hidden="true"></span></button></div><p class="video-title">성경을 소리 내어 읽고 녹음하는 이야기</p></article></li><li class="video-item"><article class="video-card"><div class="video-frame"><button class="video-poster" type="button" data-video-id="ojqtIRVxbxk" aria-label="목소리로 남기는 성경 이야기 영상 재생" style="background-image:url('https://i.ytimg.com/vi/ojqtIRVxbxk/hqdefault.jpg')"><span class="play" aria-hidden="true"></span></button></div><p class="video-title">내 목소리로 남기는 성경 이야기</p></article></li></ul><dialog class="shot-dialog" aria-label="앱 화면 크게 보기"><button type="button" class="shot-close" aria-label="닫기">×</button><img alt="앱 화면 크게 보기"></dialog></div></div>
           </details>
         </div>
       </section>
@@ -252,6 +264,18 @@
         poster.parentNode.replaceChildren(iframe);
       });
     });
+  </script>
+  <script>
+    (function () {
+      var dlg = document.querySelector(".shot-dialog");
+      if (!dlg) return;
+      var big = dlg.querySelector("img");
+      document.querySelectorAll(".shot-btn").forEach(function (b) {
+        b.addEventListener("click", function () { big.src = b.dataset.full; dlg.showModal(); });
+      });
+      dlg.querySelector(".shot-close").addEventListener("click", function () { dlg.close(); });
+      dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    })();
   </script>
   <script>
     function fitBrandTitle() {

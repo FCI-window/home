@@ -77,7 +77,18 @@
     }
     @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
   /* Shared story heading scale */ h1 { font-size: clamp(1.64rem, 4.6vw, 2.64rem); line-height: 1.18; } .hero-copy { font-size: clamp(1rem, 2vw, 1.16rem); }
-</style>
+    .solution-videos { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line, rgba(101,78,43,.16)); }
+    .solution-videos h3 { margin: 0 0 12px; font-size: 1rem; }
+    .shot-strip { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 8px; padding: 0 0 8px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+    .shot-strip li { flex: 0 0 auto; scroll-snap-align: start; }
+    .shot-btn { display: block; padding: 0; border: 1px solid rgba(101,78,43,.16); border-radius: 10px; background: #fff; overflow: hidden; cursor: zoom-in; }
+    .shot-btn img { display: block; width: 110px; height: auto; }
+    .shot-dialog { max-width: min(92vw, 420px); max-height: 92vh; padding: 0; border: 0; border-radius: 12px; background: transparent; overflow: visible; }
+    .shot-dialog::backdrop { background: rgba(0, 0, 0, .75); }
+    .shot-dialog img { display: block; max-width: 100%; max-height: 90vh; margin: 0 auto; border-radius: 12px; }
+    .shot-close { position: absolute; top: -14px; right: -6px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #fff; color: #333; font-size: 22px; line-height: 1; cursor: pointer; }
+      .patent-line { margin: 12px 0 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+  </style>
 </head>
 <body>
   <div class="page">
@@ -88,19 +99,32 @@
           <div class="brand-copy"><h1>聖書音読録音</h1><p class="hero-copy">指で一節をなぞり、目で見て、口で読み、耳で聞く聖書</p></div>
           <a class="brand-fci-home" href="../home/index_ja.html" aria-label="FCIホームへ移動"><picture><source media="(max-width:640px)" srcset="../images/FCI_basic_logo.png"><img src="../images/FCILOGOwithText.png" alt="FCI Factory of Creative Imagination"></picture></a>
         </div>
+      <p class="patent-line">韓国特許 第10-2322160号「聖書朗読の録音が可能な電子装置およびそれを用いた聖書朗読録音方法」</p>
       </section>
       <section class="storyline" aria-label="聖書音読録音のストーリー">
         <p class="section-heading">下のタイトルを選んで、聖書音読録音のストーリーをご覧ください。</p>
         <div class="story-list">
-          <details class="story-card"><summary><span class="story-number">01</span><h2 class="story-title">聖書を、読んだことがありますか？</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>目で読むだけでもなく、耳で聞くだけでもなく、声に出して読んだことがありますか？</p><p>聖書は、もともと声に出して読むものだったのではないでしょうか。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-01.png" alt="閉じた聖書の上に浮かぶ疑問符"></div></div></div></details>
-          <details class="story-card"><summary><span class="story-number">02</span><h2 class="story-title">聖書を読むのは、簡単ではありませんよね？</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>目は聖書を追っていても、思いはいつの間にか別のところをさまよっていたことはありませんか？</p><p>聖書を閉じたあと、今読んだばかりの内容さえ思い出せないことはありませんか？</p><p>御言葉が心に届く前に、通り過ぎてしまうように感じたこともあるのではないでしょうか？</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-02.png" alt="開いた聖書を前に考え込む男性"></div></div></div></details>
-          <details class="story-card"><summary><span class="story-number">03</span><h2 class="story-title">聖書音読録音は、聖書を読む新しい方法です。</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>一節ずつ指でなぞりながら、目で見て、口で読み、耳で聞くことで、御言葉に心を集中できます。</p><p>一日3分でも、神様と自分だけの時間をつくって、聖書音読録音を始めてみてください。</p><p>大切なのは録音ファイルを残すことだけではなく、御言葉に集中する時間をつくることです。</p><p>誰かに聞かれて気まずくなっても、「録音中です」と言えば、きっとわかってもらえます。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03.png" alt="スマートフォンの一節を指でなぞりながら音読する女性"></div></div></div></details>
-          <details class="story-card"><summary><span class="story-number">04</span><h2 class="story-title">今日から、一節ずつ始めましょう。</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>読んだ御言葉は、あなた自身の声で録音され、保存されます。</p><p>Google Driveに録音をバックアップ・復元できるため、機種変更をしても大切な記録を守ることができます。</p><p>教会やグループで一緒に読み、聖書通読チャレンジで互いに励まし合うこともできます。</p><p>一節が集まって一章に、一章が集まって一冊になり、神様が私に語りかけてくださる御言葉になります。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="スマートフォンで一緒に聖書を読む人々"><span class="story-art-logo"><img src="../images/Logo_RAB.png" alt="聖書音読録音のロゴ"></span></div></div></div></details>
+          <details class="story-card"><summary><span class="story-number">01</span><h2 class="story-title">聖書を、読んだことがありますか？</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>始めるのも大変ですが、読んでいる間も思いはいつの間にか別のところをさまよい、閉じたあとには何を読んだのか思い出せないことはありませんか？</p><p>目で読むだけでも、耳で聞くだけでもなく、声に出して読んだことがありますか？</p><p>聖書は、もともと声に出して読むものだったのではないでしょうか。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-01.png" alt="閉じた聖書の上に浮かぶ疑問符"></div></div></div></details>
+          <details class="story-card"><summary><span class="story-number">02</span><h2 class="story-title">聖書音読録音は、聖書を読む新しい方法です。</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>一節ずつ指でなぞりながら、目で見て、口で読み、耳で聞くことで、御言葉に心を集中できます。</p><p>一日3分でも、神様と自分だけの時間をつくってみてください。大切なのは録音ファイルを残すことだけではなく、御言葉に集中する時間をつくることです。</p><p>誰かに聞かれて気まずくなっても、「録音中です」と言えば、きっとわかってもらえます。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03.png" alt="スマートフォンの一節を指でなぞりながら音読する女性"></div></div></div></details>
+          <details class="story-card"><summary><span class="story-number">03</span><h2 class="story-title">さあ、最後までいっしょに読み進めましょう。</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>3か月から3年の間で好きな期間を決めると、今日読む御言葉を毎日お知らせします。</p><p>毎日の記録はカレンダーに残り、通読レポートは画像として保存して、家族や友人、共同体と分かち合えます。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="決めた期間、いっしょに聖書を読み進める人々"></div></div></div></details>
+          <details class="story-card"><summary><span class="story-number">04</span><h2 class="story-title">今日から、一節ずつ始めましょう。</h2><span class="chevron" aria-hidden="true">⌄</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>読んだ御言葉は、あなた自身の声で録音され、保存されます。</p><p>Google Driveに録音をバックアップ・復元できるため、機種変更をしても大切な記録を守ることができます。</p><p>教会やグループで一緒に読み、聖書通読チャレンジで互いに励まし合うこともできます。</p><p>一節が集まって一章に、一章が集まって一冊になり、神様が私に語りかけてくださる御言葉になります。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="スマートフォンで一緒に聖書を読む人々"><span class="story-art-logo"><img src="../images/Logo_RAB.png" alt="聖書音読録音のロゴ"></span></div></div><div class="solution-videos"><h3>聖書音読録音は、こうして始まります。</h3><ul class="shot-strip" aria-label="アプリ画面（横にスワイプしてご覧ください）"><li><button type="button" class="shot-btn" data-full="assets/shots/ja_01.jpg" aria-label="アプリ画面 1 を大きく見る"><img src="assets/shots/ja_01_thumb.jpg" alt="聖書音読録音のアプリ画面 1" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_02.jpg" aria-label="アプリ画面 2 を大きく見る"><img src="assets/shots/ja_02_thumb.jpg" alt="聖書音読録音のアプリ画面 2" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_03.jpg" aria-label="アプリ画面 3 を大きく見る"><img src="assets/shots/ja_03_thumb.jpg" alt="聖書音読録音のアプリ画面 3" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_04.jpg" aria-label="アプリ画面 4 を大きく見る"><img src="assets/shots/ja_04_thumb.jpg" alt="聖書音読録音のアプリ画面 4" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_05.jpg" aria-label="アプリ画面 5 を大きく見る"><img src="assets/shots/ja_05_thumb.jpg" alt="聖書音読録音のアプリ画面 5" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_06.jpg" aria-label="アプリ画面 6 を大きく見る"><img src="assets/shots/ja_06_thumb.jpg" alt="聖書音読録音のアプリ画面 6" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_07.jpg" aria-label="アプリ画面 7 を大きく見る"><img src="assets/shots/ja_07_thumb.jpg" alt="聖書音読録音のアプリ画面 7" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/ja_08.jpg" aria-label="アプリ画面 8 を大きく見る"><img src="assets/shots/ja_08_thumb.jpg" alt="聖書音読録音のアプリ画面 8" loading="lazy" width="300" height="652"></button></li></ul><dialog class="shot-dialog"><button type="button" class="shot-close" aria-label="閉じる">×</button><img alt=""></dialog></div></div></details>
         </div>
       </section>
       <section class="closing" aria-label="聖書音読録音のダウンロード"><div class="closing-copy"><p>一節の御言葉に、<br>手と目と口と耳を使って、心を込めて集中してみてください。</p><span>見る・聞くだけの御言葉から、読む御言葉へ。</span></div><div class="store-links"><a href="https://apps.apple.com/app/id1554443046" target="_blank" rel="noopener"><img src="../images/Download_apple.png" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=life.fci.recordaloudbible" target="_blank" rel="noopener"><img src="../images/Download_google.png" alt="Google Playで手に入れよう"></a></div></section>
     </main>
     <footer><span>© FCI Inc. Factory of Creative Imagination.</span></footer>
   </div>
+<script>
+(function () {
+  var dlg = document.querySelector(".shot-dialog");
+  if (!dlg) return;
+  var big = dlg.querySelector("img");
+  document.querySelectorAll(".shot-btn").forEach(function (b) {
+    b.addEventListener("click", function () { big.src = b.dataset.full; dlg.showModal(); });
+  });
+  dlg.querySelector(".shot-close").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
 </body>
 </html>
