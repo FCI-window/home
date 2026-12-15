@@ -205,6 +205,29 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 .language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}body{word-break:normal}.download-panel p{white-space:normal}.footer-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.footer-actions a{font-size:12px;text-decoration:none}.footer-actions a:hover{text-decoration:underline}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-actions{width:100%;gap:16px}.footer-actions .language-control{margin-left:auto}}
 
 .footer{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:16px;font-size:11px;padding:25px 0;margin-top:40px}.footer-actions{flex-wrap:nowrap}.footer>span,.footer-actions>a{white-space:nowrap}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-actions{width:100%;flex-wrap:wrap}}
+    /* 1.2.0 기준(Dream/RAB)에 맞춘 스토리 레이아웃 */
+    .intro { padding-top: 12px; padding-bottom: 14px; position: relative; }
+    .storyline { padding-top: 0; }
+    .storyline details:first-of-type { border-top: 0; }
+    .storyline summary { padding-top: 14px; padding-bottom: 14px; }
+    .brand-title .kicker { margin-left: -7.9px; display: flex; width: fit-content; min-height: 22px; margin-bottom: 0; position: relative; z-index: 1; }
+    .brand-title .kicker { background: transparent; color: var(--gold); letter-spacing: .06em; font-size: .88rem; }
+    .brand-title h1 { margin-top: 0; line-height: 1.1; }
+    .brand-title .hero-copy { margin-top: 4px; line-height: 1.45; }
+    body { background-repeat: no-repeat; background-size: 100% 1290px, 100% 1290px, auto; }
+    .download-panel { margin-top: 24px; padding-top: 16px; padding-bottom: 16px; }
+    .toggle-all { position: absolute; right: -5px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--rohd); font-family: inherit; font-weight: 300; font-size: 36px; line-height: 1; cursor: pointer; padding: 0; }
+    .toggle-all span { display: block; }
+    .toggle-all:hover { background: rgba(36,76,134,.08); }
+    .toggle-all.is-open span { transform: rotate(45deg); }
+    .intro .brand-title { padding-right: 44px; }
+    @media (max-width: 820px) { .intro { padding-top: 10px; padding-bottom: 12px; } .storyline summary { padding-top: 12px; padding-bottom: 12px; } }
+    @media (max-width: 640px) { body { background-size: 100% 1128px, 100% 1128px, auto; } .download-panel { padding-top: 14px; padding-bottom: 14px; } .toggle-all { width: 34px; height: 34px; font-size: 30px; } .intro .brand-title { padding-right: 36px; } }
+    .patent-note { margin: 20px 0 8px; color: var(--muted); font-size: .86rem; line-height: 1.55; }
+    .patent-note + .download-panel { margin-top: 0; }
+/* 상단 띠 축소(5language 시험 적용 값과 동일): 데스크톱 54px, 모바일 46px */
+.fci-header-inner{height:54px;gap:20px}.fci-header img{width:92px}.fci-controls button{padding:5px 11px}
+@media(max-width:820px){.fci-header-inner{height:46px;gap:14px}.fci-header img{width:76px}.fci-controls button{padding:4px 9px}}
 </style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
@@ -215,22 +238,22 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
         <div class="brand-row">
           <img class="app-icon" src="../assets/images/Logo_ROHD.png" alt="ROHDアプリアイコン">
           <div class="brand-title">
-            <span class="kicker">100日間の写真記録アプリ</span>
+            <span class="kicker">Record of One Hundred Days</span>
             <h1>ROHD：100日の記録</h1>
             <p class="hero-copy">100日間の記録を、ひとつの動画にまとめます。</p>
-            <p class="english">Record Of One Hundred Days</p>
           </div>
+          <button class="toggle-all" type="button" aria-label="すべて開く" title="すべて開く"><span aria-hidden="true">+</span></button>
           
         </div>
       </section>
       <section class="storyline" aria-label="ROHDストーリー">
-        <p class="section-heading">タイトルを開きながら、5つの物語でROHDを知ってください。</p>
         <details><summary><span class="number">01</span><h2>何かを100日間、続けたことはありますか？</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">良い習慣をつくるための100日。<br>わが子の愛らしい100日。<br>育っていく植物、旅の思い出、家族の日常まで…<br><br>私たちには、いつまでも大切に残しておきたい<br><strong>100日の物語</strong>があります。</p><figure class="story-image-wrap"><img class="story-image" src="./images/section-01.webp" alt="記録しておきたいさまざまな100日の旅"></figure></div></details>
         <details><summary><span class="number">02</span><h2>でも、その100日間はどこに残っているのでしょうか？</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">記憶だけに残すのではなく、写真を撮ります。<br><br>でも時間が経つと、その写真は<br>スマートフォンの写真フォルダに埋もれてしまいます。</p><figure class="story-image-wrap"><img class="story-image" src="./images/section-02.webp" alt="写真フォルダに埋もれた大切な瞬間"></figure></div></details>
         <details><summary><span class="number">03</span><h2>100日間は、完成よりも過程のほうが大切なのではないでしょうか？</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">完成した結果も大切ですが、<br>そこへ向かう過程の一つひとつの瞬間が<br><strong>より大切なのではないでしょうか？</strong></p><figure class="story-image-wrap"><img class="story-image" src="./images/section-03.webp" alt="時間とともに変化していく旅の過程"></figure></div></details>
         <details><summary><span class="number">04</span><h2>ROHDは、その100日間をひとつの物語にします。</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">一日一日の記録が集まり、<br><br>ひとつのカレンダーになり、<br>ひとつのフォトモザイクになり、<br>ひとつの動画になって、<br><br><strong>ひとつの物語になります。</strong></p><figure class="story-image-wrap gif-stage"><img class="story-image" src="./images/section-04.webp" alt="時間の流れに沿って記録された写真の連続"></figure></div></details>
         <details><summary><span class="number">05</span><h2>100日は終わりではなく、また新しい始まりです。</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">ひとつの100日が終わると、また新しい目標が始まります。<br><br>私たちの人生は、数えきれない<strong>100日の旅</strong>で続いていきます。<br><br>ROHDと一緒に、<br>あなたの大切な100日を<br><strong>ひとつの物語として残してみましょう。</strong></p><figure class="story-image-wrap"><img class="story-image" src="./images/section-05.webp" alt="新しい100日の旅を始める人々"></figure></div></details>
-        <section class="download-panel" aria-label="ROHDをダウンロード"><div><h2>100日間の記録を、ひとつの物語に。</h2><p>Record Of One Hundred Days</p></div><div class="store-links"><a href="https://apps.apple.com/app/id6446820972" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=life.fci.ROHD" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Google Playで入手"></a></div></section>
+        <p class="patent-note">※ 韓国特許 第10-2612589号「目標達成および習慣形成のためのスマート端末およびその目標達成および習慣形成方法」</p>
+        <section class="download-panel" aria-label="ROHDをダウンロード"><div><h2>100日間の記録を、ひとつの物語に。</h2><p>Record of One Hundred Days</p></div><div class="store-links"><a href="https://apps.apple.com/app/id6446820972" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=life.fci.ROHD" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Google Playで入手"></a></div></section>
       </section>
     </main>
 
@@ -275,6 +298,14 @@ function close(){menu.hidden=true;button.setAttribute('aria-expanded','false')}
 button.onclick=()=>{menu.hidden=!menu.hidden;button.setAttribute('aria-expanded',String(!menu.hidden))};
 document.addEventListener('click',event=>{if(!wrapper.contains(event.target))close()});
 wrapper.addEventListener('keydown',event=>{if(event.key==='Escape'){close();button.focus()}});
+})();
+</script><script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'すべて閉じる':'すべて開く';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
 })();
 </script><script src="../assets/image-viewer.js"></script></body>
 </html>

@@ -210,7 +210,32 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:16px}.f
     .shot-dialog::backdrop { background: rgba(0, 0, 0, .75); }
     .shot-dialog img { display: block; max-width: 100%; max-height: 90vh; margin: 0 auto; border-radius: 12px; }
     .shot-close { position: absolute; top: -14px; right: -6px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #fff; color: #333; font-size: 22px; line-height: 1; cursor: pointer; }
-    .patent-line { margin: 12px 0 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+    .patent-line { margin: 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+    /* 1.2.0 기준(Dream)에 맞춘 스토리 레이아웃: 간격 축소, 고정 배경, 모두 펼치기 버튼 */
+    .intro { padding-top: 12px; padding-bottom: 14px; }
+    .storyline { padding-top: 0; }
+    .story-list .story-card:first-child { border-top: 0; }
+    .story-card summary { padding-top: 14px; padding-bottom: 14px; }
+    .closing { margin-top: 24px; padding: 16px 30px; border: 0; border-radius: 20px; color: #fff; background: linear-gradient(125deg, var(--gold-deep), var(--gold)); box-shadow: var(--shadow); }
+    .closing p, .closing-copy span { color: #fff; }
+    .closing-copy span { color: rgba(255,255,255,.78); }
+    body { background-repeat: no-repeat; background-size: 100% 1290px, 100% 1290px, auto; }
+    .brand-row { position: relative; }
+    .toggle-all { position: absolute; right: -5px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--gold-deep); font-family: inherit; font-weight: 300; font-size: 36px; line-height: 1; cursor: pointer; padding: 0; }
+    .toggle-all span { display: block; }
+    .toggle-all:hover { background: rgba(166,116,36,.10); }
+    .toggle-all.is-open span { transform: rotate(45deg); }
+    .brand-row .brand-copy { padding-right: 44px; }
+    .patent-line { font-size: .72rem; }
+    .intro .brand-copy { gap: 0; }
+    .intro .brand-copy h1 { line-height: 1.1; }
+    .intro .brand-copy .hero-copy { line-height: 1.45; margin-top: 4px; }
+    .intro .brand-copy .patent-line { line-height: 1.2; margin-bottom: 8px; }
+    @media (max-width: 820px) { .intro { padding-top: 10px; padding-bottom: 12px; } .story-card summary { padding-top: 12px; padding-bottom: 12px; } }
+    @media (max-width: 640px) { body { background-size: 100% 1128px, 100% 1128px, auto; } .closing { padding: 14px 16px; border-radius: 16px; } .toggle-all { width: 34px; height: 34px; font-size: 30px; } .brand-row .brand-copy { padding-right: 36px; } }
+/* 상단 띠 축소(5language 시험 적용 값과 동일): 데스크톱 54px, 모바일 46px */
+.fci-header-inner{height:54px;gap:20px}.fci-header img{width:92px}.fci-controls button{padding:5px 11px}
+@media(max-width:820px){.fci-header-inner{height:46px;gap:14px}.fci-header img{width:76px}.fci-controls button{padding:4px 9px}}
 </style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
@@ -220,14 +245,13 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:16px}.f
       <section class="intro" aria-label="성경낭독녹음 소개">
         <div class="brand-row">
           <img class="app-icon" src="../assets/images/Logo_RAB.png" alt="성경낭독녹음 앱 아이콘">
-          <div class="brand-copy"><h1>성경낭독녹음</h1><p class="hero-copy">손가락으로 짚고, 눈으로 보고, 입으로 읽고, 귀로 듣는 말씀</p></div>
+          <div class="brand-copy"><p class="patent-line">등록 특허 제10-2322160호 「성경 낭독 녹음이 가능한 전자장치 및 이를 이용한 성경 낭독 녹음 방법」</p><h1>성경낭독녹음</h1><p class="hero-copy">손가락으로 짚고, 눈으로 보고, 입으로 읽고, 귀로 듣는 말씀</p></div>
+          <button class="toggle-all" type="button" aria-label="모두 펼치기" title="모두 펼치기"><span aria-hidden="true">+</span></button>
 
         </div>
-        <p class="patent-line">등록 특허 제10-2322160호 「성경 낭독 녹음이 가능한 전자장치 및 이를 이용한 성경 낭독 녹음 방법」</p>
       </section>
 
       <section class="storyline" aria-label="성경낭독녹음 이야기">
-        <p class="section-heading">아래의 제목을 눌러 성경낭독녹음 이야기를 만나보세요.</p>
         <p class="story-message"></p>
         <div class="story-list">
           <details class="story-card">
@@ -253,7 +277,7 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:16px}.f
 
       <section class="closing" aria-label="성경낭독녹음 다운로드">
         <div class="closing-copy"><p>한 절의 말씀에,<br>손과 눈과 입과 귀를 모아 온전히 집중해 보세요.</p><span>보거나 듣는 말씀에서, 읽는 말씀으로.</span></div>
-        <div class="store-links"><a href="https://apps.apple.com/kr/app/id1554443046" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=life.fci.recordaloudbible" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Google Play에서 다운로드"></a></div>
+        <div class="store-links"><a href="https://apps.apple.com/kr/app/id1554443046" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=life.fci.recordaloudbible&hl=ko&gl=KR" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Google Play에서 다운로드"></a></div>
       </section>
     </main>
     <footer><span>© FCI Inc. Factory of Creative Imagination.</span><div class="footer-actions"><a href="/documents/RAB_Privacy_Policy_KR.html">개인정보처리방침</a><a href="/documents/RAB_TermsandConditions_KR.html">이용약관</a><button class="footer-language" type="button" aria-label="Select language">Language ⌄</button></div></footer>
@@ -314,6 +338,14 @@ function close(){menu.hidden=true;button.setAttribute('aria-expanded','false')}
 button.onclick=()=>{menu.hidden=!menu.hidden;button.setAttribute('aria-expanded',String(!menu.hidden))};
 document.addEventListener('click',event=>{if(!wrapper.contains(event.target))close()});
 wrapper.addEventListener('keydown',event=>{if(event.key==='Escape'){close();button.focus()}});
+})();
+</script><script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'모두 접기':'모두 펼치기';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
 })();
 </script><script src="../assets/image-viewer.js"></script></body>
 </html>

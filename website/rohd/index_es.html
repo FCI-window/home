@@ -205,6 +205,29 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 .language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}body{word-break:normal}.download-panel p{white-space:normal}.footer-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.footer-actions a{font-size:12px;text-decoration:none}.footer-actions a:hover{text-decoration:underline}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-actions{width:100%;gap:16px}.footer-actions .language-control{margin-left:auto}}
 
 .footer{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:16px;font-size:11px;padding:25px 0;margin-top:40px}.footer-actions{flex-wrap:nowrap}.footer>span,.footer-actions>a{white-space:nowrap}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-actions{width:100%;flex-wrap:wrap}}
+    /* 1.2.0 기준(Dream/RAB)에 맞춘 스토리 레이아웃 */
+    .intro { padding-top: 12px; padding-bottom: 14px; position: relative; }
+    .storyline { padding-top: 0; }
+    .storyline details:first-of-type { border-top: 0; }
+    .storyline summary { padding-top: 14px; padding-bottom: 14px; }
+    .brand-title .kicker { margin-left: -7.9px; display: flex; width: fit-content; min-height: 22px; margin-bottom: 0; position: relative; z-index: 1; }
+    .brand-title .kicker { background: transparent; color: var(--gold); letter-spacing: .06em; font-size: .88rem; }
+    .brand-title h1 { margin-top: 0; line-height: 1.1; }
+    .brand-title .hero-copy { margin-top: 4px; line-height: 1.45; }
+    body { background-repeat: no-repeat; background-size: 100% 1290px, 100% 1290px, auto; }
+    .download-panel { margin-top: 24px; padding-top: 16px; padding-bottom: 16px; }
+    .toggle-all { position: absolute; right: -5px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--rohd); font-family: inherit; font-weight: 300; font-size: 36px; line-height: 1; cursor: pointer; padding: 0; }
+    .toggle-all span { display: block; }
+    .toggle-all:hover { background: rgba(36,76,134,.08); }
+    .toggle-all.is-open span { transform: rotate(45deg); }
+    .intro .brand-title { padding-right: 44px; }
+    @media (max-width: 820px) { .intro { padding-top: 10px; padding-bottom: 12px; } .storyline summary { padding-top: 12px; padding-bottom: 12px; } }
+    @media (max-width: 640px) { body { background-size: 100% 1128px, 100% 1128px, auto; } .download-panel { padding-top: 14px; padding-bottom: 14px; } .toggle-all { width: 34px; height: 34px; font-size: 30px; } .intro .brand-title { padding-right: 36px; } }
+    .patent-note { margin: 20px 0 8px; color: var(--muted); font-size: .86rem; line-height: 1.55; }
+    .patent-note + .download-panel { margin-top: 0; }
+/* 상단 띠 축소(5language 시험 적용 값과 동일): 데스크톱 54px, 모바일 46px */
+.fci-header-inner{height:54px;gap:20px}.fci-header img{width:92px}.fci-controls button{padding:5px 11px}
+@media(max-width:820px){.fci-header-inner{height:46px;gap:14px}.fci-header img{width:76px}.fci-controls button{padding:4px 9px}}
 </style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
@@ -215,22 +238,22 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
         <div class="brand-row">
           <img class="app-icon" src="../assets/images/Logo_ROHD.png" alt="Icono de la aplicación ROHD">
           <div class="brand-title">
-            <span class="kicker">Plataforma de historias de 100 días</span>
+            <span class="kicker">Record of One Hundred Days</span>
             <h1>ROHD: El registro de 100 días</h1>
             <p class="hero-copy">Convierte el registro de 100 días en un montaje fotográfico.</p>
-            <p class="english">Record Of One Hundred Days</p>
           </div>
+          <button class="toggle-all" type="button" aria-label="Expandir todo" title="Expandir todo"><span aria-hidden="true">+</span></button>
           
         </div>
       </section>
       <section class="storyline" aria-label="La historia de ROHD">
-        <p class="section-heading">Toca un título para descubrir cada parte de la historia.</p>
         <details><summary><span class="number">01</span><h2>¿Alguna vez has hecho algo de forma constante durante 100 días?</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">100 días para crear un buen hábito.<br>100 días del crecimiento de un bebé.<br>El crecimiento de una planta, los recuerdos de un viaje, la vida cotidiana de una familia…<br><br>Todos tenemos una<br><strong>historia de 100 días</strong> que queremos conservar durante mucho tiempo.</p><figure class="story-image-wrap"><img class="story-image" src="./images/section-01-intl.png" alt="Diferentes historias de 100 días que merece la pena conservar"></figure></div></details>
         <details><summary><span class="number">02</span><h2>Pero ¿dónde quedan esos 100 días?</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">No los dejamos solo en la memoria;<br>hacemos fotografías.<br><br>Pero con el paso del tiempo,<br>esas fotos terminan enterradas<br>en la galería del teléfono.</p><figure class="story-image-wrap"><img class="story-image" src="./images/section-02-intl.png" alt="Momentos valiosos enterrados en la galería de fotos"></figure></div></details>
         <details><summary><span class="number">03</span><h2>¿No es más valioso el proceso que el resultado final?</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">El resultado final también importa,<br>pero ¿no son aún más valiosos<br><strong>los momentos del camino?</strong></p><figure class="story-image-wrap"><img class="story-image" src="./images/section-03-intl.png" alt="El proceso de un viaje que cambia con el tiempo"></figure></div></details>
         <details><summary><span class="number">04</span><h2>ROHD convierte esos 100 días en una sola historia.</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">Los registros de cada día se reúnen<br><br>para convertirse en un calendario,<br>un mosaico de fotos,<br>y un montaje fotográfico,<br><br><strong>una sola historia.</strong></p><figure class="story-image-wrap gif-stage"><img class="story-image" src="./images/section-04-intl.webp" alt="Una secuencia de fotografías que muestra el paso del tiempo"></figure></div></details>
         <details><summary><span class="number">05</span><h2>100 días no son el final, sino un nuevo comienzo.</h2><span class="toggle" aria-hidden="true">+</span></summary><div class="answer-with-image"><p class="answer">Cuando termina un periodo de 100 días,<br>comienza otra meta.<br><br>Nuestra vida está formada por<br>innumerables <strong>viajes de 100 días</strong>.<br><br>Con ROHD,<br>conserva tus valiosos 100 días<br><strong>como una sola historia.</strong></p><figure class="story-image-wrap"><img class="story-image" src="./images/section-05-intl.png" alt="Personas que comienzan un nuevo viaje de 100 días"></figure></div></details>
-        <section class="download-panel" aria-label="Descargar ROHD"><div><h2>Convierte el registro de 100 días en una historia.</h2><p>Record Of One Hundred Days</p></div><div class="store-links"><a href="https://apps.apple.com/app/id6446820972" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="Descargar en el App Store"></a><a href="https://play.google.com/store/apps/details?id=life.fci.ROHD" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Disponible en Google Play"></a></div></section>
+        <p class="patent-note">※ Patente de Corea n.º 10-2612589, «Terminal inteligente para el logro de objetivos y la formación de hábitos, y método para el logro de objetivos y la formación de hábitos del mismo»</p>
+        <section class="download-panel" aria-label="Descargar ROHD"><div><h2>Convierte el registro de 100 días en una historia.</h2><p>Record of One Hundred Days</p></div><div class="store-links"><a href="https://apps.apple.com/app/id6446820972" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="Descargar en el App Store"></a><a href="https://play.google.com/store/apps/details?id=life.fci.ROHD" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="Disponible en Google Play"></a></div></section>
       </section>
     </main>
 
@@ -275,6 +298,14 @@ function close(){menu.hidden=true;button.setAttribute('aria-expanded','false')}
 button.onclick=()=>{menu.hidden=!menu.hidden;button.setAttribute('aria-expanded',String(!menu.hidden))};
 document.addEventListener('click',event=>{if(!wrapper.contains(event.target))close()});
 wrapper.addEventListener('keydown',event=>{if(event.key==='Escape'){close();button.focus()}});
+})();
+</script><script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'Contraer todo':'Expandir todo';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
 })();
 </script><script src="../assets/image-viewer.js"></script></body>
 </html>
