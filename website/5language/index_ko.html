@@ -6,8 +6,8 @@
   <meta name="description" content="5Language series: 회화앱이 아닙니다. 전문 교재도 아닙니다. 그러나, 외국어 시험 성적의 기본기를 매일 쌓는 앱입니다.">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>5Language series : 외국어 시험 성적의 기본기를 매일 쌓는 앱</title>
-  <link rel="shortcut icon" href="../images/favicon_FCILOGO_W.ico" type="image/x-icon">
-  <link rel="stylesheet" href="../assets/fci-large-text.css">
+  <link rel="shortcut icon" href="./images/favicon_FCILOGO_W.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/fci-large-text.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -25,9 +25,6 @@
     .app-icon img { display:block; width:100%; height:100%; object-fit:contain; padding:6px; }
     .brand-title { min-width:0; flex:1; }
     .brand-title h1 { margin:0; font-size:clamp(1.7rem,4.6vw,2.7rem); line-height:1.18; letter-spacing:-.02em; color:#17305a; }
-    .brand-fci-home { display:block; flex:0 0 auto; width:120px; margin-left:auto; }
-    .brand-fci-home img { display:block; width:100%; height:auto; }
-    .brand-fci-home picture { display:block; }
     .hero-copy { margin:0; padding:16px 20px; border-left:5px solid var(--primary); border-radius:0 12px 12px 0; background:rgba(255,255,255,.8); color:#17305a; font-size:clamp(1rem,2.1vw,1.2rem); font-weight:700; line-height:1.7; }
     .hero-copy strong { color:var(--primary); font-weight:800; }
     .storyline { display:grid; gap:9px; }
@@ -94,6 +91,8 @@
     .app-card .mascot strong { color:var(--dark); }
     .app-card .mascot span { color:var(--muted); font-size:.82rem; }
     .app-card .soon-tag { justify-self:center; }
+    .app-card .privacy-link { justify-self:center; margin:0 0 -4px; color:var(--muted); font-size:.82rem; text-decoration:underline; text-underline-offset:2px; }
+    .app-card .privacy-link:hover { color:var(--dark); }
     .shot-thumb { justify-self:center; display:grid; gap:6px; justify-items:center; margin-top:6px; padding:0; border:0; background:none; color:var(--dark); font:inherit; font-size:.84rem; font-weight:700; cursor:zoom-in; }
     .shot-thumb img { display:block; width:96px; height:auto; border:1px solid var(--line); border-radius:12px; box-shadow:0 6px 16px rgba(23,48,90,.12); transition:transform .15s; }
     .shot-thumb:hover img { transform:translateY(-2px); }
@@ -116,8 +115,6 @@
       .page { padding:18px 12px 24px; }
       .app-icon { width:62px; height:62px; }
       .brand-row { gap:10px; }
-      .brand-fci-home { width:34px; }
-      .brand-fci-home img { content:url("../images/FCI_basic_logo.png"); }
       .hero-copy { padding:13px 15px; }
       .story-body { grid-template-columns:1fr; padding:0 16px 21px; }
       .placeholder { min-height:140px; }
@@ -130,6 +127,7 @@
       .lang-badge { grid-row:span 5; align-self:start; margin:0; }
       .app-card .store-links { justify-content:flex-start; }
       .app-card .soon-tag { justify-self:start; }
+      .app-card .privacy-link { justify-self:start; }
       .shot-thumb { justify-self:start; }
       .lightbox-nav { top:auto; bottom:14px; transform:none; width:42px; height:42px; }
       .lightbox-nav.prev { left:14px; }
@@ -140,9 +138,43 @@
       .download-panel p { font-size:.86rem; }
       .panel-cat { width:64px; height:64px; }
     }
+
+    /* 상단 띠(축소형) + 1.2.0 기준(Dream/RAB 등)에 맞춘 스토리 레이아웃 */
+    .fci-header { background:#101111; color:#f2f1ed; }
+    .fci-header-inner { max-width:1120px; margin:auto; padding:0 18px; height:54px; display:flex; align-items:center; gap:20px; }
+    .fci-header img { width:92px; display:block; }
+    .back-home { color:#a3a6a1; font-size:13px; text-decoration:none; }
+    .fci-controls { margin-left:auto; display:flex; gap:10px; }
+    .fci-controls button { background:transparent; color:#d1d7ca; border:1px solid #303330; border-radius:5px; padding:5px 11px; font:inherit; font-size:13px; cursor:pointer; }
+    body[data-text-size="1"] .text-size-control { border-color:var(--green); color:#f2f1ed; }
+    body { background-repeat:no-repeat; background-size:100% 1290px, 100% 1290px, auto; }
+    .page { padding-top:12px; }
+    .hero { gap:14px; }
+    .intro { gap:10px; }
+    .brand-row { position:relative; }
+    .brand-title { padding-right:44px; }
+    .brand-title h1 { line-height:1.1; }
+    .toggle-all { position:absolute; right:-5px; top:50%; transform:translateY(-50%); width:40px; height:40px; display:grid; place-items:center; background:none; border:0; border-radius:50%; color:var(--dark); font-family:inherit; font-weight:300; font-size:36px; line-height:1; cursor:pointer; padding:0; }
+    .toggle-all span { display:block; }
+    .toggle-all:hover { background:rgba(46,158,79,.10); }
+    .toggle-all.is-open span { transform:rotate(45deg); }
+    .storyline summary { padding-top:14px; padding-bottom:14px; }
+    .download-panel { margin-top:15px; padding-top:16px; padding-bottom:16px; }
+    @media (max-width:640px) {
+      .fci-header-inner { height:46px; padding:0 12px; gap:14px; }
+      .fci-header img { width:76px; }
+      .fci-controls button { padding:4px 9px; font-size:12px; }
+      .page { padding-top:10px; }
+      body { background-size:100% 1128px, 100% 1128px, auto; }
+      .storyline summary { padding-top:12px; padding-bottom:12px; }
+      .download-panel { padding-top:14px; padding-bottom:14px; }
+      .toggle-all { width:34px; height:34px; font-size:30px; }
+      .brand-title { padding-right:36px; }
+    }
   </style>
 </head>
 <body>
+  <header class="fci-header"><div class="fci-header-inner"><a href="../index_ko.html" aria-label="FCI 홈페이지"><img src="./images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_ko.html">← 홈</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="큰 글씨">가+</button></div></div></header>
   <div class="page">
     <main class="hero">
       <section class="intro" aria-label="5Language series 소개">
@@ -151,13 +183,12 @@
           <div class="brand-title">
             <h1>5Language series</h1>
           </div>
-          <a class="brand-fci-home" href="../home/index_ko.html" aria-label="FCI 홈으로 이동"><picture><img src="../images/FCILOGOwithText.png" alt="FCI Factory of Creative Imagination"></picture></a>
+          <button class="toggle-all" type="button" aria-label="모두 펼치기" title="모두 펼치기"><span aria-hidden="true">+</span></button>
         </div>
         <p class="hero-copy">회화앱이 아닙니다. 전문 교재도 아닙니다.<br>그러나, <strong>외국어 시험 성적의 기본기를 매일 쌓는 앱</strong>입니다.</p>
       </section>
 
       <section class="storyline" aria-label="5Language 이야기">
-        <p class="section-heading">제목을 눌러 5Language 이야기를 만나보세요.</p>
 
         <details>
           <summary><span class="number">01</span><h2>외국어 공부, 왜 오래 가지 못할까요?</h2><span class="toggle" aria-hidden="true">+</span></summary>
@@ -234,7 +265,8 @@
                   <h3>5일본어</h3>
                   <p class="level">JLPT N5 · N4 · N3</p>
                   <p class="mascot">마스코트 <strong>요토보 ヨトボ</strong><br><span>読む · 解く · 覚える</span></p>
-                  <div class="store-links"><a href="https://apps.apple.com/kr/app/id6837183291" target="_blank" rel="noopener"><img src="../images/Download_apple.png" alt="5일본어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese" target="_blank" rel="noopener"><img src="../images/Download_google.png" alt="5일본어 Google Play에서 다운로드"></a></div>
+                  <div class="store-links"><a href="https://apps.apple.com/kr/app/id6837183291" target="_blank" rel="noopener"><img src="./images/Download_apple.png" alt="5일본어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailyjapanese&hl=ko&gl=KR" target="_blank" rel="noopener"><img src="./images/Download_google.png" alt="5일본어 Google Play에서 다운로드"></a></div>
+                  <a class="privacy-link" href="/documents/DailyJapanese_Privacy_Policy_KR.html">개인정보처리방침</a>
                   <button class="shot-thumb" type="button" data-shots="./images/screens/ja-01.jpg,./images/screens/ja-02.jpg,./images/screens/ja-03.jpg,./images/screens/ja-04.jpg,./images/screens/ja-05.jpg,./images/screens/ja-06.jpg,./images/screens/ja-07.jpg" data-name="5일본어" aria-label="5일본어 앱 화면 7장 크게 보기"><img src="./images/screens/ja-01.jpg" alt="5일본어 앱 화면" loading="lazy"><span>화면 7장 보기</span></button>
                 </article>
                 <article class="app-card">
@@ -242,7 +274,8 @@
                   <h3>5중국어</h3>
                   <p class="level">HSK 1 · HSK 2 · HSK 3</p>
                   <p class="mascot">마스코트 <strong>두지에지 读解记</strong><br><span>读 · 解 · 记</span></p>
-                  <div class="store-links"><a href="https://apps.apple.com/kr/app/id6839535495" target="_blank" rel="noopener"><img src="../images/Download_apple.png" alt="5중국어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailychinese" target="_blank" rel="noopener"><img src="../images/Download_google.png" alt="5중국어 Google Play에서 다운로드"></a></div>
+                  <div class="store-links"><a href="https://apps.apple.com/kr/app/id6839535495" target="_blank" rel="noopener"><img src="./images/Download_apple.png" alt="5중국어 App Store에서 다운로드"></a><a href="https://play.google.com/store/apps/details?id=com.fciapp.dailychinese&hl=ko&gl=KR" target="_blank" rel="noopener"><img src="./images/Download_google.png" alt="5중국어 Google Play에서 다운로드"></a></div>
+                  <a class="privacy-link" href="/documents/DailyChinese_Privacy_Policy_KR.html">개인정보처리방침</a>
                   <button class="shot-thumb" type="button" data-shots="./images/screens/zh-01.jpg,./images/screens/zh-02.jpg,./images/screens/zh-03.jpg,./images/screens/zh-04.jpg,./images/screens/zh-05.jpg,./images/screens/zh-06.jpg,./images/screens/zh-07.jpg" data-name="5중국어" aria-label="5중국어 앱 화면 7장 크게 보기"><img src="./images/screens/zh-01.jpg" alt="5중국어 앱 화면" loading="lazy"><span>화면 7장 보기</span></button>
                 </article>
               </div>
@@ -330,6 +363,16 @@
       if (event.key === 'ArrowLeft') step(-1);
       if (event.key === 'ArrowRight') step(1);
     });
+  </script>
+  <script src="./assets/large-text.js"></script>
+  <script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'모두 접기':'모두 펼치기';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
+})();
   </script>
 </body>
 </html>
