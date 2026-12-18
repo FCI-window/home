@@ -16,12 +16,9 @@
   <meta name="twitter:title" content="4Habits - DRE&amp;M 習慣記録">
   <meta name="twitter:description" content="明日のDREAMのための、今日のDRE&amp;M">
   <meta name="twitter:image" content="https://www.fciapp.com/dream/images/og-dream-card.png">
-  <title>4Habits - DRE&amp;M 習慣記録 | 4つの良い習慣の、小さな記録</title>
+  <title>4Habits - DRE&amp;M 習慣記録</title>
   <link rel="shortcut icon" href="images/favicon_FCILOGO_W.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/assets/fci-large-text.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f7f8fb;
@@ -140,7 +137,8 @@
 
     .hero-copy {
       margin: -4px 0 0;
-      max-width: 620px;
+      max-width: min(100%, 860px);
+      text-wrap: balance;
       color: #48556b;
       font-size: clamp(1rem, 2vw, 1.16rem);
       font-weight: 700;
@@ -1625,12 +1623,16 @@
 
 body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 .fci-header{background:#101111;color:#f2f1ed}.fci-header-inner{max-width:1180px;margin:auto;padding:0 40px;height:100px;display:flex;align-items:center;gap:28px}.fci-header img{width:135px;display:block}.back-home{color:#a3a6a1;font-size:13px;text-decoration:none}.fci-controls{margin-left:auto;display:flex;gap:10px}.fci-controls button{background:transparent;color:#d1d7ca;border:1px solid #303330;border-radius:5px;padding:9px 14px;font:inherit;font-size:13px}
-.page{width:min(1180px,100%);padding:0 40px 30px}.hero{gap:0}.intro{padding:65px 0 55px;border-bottom:1px solid var(--line)}.brand-row{gap:22px}.app-icon{width:72px;height:72px;border-radius:16px;box-shadow:none}h1{font-size:clamp(30px,3.8vw,48px);font-weight:500;line-height:1.3;letter-spacing:-1.5px}.hero-copy{font-weight:400;line-height:1.8}
+.page{width:min(1180px,100%);padding:0 40px 30px}.hero{gap:0}.intro{padding:65px 0 55px;border-bottom:1px solid var(--line)}.brand-row{gap:22px}.app-icon{width:72px;height:72px;border-radius:16px;box-shadow:none}h1{font-size:clamp(30px,3.8vw,48px);font-weight:700;line-height:1.3;letter-spacing:-1.5px}.hero-copy{font-weight:400;line-height:1.8}
 .storyline{padding-top:40px;gap:0}.section-heading{font-weight:400;margin-bottom:22px}.storyline details{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;margin:0}.storyline details:last-child{border-bottom:1px solid var(--line)}.storyline details[open]{background:transparent;box-shadow:none;border-color:var(--line)}.storyline summary{padding:27px 0;min-height:0;grid-template-columns:55px minmax(0,1fr) 30px;gap:20px}.storyline summary h2{font-size:21px;font-weight:500;line-height:1.6}.storyline .number,.storyline details[open] .number{width:auto;height:auto;background:none;color:var(--app-accent);font-weight:400;letter-spacing:2px}.storyline .toggle,.storyline details[open] .toggle{background:none;border:0;color:var(--app-accent);font-size:25px;font-weight:300;line-height:1;display:grid;place-items:center}.storyline details[open] .toggle{transform:rotate(45deg)}.storyline details[open] summary h2{color:var(--app-accent)}.answer{font-size:17px;line-height:1.95}.footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:40px;padding:25px 0;border-top:1px solid var(--line);font-size:11px}.footer-language{background:transparent;border:1px solid var(--line);border-radius:5px;color:var(--muted);font:inherit;font-size:12px;padding:7px 12px;white-space:nowrap}
 @media(max-width:820px){.fci-header-inner{height:82px;padding:0 24px;gap:18px}.fci-header img{width:100px}.fci-controls button{padding:8px 10px;font-size:12px}.page{padding:0 24px 20px}.intro{padding:40px 0 35px}.brand-row{gap:16px}.app-icon{width:56px;height:56px}h1{font-size:30px}.hero-copy{font-size:14px}.storyline{padding-top:28px}.storyline summary{padding:22px 0;grid-template-columns:28px minmax(0,1fr) 22px;gap:12px}.storyline summary h2{font-size:17px}.answer{font-size:16px;line-height:1.9}}
 
 .footer-legal{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-left:auto}.footer-legal a{font-size:12px;text-decoration:none}.footer-legal a:hover{text-decoration:underline}@media(max-width:640px){.footer{flex-wrap:wrap}.footer-legal{margin-left:0}}
 .language-control{position:relative}.language-menu{position:absolute;right:0;bottom:calc(100% + 8px);min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:5px;z-index:20}.language-menu[hidden]{display:none}.language-menu a{display:block;padding:9px 12px;font-size:14px}.language-menu a:hover{background:var(--surface-soft,#f5f5f0)}
+/* 상단 띠 축소: 데스크톱 54px, 모바일 46px (RAB/ROHD와 동일) + Language 메뉴를 푸터에서 상단 띠로 이동 */
+.fci-header-inner{height:54px;gap:20px}.fci-header img{width:92px}.fci-controls button{padding:5px 11px}
+@media(max-width:820px){.fci-header-inner{height:46px;gap:14px}.fci-header img{width:76px}.fci-controls button{padding:4px 9px}}
+.fci-header .language-menu{top:calc(100% + 8px);bottom:auto;right:0;background:#191b19;border-color:#303330;color:#d1d7ca}.fci-header .language-menu a{color:#d1d7ca;text-decoration:none}.fci-header .language-menu a:hover{background:#252825;color:#f2f1ed}.fci-header .language-menu a[aria-current="page"]{color:#f2f1ed;font-weight:700}
     /* 1.1.0: 네 가지 습관 */
     .four-habits-copy { color: #42536a; font-size: 0.98rem; line-height: 1.7; }
     .four-habits-copy section + section { margin-top: 12px; }
@@ -1678,11 +1680,36 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
     @media (max-width: 820px) { .manual-side { max-width: 420px; } }
 
     /* ja: CJK font and line breaking */
-    html[lang] body { font-family: Arial, "Noto Sans JP", system-ui, sans-serif; word-break: normal; line-break: strict; }
+    html[lang] body { font-family: Arial, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; word-break: normal; line-break: strict; }
+    /* 1.2.0: spacing under the intro and above the stories */
+    .storyline summary { padding-top: 14px; padding-bottom: 14px; }
+    .intro { padding-top: 12px; padding-bottom: 14px; } .storyline { padding-top: 0; } .storyline details:first-of-type { border-top: 0; }
+    @media (max-width: 820px) { .intro { padding-top: 10px; padding-bottom: 12px; } .storyline { padding-top: 0; } .storyline summary { padding-top: 12px; padding-bottom: 12px; } }
+    /* 1.2.0: kicker right above the title */
+    .brand-title .kicker { margin-left: -10px; display: flex; width: fit-content; min-height: 22px; margin-bottom: -6px; position: relative; z-index: 1; }
+    .brand-title h1 { margin-top: 0; }
+    body { background-repeat: no-repeat; background-size: 100% 1290px, 100% 1290px, auto; } @media (max-width: 640px) { body { background-size: 100% 1128px, 100% 1128px, auto; } }
+    /* 1.2.0: tighter download box */
+    .download-panel { padding-top: 16px; padding-bottom: 16px; }
+    @media (max-width: 640px) { .download-panel { padding-top: 14px; padding-bottom: 14px; } }
+    /* 1.2.0: expand/collapse-all button */
+    .intro { position: relative; }
+    .toggle-all { position: absolute; right: -5px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--app-accent, var(--dream)); font-family: inherit; font-weight: 300; font-size: 36px; line-height: 1; cursor: pointer; padding: 0; }
+    .toggle-all span { display: block; }
+    .toggle-all:hover { background: rgba(70,54,200,.08); }
+    .toggle-all.is-open span { transform: rotate(45deg); }
+    @media (max-width: 640px) { .toggle-all { width: 34px; height: 34px; font-size: 30px; } .intro .brand-title { padding-right: 36px; } }
+    /* 1.2.0: cropped screenshot thumbnails */
+    .shot-grid { grid-template-columns: minmax(0, 1fr) 190px; }
+    .shot-crop { position: relative; display: block; width: 190px; aspect-ratio: 500 / 695; overflow: hidden; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 10px 22px rgba(32,36,56,.10); justify-self: end; }
+    .shot-crop img { position: absolute; width: 160%; max-width: none; height: auto; left: -30%; top: -67.6%; display: block; }
+    .zoom-badge { position: absolute; right: 8px; bottom: 8px; width: 26px; height: 26px; border-radius: 50%; background: rgba(16,17,17,.72); color: #fff; font-style: normal; font-size: 15px; line-height: 26px; text-align: center; pointer-events: none; }
+    .storyline summary h2 .fh-d, .storyline summary h2 .fh-r, .storyline summary h2 .fh-e, .storyline summary h2 .fh-m { font-weight: 600; }
+    @media (max-width: 820px) { .shot-grid { grid-template-columns: 1fr; } .shot-crop { justify-self: start; } }
 </style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
-<header class="fci-header"><div class="fci-header-inner"><a href="../index_ja.html" aria-label="FCIホームページ"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_ja.html">← ホーム</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="文字を大きく">가+</button></div></div></header>
+<header class="fci-header"><div class="fci-header-inner"><a href="../index_ja.html" aria-label="FCIホームページ"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_ja.html">← ホーム</a><div class="fci-controls"><button class="header-control" type="button" aria-label="Select language">Language <span aria-hidden="true">⌄</span></button><button class="text-size-control" type="button" aria-label="文字を大きく">가+</button></div></div></header>
   <div class="page">
     <main class="hero">
       <section class="intro" aria-label="4Habitsの紹介">
@@ -1690,15 +1717,15 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
           <img class="app-icon" src="images/DREAM_icon.png" alt="4Habitsアプリのアイコン">
           <div class="brand-title">
             <span class="kicker">DRE&amp;M · Diary · Reading · Exercise &amp; Micro-Habit</span>
-            <h1>4Habits : <span class="hero-title-tagline">4つの良い習慣の、小さな記録</span></h1>
+            <h1>4Habits - <span class="hero-title-tagline">DRE&amp;M 習慣記録</span></h1>
+            <p class="hero-copy">4Habits（DRE&amp;M）は、4つの習慣を1日4マスで記録するアプリです。</p>
           </div>
-
+          <button class="toggle-all" type="button" aria-label="すべて開く" title="すべて開く"><span aria-hidden="true">+</span></button>
+          
         </div>
-        <p class="hero-copy">4Habits（DRE&amp;M）は、4つの習慣を1日4マスで記録するアプリです。</p>
       </section>
 
       <section class="storyline" aria-label="4Habitsのストーリー">
-                <p class="section-heading">6つの短いストーリーで、4Habitsをご紹介します。</p>
 
         <details>
           <summary>
@@ -1707,23 +1734,15 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
           <div class="answer-grid">
-            <p class="answer">ダイエット、月に1冊の読書、感謝日記、水を飲む、朝活…<br class="sentence-break">人それぞれですが、<br>誰でもひとつは心の中にあるはずです。</p>
+            <p class="answer">ダイエット、月に1冊の読書、感謝日記、水を飲む、朝活…<br class="sentence-break">人それぞれですが、<br>分けてみると、結局この4つではないでしょうか？</p>
             <img class="question-illustration zoomable" src="./images/good-habits-question.png" alt="良い習慣を思い浮かべる人と、日記・読書・運動・小さな習慣を表すイラスト">
           </div>
-        </details>
-
-        <details>
-          <summary>
-            <span class="number">02</span>
-            <h2>分けてみると、結局この4つではないでしょうか？</h2>
-            <span class="toggle" aria-hidden="true">+</span>
-          </summary>
           <div class="answer-grid four-habits-grid">
             <div class="four-habits-copy">
               <p class="fh-line"><strong><span class="fh-d">心</span> · Diary</strong><span class="fh-sep"> · </span><span class="fh-desc">一日を振り返ると、心が整います。</span></p>
               <p class="fh-line"><strong><span class="fh-r">頭</span> · Reading</strong><span class="fh-sep"> · </span><span class="fh-desc">1ページ読めば、そのぶん視野が広がります。</span></p>
               <p class="fh-line"><strong><span class="fh-e">体</span> · Exercise</strong><span class="fh-sep"> · </span><span class="fh-desc">体が動けば、一日も動き出します。</span></p>
-              <p class="fh-line"><strong><span class="fh-m">日常</span> · Micro-Habit</strong><span class="fh-sep"> · </span><span class="fh-desc">大きな変化は、小さな習慣から始まります。</span></p>
+              <p class="fh-line"><strong><span class="fh-m">日常</span> · Micro-Habit</strong><span class="fh-sep"> · </span><span class="fh-desc">大きな変化は、小さな一歩から始まります。</span></p>
             </div>
             <img class="question-illustration zoomable" src="./images/dream-story-four.jpg" alt="日記・読書・運動・小さな習慣が4つのマスに整理され、それを指さして笑う人のイラスト">
           </div>
@@ -1731,7 +1750,7 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 
         <details>
           <summary>
-            <span class="number">03</span>
+            <span class="number">02</span>
             <h2>でも、大切なのはこの中のひとつだけでしょうか？</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
@@ -1743,63 +1762,67 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 
         <details>
           <summary>
-            <span class="number">04</span>
-            <h2>4つをひとつに、少しずつ</h2>
+            <span class="number">03</span>
+            <h2>今日の4マス</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="manual-panel with-shots">
-            <div class="manual-copy">
-              <p class="merge-lead">写真1枚、本を1ページ、運動1回、チェック1回で、今日の4マスが埋まります。<br>何日か空いても大丈夫。今日の1マスから、また始めればいいんです。</p>
-              <strong>目標はひとつだけ。<br>「少しでもやって、それを記録しよう！」</strong>
-              <section>
-                <h3><span class="fh-d">心</span> · Diary</h3>
-                <p>写真1枚とひと言。<strong>まとめ表示</strong>で、これまでの日々をひと目で振り返れます。</p>
-              </section>
-              <section>
-                <h3><span class="fh-r">頭</span> · Reading</h3>
-                <p>本を開いて、1ページだけでも。<strong>読書タイマー</strong>がそばにいて、本ごとに進み具合が積み重なります。</p>
-              </section>
-              <section>
-                <h3><span class="fh-e">体</span> · Exercise</h3>
-                <p>あなたは動くだけ。<strong>回数は動きと音で</strong>数えてくれます。</p>
-              </section>
-              <section>
-                <h3><span class="fh-m">日常</span> · Micro-Habit</h3>
-                <p>決めておいた小さな習慣に、チェックをひとつ。チェックするほど<strong>カレンダー</strong>が埋まっていきます。</p>
-              </section>
-              <section>
-                <h3>ホーム画面ウィジェット</h3>
-                <p>アプリを開かなくても、今日の4マスが見えます。</p>
-              </section>
-            </div>
-            <div class="manual-side">
-            <figure class="today-figure"><img class="zoomable" src="./images/v110-four-squares.jpg" alt="Diary・Reading・Exercise・Micro-Habitの4マスに分かれた今日の画面"><figcaption>今日の4マス</figcaption></figure>
-            <div class="store-shots" aria-label="4Habitsのアプリ画面">
-              <img class="zoomable" src="./images/v110-store-diary-ja.jpg" alt="心 · Diary: 写真1枚とひと言で心が整う">
-              <img class="zoomable" src="./images/v110-store-reading-ja.jpg" alt="頭 · Reading: 1日1ページで視野が広がる">
-              <img class="zoomable" src="./images/v110-store-exercise-ja.jpg" alt="体 · Exercise: 1日1回動けば体が目覚める">
-              <img class="zoomable" src="./images/v110-store-micro-ja.jpg" alt="日常 · Micro-Habit: 小さな習慣で毎日にリズムを">
-            </div>
-            <figure class="widget-figure"><img class="zoomable" src="./images/v110-widget41.png" alt="4×1のホーム画面ウィジェット"><figcaption>ホーム画面ウィジェット</figcaption></figure>
-            </div>
+          <div class="answer-grid shot-grid">
+            <p class="answer">4つの習慣は、思うほど難しくありません。<br>目標はたったひとつ。<strong>「少しでもやって、記録しよう！」</strong><br class="sentence-break">写真1枚、1ページ、運動1回、チェック1回で、今日の4マスが埋まります。<br class="sentence-break">数日空いても大丈夫。今日の1マスから、また埋めていけばOKです。<br class="sentence-break">ホーム画面のウィジェットも、うっかり忘れないよう手助けしてくれます。</p>
+            <span class="shot-crop" style="background:rgb(232, 237, 241)"><img class="zoomable" src="./images/v120-ja-03.jpg" alt="今日の4マスのアプリ画面"><i class="zoom-badge" aria-hidden="true">⤢</i></span>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span class="number">04</span>
+            <h2><span class="fh-d">Diary</span>: 一日を振り返ると、心が整います。</h2>
+            <span class="toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="answer-grid shot-grid">
+            <p class="answer">忙しい一日も、代わり映えしない一日も、写真1枚と一言で、どれも特別な「その日」になります。<br class="sentence-break">過ぎた日の記憶を検索したり、まとめて見たり、動画にすることもできます。</p>
+            <span class="shot-crop" style="background:rgb(221, 233, 249)"><img class="zoomable" src="./images/v120-ja-04.jpg" alt="心 · Diaryのアプリ画面"><i class="zoom-badge" aria-hidden="true">⤢</i></span>
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">05</span>
-            <h2>ひとりで続けるのが難しいなら、誰かと一緒に。</h2>
+            <h2><span class="fh-r">Reading</span>: 1ページ読めば、視野が広がります。</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
-          <div class="answer-grid">
-            <p class="answer">小さなグループをつくって、お互いの記録を見ながら応援し合えます。<br>直近7日・30日の記録で、気軽に競い合う楽しさも。<br class="sentence-break">まだグループがなければ、<br><strong class="dream-word">みんなのDRE&amp;M</strong>でほかの人の一日をのぞいてみましょう。</p>
-            <img class="question-illustration zoomable" src="./images/dream-story-reality.png" alt="友だちと一緒に運動しながら応援し合い、4つの習慣がひとつにつながっていく様子">
+          <div class="answer-grid shot-grid">
+            <p class="answer">たくさん読まなくても大丈夫。本を開けたら、それだけで成功です。<br class="sentence-break">読書タイマーで集中して、かんたんな記録で本ごとの進み具合を積み重ねます。読みながら残したいことは、メモにできます。</p>
+            <span class="shot-crop" style="background:rgb(238, 225, 243)"><img class="zoomable" src="./images/v120-ja-05.jpg" alt="頭 · Readingのアプリ画面"><i class="zoom-badge" aria-hidden="true">⤢</i></span>
           </div>
         </details>
 
         <details>
           <summary>
             <span class="number">06</span>
+            <h2><span class="fh-e">Exercise</span>: 体が動けば、一日も動き出します。</h2>
+            <span class="toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="answer-grid shot-grid">
+            <p class="answer">運動は、始めるだけでも大変かもしれません。でも、まずは始めてみましょう。記録はアプリがお手伝いします。<br class="sentence-break">回数は動きと音で数え、時間はタイマーで計ります。<br class="sentence-break">朝のストレッチのように毎日する運動は、ルーティンにして、ひと続きで始めて、ひと続きで記録できます。</p>
+            <span class="shot-crop" style="background:rgb(253, 224, 210)"><img class="zoomable" src="./images/v120-ja-06.jpg" alt="体 · Exerciseのアプリ画面"><i class="zoom-badge" aria-hidden="true">⤢</i></span>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span class="number">07</span>
+            <h2><span class="fh-m">Micro-Habit</span>: 大きな変化は、小さな一歩から。</h2>
+            <span class="toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="answer-grid shot-grid">
+            <p class="answer">水を1杯、3分の瞑想、外国語をひと言。ごく小さな習慣が、一日のリズムをつくります。<br class="sentence-break">決めた習慣に、さっとチェックするだけ。<br class="sentence-break">曜日を決めておけば、休みの日は数えません。</p>
+            <span class="shot-crop" style="background:rgb(212, 241, 237)"><img class="zoomable" src="./images/v120-ja-07.jpg" alt="日常 · Micro-Habitのアプリ画面"><i class="zoom-badge" aria-hidden="true">⤢</i></span>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span class="number">08</span>
             <h2>今日の小さな記録が、明日のあなたをつくります。</h2>
             <span class="toggle" aria-hidden="true">+</span>
           </summary>
@@ -1823,7 +1846,7 @@ body{font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
 
     <footer class="footer">
       <span>© FCI Inc. Factory of Creative Imagination.</span>
-    <div class="footer-legal"><a href="/documents/DREAM_Privacy_Policy_JA.html">プライバシーポリシー</a><a href="/documents/DREAM_TermsandConditions_JA.html">利用規約</a></div><button class="footer-language" type="button" aria-label="Select language">Language ⌄</button></footer>
+    <div class="footer-legal"><a href="/documents/DREAM_Privacy_Policy_JA.html">プライバシーポリシー</a><a href="/documents/DREAM_TermsandConditions_JA.html">利用規約</a></div></footer>
   </div>
 
   <dialog class="image-modal" aria-label="画像を拡大表示">
@@ -1853,6 +1876,14 @@ function close(){menu.hidden=true;button.setAttribute('aria-expanded','false')}
 button.onclick=()=>{menu.hidden=!menu.hidden;button.setAttribute('aria-expanded',String(!menu.hidden))};
 document.addEventListener('click',event=>{if(!wrapper.contains(event.target))close()});
 wrapper.addEventListener('keydown',event=>{if(event.key==='Escape'){close();button.focus()}});
+})();
+</script><script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'すべて閉じる':'すべて開く';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
 })();
 </script><script src="../assets/image-viewer.js"></script></body>
 </html>
