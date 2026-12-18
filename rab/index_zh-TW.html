@@ -190,7 +190,7 @@
 :root{--ink:#292c28;--muted:#6a6e65;--line:#dadcd5;--paper:#fff;--shadow:none;--gold:#718a50;--gold-deep:#516837}
 body{background:#f5f5f0;font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;word-break:keep-all}
 .fci-header{background:#101111;color:#f2f1ed}.fci-header-inner{max-width:1180px;margin:auto;padding:0 40px;height:100px;display:flex;align-items:center;gap:28px}.fci-header img{width:135px;display:block}.back-home{color:#a3a6a1;font-size:13px;text-decoration:none}.fci-controls{margin-left:auto;display:flex;gap:10px}.fci-controls button{background:transparent;color:#d1d7ca;border:1px solid #303330;border-radius:5px;padding:9px 14px;font:inherit;font-size:13px}
-.page{width:min(1180px,100%);padding:0 40px 30px}.hero{gap:0}.intro{padding:65px 0 55px;border-bottom:1px solid var(--line)}.brand-row{gap:22px}.app-icon{width:72px;height:72px;border-radius:16px;box-shadow:none}.brand-copy{gap:14px}h1{font-size:clamp(30px,3.8vw,48px);font-weight:500;letter-spacing:-1.5px;line-height:1.3}.hero-copy{font-weight:400;font-size:17px;line-height:1.8;color:var(--muted)}
+.page{width:min(1180px,100%);padding:0 40px 30px}.hero{gap:0}.intro{padding:65px 0 55px;border-bottom:1px solid var(--line)}.brand-row{gap:22px}.app-icon{width:72px;height:72px;border-radius:16px;box-shadow:none}.brand-copy{gap:14px}h1{font-size:clamp(30px,3.8vw,48px);font-weight:700;letter-spacing:-1.5px;line-height:1.3}.hero-copy{font-weight:400;font-size:17px;line-height:1.8;color:var(--muted)}
 .storyline{padding:40px 0 0;gap:22px}.section-heading{font-weight:400;font-size:14px}.story-list{gap:0}.story-card{border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none}.story-card:last-child{border-bottom:1px solid var(--line)}.story-card[open]{background:transparent;box-shadow:none;border-color:var(--line)}.story-card summary{min-height:0;padding:27px 0;grid-template-columns:55px minmax(0,1fr) 30px;gap:20px}.story-number{width:auto;height:auto;background:none;border-radius:0;color:var(--gold-deep);font-weight:400;letter-spacing:2px}.story-card[open] .story-number{background:none;color:var(--gold-deep)}.story-title{font-size:21px;font-weight:500;line-height:1.6}.chevron{font-weight:400}.story-content{padding:10px 0 38px 75px}.story-layout{gap:40px}.story-copy p{font-size:17px;line-height:1.95;margin-bottom:20px}.story-art-wrap,.story-art{border-radius:8px}.closing{margin-top:60px;padding:40px 0;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none}.closing-copy p{font-weight:500;color:var(--ink)}.closing-copy span{font-weight:400;color:var(--muted)}footer{margin-top:25px;padding:25px 0;font-size:11px}
 @media(max-width:820px){.fci-header-inner{height:82px;padding:0 24px;gap:18px}.fci-header img{width:100px}.fci-controls{gap:8px}.fci-controls button{padding:8px 10px;font-size:12px}.page{padding:0 24px 20px}.intro{padding:40px 0 35px}.brand-row{gap:16px}.app-icon{width:56px;height:56px}.hero-copy{font-size:14px;line-height:1.7}h1{font-size:30px}.storyline{padding-top:28px;gap:18px}.story-card summary{padding:22px 0;grid-template-columns:28px minmax(0,1fr) 22px;gap:12px}.story-title{font-size:17px}.story-content{padding:8px 0 28px}.story-copy p{font-size:16px;line-height:1.9}.story-layout{gap:24px}.closing{margin-top:40px;padding:30px 0}}
 .chevron{font-size:25px;font-weight:300;line-height:1;text-align:center;display:block}
@@ -208,24 +208,59 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:16px}.f
     .shot-dialog::backdrop { background: rgba(0, 0, 0, .75); }
     .shot-dialog img { display: block; max-width: 100%; max-height: 90vh; margin: 0 auto; border-radius: 12px; }
     .shot-close { position: absolute; top: -14px; right: -6px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #fff; color: #333; font-size: 22px; line-height: 1; cursor: pointer; }
-      .patent-line { margin: 12px 0 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+      .patent-line { margin: 0; color: var(--muted, #756a5c); font-size: .8rem; line-height: 1.5; word-break: keep-all; }
+    /* 1.2.0 기준(Dream)에 맞춘 스토리 레이아웃: 간격 축소, 고정 배경, 모두 펼치기 버튼 */
+    .intro { padding-top: 12px; padding-bottom: 14px; }
+    .storyline { padding-top: 0; }
+    .story-list .story-card:first-child { border-top: 0; }
+    .story-card summary { padding-top: 14px; padding-bottom: 14px; }
+    .closing { margin-top: 24px; padding: 16px 30px; border: 0; border-radius: 20px; color: #fff; background: linear-gradient(125deg, var(--gold-deep), var(--gold)); box-shadow: var(--shadow); }
+    .closing p, .closing-copy span { color: #fff; }
+    .closing-copy span { color: rgba(255,255,255,.78); }
+    body { background-repeat: no-repeat; background-size: 100% 1290px, 100% 1290px, auto; }
+    .brand-row { position: relative; }
+    .toggle-all { position: absolute; right: -5px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--gold-deep); font-family: inherit; font-weight: 300; font-size: 36px; line-height: 1; cursor: pointer; padding: 0; }
+    .toggle-all span { display: block; }
+    .toggle-all:hover { background: rgba(166,116,36,.10); }
+    .toggle-all.is-open span { transform: rotate(45deg); }
+    .brand-row .brand-copy { padding-right: 44px; }
+    .patent-line { font-size: .72rem; }
+    .intro .brand-copy { gap: 0; }
+    .intro .brand-copy h1 { line-height: 1.1; }
+    .intro .brand-copy .hero-copy { line-height: 1.45; margin-top: 4px; }
+    .intro .brand-copy .patent-line { line-height: 1.2; margin-bottom: 8px; }
+    @media (max-width: 820px) { .intro { padding-top: 10px; padding-bottom: 12px; } .story-card summary { padding-top: 12px; padding-bottom: 12px; } }
+    @media (max-width: 640px) { body { background-size: 100% 1128px, 100% 1128px, auto; } .closing { padding: 14px 16px; border-radius: 16px; } .toggle-all { width: 34px; height: 34px; font-size: 30px; } .brand-row .brand-copy { padding-right: 36px; } }
+    .patent-spacer { display: block; height: 14px; margin-bottom: 8px; }
+    .patent-note { margin: 20px 0 8px; color: var(--muted, #756a5c); font-size: .86rem; line-height: 1.55; }
+    .patent-note + .closing { margin-top: 0; }
+/* 상단 띠 축소(5language 시험 적용 값과 동일): 데스크톱 54px, 모바일 46px */
+.fci-header-inner{height:54px;gap:20px}.fci-header img{width:92px}.fci-controls button{padding:5px 11px}
+@media(max-width:820px){.fci-header-inner{height:46px;gap:14px}.fci-header img{width:76px}.fci-controls button{padding:4px 9px}}
+/* Language 메뉴를 푸터에서 상단 띠로 이동(FCI 소개 페이지와 동일 구조) */
+.fci-header .language-menu{top:calc(100% + 8px);bottom:auto;right:0;background:#191b19;border-color:#303330;color:#d1d7ca}.fci-header .language-menu a{color:#d1d7ca;text-decoration:none}.fci-header .language-menu a:hover{background:#252825;color:#f2f1ed}.fci-header .language-menu a[aria-current="page"]{color:#f2f1ed;font-weight:700}
+/* 소개 영역 위아래 여백 균형(모두의평가와 통일) */
+.intro{padding-top:14px;padding-bottom:20px}
+.brand-title .hero-copy,.intro .brand-copy .hero-copy{margin-top:8px}
+@media(max-width:820px){.intro .brand-row{margin-bottom:0}}
 </style>
 <link rel="stylesheet" href="../assets/large-text.css?v=white-controls1"><link rel="stylesheet" href="../assets/image-viewer.css"></head>
 <body>
-<header class="fci-header"><div class="fci-header-inner"><a href="../index_zh-TW.html" aria-label="FCI 홈페이지"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_zh-TW.html">← 首頁</a><div class="fci-controls"><button class="text-size-control" type="button" aria-label="큰 글씨">가+</button></div></div></header>
+<header class="fci-header"><div class="fci-header-inner"><a href="../index_zh-TW.html" aria-label="FCI 홈페이지"><img src="../assets/images/FCILOGOwithTextWhite.png" alt="FCI"></a><a class="back-home" href="../index_zh-TW.html">← 首頁</a><div class="fci-controls"><button class="header-control" type="button" aria-label="Select language">Language <span aria-hidden="true">⌄</span></button><button class="text-size-control" type="button" aria-label="큰 글씨">가+</button></div></div></header>
   <div class="page">
     <main class="hero">
-    <section class="intro" aria-label="聖經朗讀錄音介紹"><div class="brand-row"><img class="app-icon" src="../assets/images/Logo_RAB.png" alt="聖經朗讀錄音 App 圖示"><div class="brand-copy"><h1>聖經朗讀錄音</h1><p class="hero-copy">用手指逐節指讀，用眼看、用口讀、用耳聽的聖經</p></div></div>  <p class="patent-line">韓國專利 第10-2322160號《可錄製聖經朗讀的電子裝置及利用該裝置的聖經朗讀錄音方法》</p>
+    <section class="intro" aria-label="聖經朗讀錄音介紹"><div class="brand-row"><img class="app-icon" src="../assets/images/Logo_RAB.png" alt="聖經朗讀錄音 App 圖示"><div class="brand-copy"><span class="patent-spacer" aria-hidden="true"></span><h1>聖經朗讀錄音</h1><p class="hero-copy">用手指逐節指讀，用眼看、用口讀、用耳聽的聖經</p></div><button class="toggle-all" type="button" aria-label="全部展開" title="全部展開"><span aria-hidden="true">+</span></button></div>
       </section>
-    <section class="storyline" aria-label="聖經朗讀錄音故事"><p class="section-heading">點選下面的標題，了解聖經朗讀錄音的故事。</p><div class="story-list">
+    <section class="storyline" aria-label="聖經朗讀錄音故事"><div class="story-list">
       <details class="story-card"><summary><span class="story-number">01</span><h2 class="story-title">你讀過聖經嗎？</h2><span class="chevron" aria-hidden="true">+</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>光是要開始就不容易，讀的時候思緒又不知不覺飄到別處，闔上聖經後連剛讀了什麼都想不起來，你有過這樣的時候嗎？</p><p>你是否不只是用眼睛讀、用耳朵聽，也曾用自己的聲音把聖經讀出來？</p><p>聖經，原本不就是應該大聲讀出來的嗎？</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-01.png" alt="閉合的聖經上方有一個問號"></div></div></div></details>
       <details class="story-card"><summary><span class="story-number">02</span><h2 class="story-title">聖經朗讀錄音，是閱讀聖經的新方式。</h2><span class="chevron" aria-hidden="true">+</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>一節一節用手指指著讀，用眼看、用口讀、用耳聽，就能全心專注在神的話語上。</p><p>每天即使只有3分鐘，也為神和自己留出一段時間。重要的不只是留下錄音檔案，更是留下一段專心讀神話語的時間。</p><p>即使有人聽見而覺得有些尷尬，也可以說：「我正在錄音。」對方會理解的。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03.png" alt="一位女性拿著手機，指著其中一節經文朗讀"></div></div></div></details>
       <details class="story-card"><summary><span class="story-number">03</span><h2 class="story-title">現在，一起讀到最後。</h2><span class="chevron" aria-hidden="true">+</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>在6個月到3年之間，隨心設定通讀的期限，每天都會告訴你今天要讀的經文。</p><p>每天的記錄會留在日曆上，讀經報告可以儲存為圖片，與家人、朋友和團契分享。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-03b-zh-TW.jpg" alt="聖經通讀模式下的應用首頁：今日經文與通讀、錄音進度"></div></div></div></details>
       <details class="story-card"><summary><span class="story-number">04</span><h2 class="story-title">今天，就從一節開始。</h2><span class="chevron" aria-hidden="true">+</span></summary><div class="story-content"><div class="story-layout"><div class="story-copy"><p>讀過的經文會用你的聲音錄下並保存。</p><p>透過 Google Drive 備份與還原錄音，即使更換手機，也能保存珍貴的記錄。</p><p>教會和團契可以一起讀經，舉辦讀經挑戰，彼此鼓勵。</p><p>一節一節匯成一章，一章一章匯成一卷，成為神今天賜給我的話語。</p></div><div class="story-art-wrap"><img class="story-art" src="assets/rab-index2-04.png" alt="人們用手機一起閱讀聖經"><span class="story-art-logo"><img src="../assets/images/Logo_RAB.png" alt="聖經朗讀錄音標誌"></span></div></div><div class="solution-videos"><h3>聖經朗讀錄音，就從這裡開始。</h3><ul class="shot-strip" aria-label="應用程式畫面（左右滑動瀏覽）"><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_01.jpg" aria-label="放大查看應用程式畫面 1"><img src="assets/shots/zh-Hant_01_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 1" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_02.jpg" aria-label="放大查看應用程式畫面 2"><img src="assets/shots/zh-Hant_02_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 2" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_03.jpg" aria-label="放大查看應用程式畫面 3"><img src="assets/shots/zh-Hant_03_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 3" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_04.jpg" aria-label="放大查看應用程式畫面 4"><img src="assets/shots/zh-Hant_04_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 4" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_05.jpg" aria-label="放大查看應用程式畫面 5"><img src="assets/shots/zh-Hant_05_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 5" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_06.jpg" aria-label="放大查看應用程式畫面 6"><img src="assets/shots/zh-Hant_06_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 6" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_07.jpg" aria-label="放大查看應用程式畫面 7"><img src="assets/shots/zh-Hant_07_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 7" loading="lazy" width="300" height="652"></button></li><li><button type="button" class="shot-btn" data-full="assets/shots/zh-Hant_08.jpg" aria-label="放大查看應用程式畫面 8"><img src="assets/shots/zh-Hant_08_thumb.jpg" alt="聖經朗讀錄音應用程式畫面 8" loading="lazy" width="300" height="652"></button></li></ul><dialog class="shot-dialog"><button type="button" class="shot-close" aria-label="關閉">×</button><img alt=""></dialog></div></div></details>
     </div></section>
-    <section class="closing" aria-label="聖經朗讀錄音下載"><div class="closing-copy"><p>專心於一節經文，<br>用手、眼、口、耳，全心投入。</p><span>從觀看、聆聽聖經，到親口讀出聖經。</span></div><div class="store-links"><a href="https://apps.apple.com/app/id1554443046" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="從 App Store 下載"></a><a href="https://play.google.com/store/apps/details?id=life.fci.recordaloudbible" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="在 Google Play 取得"></a></div></section>
+    <p class="patent-note">※ 韓國專利 第10-2322160號《可錄製聖經朗讀的電子裝置及利用該裝置的聖經朗讀錄音方法》</p>
+      <section class="closing" aria-label="聖經朗讀錄音下載"><div class="closing-copy"><p>專心於一節經文，<br>用手、眼、口、耳，全心投入。</p><span>從觀看、聆聽聖經，到親口讀出聖經。</span></div><div class="store-links"><a href="https://apps.apple.com/app/id1554443046" target="_blank" rel="noopener"><img src="../assets/images/Download_apple.png" alt="從 App Store 下載"></a><a href="https://play.google.com/store/apps/details?id=life.fci.recordaloudbible" target="_blank" rel="noopener"><img src="../assets/images/Download_google.png" alt="在 Google Play 取得"></a></div></section>
   </main>
-    <footer><span>© FCI Inc. Factory of Creative Imagination.</span><div class="footer-actions"><a href="/documents/RAB_Privacy_Policy_ZH-TW.html">隱私權政策</a><a href="/documents/RAB_TermsandConditions_ZH-TW.html">使用條款</a><button class="footer-language" type="button" aria-label="Select language">Language ⌄</button></div></footer>
+    <footer><span>© FCI Inc. Factory of Creative Imagination.</span><div class="footer-actions"><a href="/documents/RAB_Privacy_Policy_ZH-TW.html">隱私權政策</a><a href="/documents/RAB_TermsandConditions_ZH-TW.html">使用條款</a></div></footer>
   </div>
   <!-- 다국어 버전 제작 시 위 영상 블록과 함께 아래 영상 재생 스크립트도 제거합니다. -->
   
@@ -283,6 +318,14 @@ function close(){menu.hidden=true;button.setAttribute('aria-expanded','false')}
 button.onclick=()=>{menu.hidden=!menu.hidden;button.setAttribute('aria-expanded',String(!menu.hidden))};
 document.addEventListener('click',event=>{if(!wrapper.contains(event.target))close()});
 wrapper.addEventListener('keydown',event=>{if(event.key==='Escape'){close();button.focus()}});
+})();
+</script><script>
+(() => {
+const b=document.querySelector('.toggle-all');if(!b)return;
+const ds=()=>[...document.querySelectorAll('.storyline details')];
+const sync=()=>{const all=ds().every(d=>d.open);b.classList.toggle('is-open',all);const t=all?'全部收合':'全部展開';b.setAttribute('aria-label',t);b.title=t};
+b.onclick=()=>{const open=!ds().every(d=>d.open);ds().forEach(d=>d.open=open);sync()};
+ds().forEach(d=>d.addEventListener('toggle',sync));
 })();
 </script><script src="../assets/image-viewer.js"></script></body>
 </html>
