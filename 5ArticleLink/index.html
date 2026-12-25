@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>매일독해 | FCI</title>
+  <meta name="robots" content="noindex" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FCI" />
+  <meta property="og:title" content="매일독해" />
+  <meta property="og:description" content="매일 짧은 글 하나를 소리 내어 읽기" />
+  <meta property="og:url" content="https://www.fciapp.com/5ArticleLink/" />
+  <meta property="og:image" content="https://www.fciapp.com/5language/images/dailyarticle-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="매일독해" />
+  <meta name="twitter:description" content="매일 짧은 글 하나를 소리 내어 읽기" />
+  <meta name="twitter:image" content="https://www.fciapp.com/5language/images/dailyarticle-card.png" />
+</head>
+<body>
+  <!-- The 매일독해 app's Share button sends this address: it opens the store of the phone it is opened on. -->
+  <p id="message">매일독해는 곧 출시돼요.</p>
+  
+  <script>
+    const IOS_URL = null; // 출시 후 App Store 주소. 그 전에는 모두 이 페이지에 남아요.
+    const ANDROID_URL = null; // 출시 후 "https://play.google.com/store/apps/details?id=com.fciapp.dailyarticle"
+    const messages = { ko: "매일독해는 곧 출시돼요.", ja: "まもなく公開します。", en: "Coming soon." };
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language || "ko"];
+    const first = String(languages[0] || "ko").toLowerCase();
+    const language = first.startsWith("ja") ? "ja" : first.startsWith("en") ? "en" : "ko";
+    document.documentElement.lang = language;
+    document.getElementById("message").textContent = messages[language];
+    const ua = navigator.userAgent || navigator.vendor || "";
+    // iPadOS reports itself as a Mac; a touch screen tells it apart.
+    const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    if (/android/i.test(ua) && ANDROID_URL) window.location.replace(ANDROID_URL);
+    else if (ios && IOS_URL) window.location.replace(IOS_URL);
+    else if (!/android/i.test(ua) && !ios) window.location.replace("https://www.fciapp.com/5language/"); // a computer
+  </script>
+</body>
+</html>
