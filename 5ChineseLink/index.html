@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>5中文 | FCI</title>
+  <meta name="robots" content="noindex" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FCI" />
+  <meta property="og:title" content="5中文" />
+  <meta property="og:description" content="HSK 읽기·풀기·단어를 하루 5문제씩" />
+  <meta property="og:url" content="https://www.fciapp.com/5ChineseLink/" />
+  <meta property="og:image" content="https://www.fciapp.com/5language/images/5chinese-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="5中文" />
+  <meta name="twitter:description" content="HSK 읽기·풀기·단어를 하루 5문제씩" />
+  <meta name="twitter:image" content="https://www.fciapp.com/5language/images/5chinese-card.png" />
+</head>
+<body>
+  <!-- The 5中文 app's Share button sends this address: it opens the store of the phone it is opened on. -->
+  <p id="message">앱 스토어로 이동하고 있어요…</p>
+  <p><a href="https://apps.apple.com/kr/app/id6839535495">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fciapp.dailychinese">Google Play</a></p>
+  <script>
+    const IOS_URL = "https://apps.apple.com/kr/app/id6839535495?ct=app_share&mt=8";
+    const ANDROID_URL = "https://play.google.com/store/apps/details?id=com.fciapp.dailychinese&referrer=utm_source%3Dapp_share%26utm_medium%3Dshare_button";
+    const messages = { ko: "앱 스토어로 이동하고 있어요…", zh: "正在跳转到应用商店……", zhHant: "正在跳轉到應用程式商店……", en: "Redirecting to the app store..." };
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language || "ko"];
+    const first = String(languages[0] || "ko").toLowerCase();
+    const language = first.startsWith("zh") ? (/tw|hk|mo|hant/.test(first) ? "zhHant" : "zh") : first.startsWith("en") ? "en" : "ko";
+    document.documentElement.lang = language;
+    document.getElementById("message").textContent = messages[language];
+    const ua = navigator.userAgent || navigator.vendor || "";
+    // iPadOS reports itself as a Mac; a touch screen tells it apart.
+    const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    if (/android/i.test(ua)) window.location.replace(ANDROID_URL);
+    else if (ios) window.location.replace(IOS_URL);
+    else window.location.replace("https://www.fciapp.com/5language/"); // a computer: the 5Language series page
+  </script>
+</body>
+</html>
