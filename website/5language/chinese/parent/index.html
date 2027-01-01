@@ -7,37 +7,45 @@
 *{box-sizing:border-box;margin:0}body{font-family:-apple-system,"PingFang SC","Apple SD Gothic Neo","Noto Sans SC","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;font-size:16px}
 header{background:var(--ink);color:#fff;padding:12px 20px;font-weight:700}
 main{max-width:850px;margin:0 auto;padding:16px 16px 48px}
-.top{display:flex;align-items:center;gap:12px;margin:8px 0 16px}.top img{width:48px;height:48px;border-radius:11px}.top .t{flex:1;text-align:center}.top h1{font-size:20px;color:var(--ink)}.top .sub{color:var(--textMuted);font-size:13px}
-.tabs{display:flex;gap:8px;margin:0 0 16px}.tabs button{flex:1;padding:8px 6px;border:1.5px solid var(--borderStrong);border-radius:12px;background:#fff;color:var(--ink);font-size:15px;cursor:pointer;line-height:1.3}.tabs button small{display:block;font-size:11px;color:var(--textMuted)}.tabs button.on{background:var(--tintStrong);border-color:var(--accent)}
-.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:12px}.metric{grid-column:span 2;background:var(--tint);border-radius:18px;padding:14px 8px;text-align:center;min-width:0}.metric.d,.metric.l{grid-column:span 3}
-@media(min-width:760px){.metric{grid-column:span 1}.metric.d{grid-column:span 2}.metric.l{grid-column:span 1}}
-.metric .n{font-size:13px;color:var(--textMuted)}.metric .big{font-size:25px;font-weight:700;color:var(--ink);margin-top:6px}.metric .big small{font-size:14px;font-weight:600;color:var(--textMuted)}
-.pair{display:flex;margin-top:6px}.pair div{flex:1}.pair b{display:block;font-size:25px;color:var(--ink)}.pair span{font-size:12px;color:var(--textMuted)}
-.card{background:#fff;border-radius:20px;padding:16px 22px;margin:16px 0;border:1px solid var(--border)}.card h2{font-size:17px;color:var(--ink)}.card h2 small{font-size:12px;font-weight:400;color:var(--textMuted);margin-left:6px}
-.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.head .sum{text-align:right}.head .sum b{display:block;font-size:22px;line-height:26px;color:var(--ink)}.head .sum span{font-size:12px;color:var(--textMuted)}
-.note{font-size:12px;color:var(--textMuted);line-height:1.6}.sub2{font-size:13px;font-weight:700;color:var(--textMuted);margin:10px 0 2px}.empty{color:var(--textMuted);padding:12px 0}
-.bar{margin:10px 0}.bar .row{display:flex;justify-content:space-between;font-size:13px;color:var(--inkSoft);gap:8px}.track{height:8px;background:var(--tint);border-radius:4px;overflow:hidden;margin-top:4px}.track i{display:block;height:100%;background:var(--accent);border-radius:4px}
-.eval{margin-top:14px;border-top:1px solid var(--border);padding-top:12px}.eval b{font-size:13px;color:var(--inkSoft)}
-.legend{display:flex;gap:16px;justify-content:flex-end;font-size:13px;font-weight:600;margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
-.stack{position:relative;height:130px;display:flex;align-items:flex-end;border-bottom:1px solid var(--border);margin-top:6px}.stack .slot{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.stack .b{width:65%;max-width:28px;border-radius:8px 8px 3px 3px;overflow:hidden;display:flex;flex-direction:column}
-.goal{position:absolute;left:0;right:0;height:0;border-top:1px dashed var(--textFaint);pointer-events:none}.goal span{position:absolute;right:0;top:-14px;font-size:10px;color:var(--textMuted)}
-.axisx{display:flex;font-size:11px;color:var(--ink);margin:4px 0 2px}.axisx span{flex:1;text-align:center}.axisx.ends{justify-content:space-between}.axisx.ends span{flex:none}
-svg.line{width:100%;height:auto;display:block;margin-top:8px}svg.line text{font-family:inherit}
-.cols{display:block}@media(min-width:760px){main{max-width:1000px}.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}.cols .card{margin-top:0}.cols .col>.card+.card{margin-top:16px}}
-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:6px 4px;border-bottom:1px solid var(--tint);text-align:left}th{color:var(--textMuted);font-weight:700}td.n,th.n{text-align:right}
-table.dt th{white-space:nowrap;font-size:12px}@media(max-width:420px){table.dt th{font-size:10.5px}table.dt th,table.dt td{padding:6px 2px}}table.dt th.c,table.dt td.n{text-align:center}table.dt tr.click{cursor:pointer}table.dt tr.today td{background:var(--tintSoft)}table.dt td.z{color:#b7a9c4}
-table.dt tr.avg td{font-weight:700;border-top:2px solid var(--tint)}table.dt tr.avg.per td{border-top:0}table.dt tr.avg td.w{font-weight:400}table.dt tr.all td{background:var(--tintStrong);font-weight:800;border-bottom:0}table.dt tr.all td.v{text-align:right;font-size:17px}
+.top{display:flex;align-items:center;gap:12px;margin:8px 0 16px}.top img{width:48px;height:48px;border-radius:11px}.top .t{flex:1;text-align:center;min-width:0}.top h1{font-size:19px;line-height:1.3;color:var(--ink)}.top .days{color:var(--textMuted);font-size:14px;margin-top:2px}
+.lv{width:48px;height:48px;border:1px solid var(--borderStrong);border-radius:11px;text-align:center;display:flex;flex-direction:column;justify-content:center}.lv span{font-size:12px;line-height:15px;color:var(--textMuted)}.lv b{font-size:18px;line-height:22px}
+.tabs{display:flex;gap:8px;margin:0 0 20px}.tabs button{flex:1;min-width:0;padding:8px 2px;border:1.5px solid #fff;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer;line-height:1.3}.tabs button:first-child:nth-last-child(4){flex:.7}.tabs button small{display:block;font-size:11px;color:var(--textMuted);white-space:nowrap}.tabs button.on{background:var(--tintStrong);border-color:var(--accent);font-weight:700}.tabs button.on small{font-weight:400}
+.metrics{display:flex;gap:12px}.metric{flex:1;min-width:0;background:var(--tint);border-radius:18px;padding:10px 4px;text-align:center}.metric .n{font-size:13px;color:var(--textMuted);word-break:keep-all}.metric .n.long{font-size:11px;letter-spacing:-.3px;white-space:nowrap}.metric .big{font-size:25px;line-height:30px;font-weight:700;margin-top:8px}.metric .what{font-size:14px;font-weight:600}
+.top button.days{display:block;margin:2px auto 0;padding:0;border:0;background:none;font:inherit;font-size:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}.top button.days:active{color:var(--accentStrong)}@media(hover:hover){.top button.days:hover{color:var(--accentStrong)}}.top button.days:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+button.metric{position:relative;display:block;border:0;font:inherit;line-height:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s}button.metric:active{background:var(--tintStrong)}@media(hover:hover){button.metric:hover{background:var(--tintStrong)}}button.metric:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{scroll-margin-top:12px;transition:box-shadow .3s}.card.flash{box-shadow:0 0 0 2px var(--accent)}.card h2:focus{outline:none}
+.metric.open{--fill:var(--tint);box-shadow:inset 0 0 0 1.5px var(--fill);background:linear-gradient(to top,var(--fill) var(--done),#fff var(--done))}button.metric.open:active{--fill:var(--tintStrong)}@media(hover:hover){button.metric.open:hover{--fill:var(--tintStrong)}}
+.card{background:#fff;border-radius:20px;padding:12px 20px;margin:16px 0;border:1px solid var(--border)}.card h2{font-size:17px}.card h2 small{font-size:13px;font-weight:400;color:var(--textMuted)}.card.kind{text-align:center;padding:26px 20px}.card.kind b{font-size:17px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:6px}.head .sum{text-align:right}.head .sum b{display:block;font-size:22px;line-height:26px}.head .sum span{display:block;font-size:12px;line-height:16px;color:var(--textMuted)}
+.note{font-size:12px;color:var(--textMuted);line-height:1.6;word-break:keep-all}.note.center{text-align:center;margin-top:10px}.card>.note:last-child{margin-top:8px}.head.beside{align-items:center}.ask{position:relative;top:-2.5px;flex:none;width:24px;height:24px;margin:0;padding:0;border:1.5px solid var(--textMuted);border-radius:50%;background:none;color:var(--textMuted);font:inherit;font-size:17px;line-height:25px;font-weight:700;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent}.ask::after{content:'';position:absolute;inset:-12px}.ask:active{background:var(--tintStrong)}@media(hover:hover){.ask:hover{border-color:var(--accentStrong);color:var(--accentStrong)}}.ask:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.sub2 span{font-weight:400}.sub2{font-size:13px;font-weight:700;color:var(--textMuted);margin:10px 0 2px}.empty{color:var(--textMuted);padding:12px 0;font-size:14px}.foot{text-align:center;font-size:12px;color:var(--textMuted);margin-top:18px}
+.two{display:flex;justify-content:space-between;font-size:13px;color:var(--inkSoft);gap:8px;padding:4px 0}.bar{margin:14px 0 18px}.bar+.sub2,.eval+.sub2{margin-top:22px}.bar .two{padding:0}.track{height:8px;background:var(--tint);border-radius:4px;overflow:hidden;margin-top:4px}.track i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.streak{text-align:center;font-weight:700;margin:16px 0 0}.title{display:flex;gap:8px;padding:3px 0;font-size:16px}.title i{font-style:normal;color:var(--accentStrong);font-weight:700}.title span{word-break:keep-all}.say{font-size:15px;color:var(--inkSoft);padding:4px 0;word-break:keep-all}
+.trio .card{min-width:0}.trio .track{margin:4px 0 8px}.title span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-width:0;overflow-wrap:anywhere}
+@media(min-width:760px){.trio{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.trio .card{margin:0}.trio>div:last-child{display:flex;flex-direction:column;gap:16px}.trio>div:last-child .card{flex:1}}
+.level{margin:4px 0 16px}.level .step{font-size:13px;font-weight:700;color:var(--textMuted);line-height:18px}.level .name{font-size:15px;line-height:21px;color:var(--inkSoft);word-break:keep-all;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.level .two{padding:5px 0 0;line-height:18px}.level .track{margin:3px 0 0;background:var(--tintStrong)}#pop .levels{margin:2px 0}
+.chart-head{display:flex;align-items:flex-end;gap:10px}.chart-head .sub2{flex:1;margin-bottom:0}.legend.key{gap:10px;font-size:11px;font-weight:400;color:var(--textMuted);line-height:18px;margin:0}.legend.key i{margin-right:4px}
+.cells{display:flex;gap:8px;margin:6px 0 4px}.cells i{flex:1;height:16px;border-radius:8px;background:var(--tintStrong)}.cells i.on{background:var(--accent)}
+.split{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-top:8px}.split i{display:block}
+.eval{margin-top:6px}.eval b{font-size:13px;color:var(--inkSoft)}
+.legend{display:flex;gap:16px;justify-content:flex-end;font-size:13px;font-weight:600;margin-top:4px}.legend.mid{justify-content:center;flex-wrap:wrap;gap:4px 14px;font-weight:400;font-size:12px;color:var(--textMuted);margin:10px 0 4px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.axisx.beside,.stack{margin-right:14px!important}.stack{position:relative;height:130px;display:flex;align-items:flex-end;border-bottom:1px solid var(--border);margin-top:18px}.stack .slot{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.stack .b{width:65%;max-width:28px;border-radius:8px 8px 3px 3px;overflow:hidden;display:flex;flex-direction:column}
+.goal{position:absolute;left:0;right:0;height:0;border-top:1px dashed var(--textFaint);pointer-events:none}.goal span{position:absolute;right:-14px;top:-6px;font-size:10px;line-height:12px;color:var(--textMuted)}
+.axisx{display:flex;font-size:12px;margin:4px 0 2px}.axisx span{flex:1;text-align:center}.axisx.ends{justify-content:space-between}.axisx.ends span{flex:none}
+svg.line{width:100%;height:auto;display:block;margin-top:4px}svg.line text{font-family:inherit}
+.cols{display:block}@media(min-width:760px){main{max-width:1000px}.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start;margin-top:16px}.cols .card{margin-top:0}.cols .col>.card+.card{margin-top:16px}}
+.head.beside .count{flex:1;font-size:15px;color:var(--inkSoft);padding-top:1px}.head.beside{gap:10px}.ask-row{display:flex;align-items:center;justify-content:space-between}.ask.small{width:18px;height:18px;font-size:12.5px;line-height:17px;border-width:1.3px;top:0}.ask.small::after{inset:-13px}
+.prac{display:flex;margin:4px 0 8px}.prac .names{flex:none;width:30px;font-size:13px;font-weight:600;color:var(--inkSoft)}.prac .names div{height:24px;line-height:24px;margin-bottom:2px}.prac .names.ends{width:26px;text-align:right;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}.prac .mid{flex:1;min-width:0}
+.pbars{display:flex}.pday{flex:1;min-width:0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}.pday i{display:block;width:72%;min-width:3px;max-width:26px;height:24px;margin:0 auto 2px;background:var(--tintStrong)}.pday i.on{background:var(--accent)}.pday i:first-child{border-radius:min(5px,24%) min(5px,24%) 0 0/5px 5px 0 0}.pday i:last-child{border-radius:0 0 min(5px,24%) min(5px,24%)/0 0 5px 5px}.pday:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:4px}@media(hover:hover){.pday:hover{opacity:.75}}
 #pop{position:fixed;inset:0;background:#0006;display:flex;align-items:center;justify-content:center;padding:20px;z-index:10}
-#pop .box{background:var(--bg);border-radius:16px;padding:18px;width:100%;max-width:420px}#pop h3{font-size:17px;color:var(--ink)}
-#pop .eq{display:flex;margin-top:6px;font-size:16px;line-height:1.5}#pop .eq b{width:58px}#pop .eq i{width:22px;font-style:normal}#pop .eq span{flex:1}#pop .eqr{text-align:right;font-size:16px;line-height:1.5}
-#pop .note{margin-top:10px}#pop button{display:block;margin:14px 0 0 auto;border:0;background:none;color:var(--ink);font-weight:700;font-size:15px;padding:6px 10px}
+#pop .box{background:var(--bg);border-radius:16px;padding:18px;width:100%;max-width:420px;max-height:100%;overflow-y:auto}#pop h3{font-size:17px}
+#pop .eq{display:flex;margin-top:6px;font-size:15px;line-height:1.5}#pop .eq b{width:48px;flex:none}#pop .eq span{flex:1;word-break:keep-all}
+#pop .note{margin-top:10px}#pop .say{padding:6px 0 0}#pop .track.tall{height:10px;border-radius:5px;background:var(--tintStrong);margin-top:8px}#pop .track.tall i{border-radius:0}#pop .say.strong{font-weight:700;color:var(--ink)}#pop .sub2{margin-top:18px}#pop .rule{display:flex;justify-content:space-between;gap:12px;font-size:15px;line-height:23px;padding:8px 0;border-bottom:1px solid var(--border);color:var(--inkSoft)}#pop .rule b{color:var(--ink)}@media(max-width:359px){#pop .rule small{display:block}}#pop .rule{align-items:center}#pop .rule b{flex:none}#pop .rule small{white-space:nowrap;font-size:inherit;color:var(--textMuted)}#pop .body.day{min-height:150px}#pop .days{display:flex;align-items:center;margin:-8px -10px 0}#pop .days h3{flex:1;text-align:center}#pop button.arrow{width:44px;height:44px;margin:0;padding:0 0 4px;border:0;background:none;font-size:28px;font-weight:400;line-height:40px;color:var(--ink);cursor:pointer}#pop button.arrow:disabled{color:var(--borderStrong);cursor:default}#pop button.close{display:block;margin:14px 0 0 auto;border:0;background:none;color:var(--ink);font:inherit;font-weight:700;font-size:15px;padding:6px 10px}
 #msg{text-align:center;padding:60px 16px;color:var(--textMuted)}
-ruby{ruby-position:over}rt{font-size:.6em;font-weight:400;color:var(--textMuted);letter-spacing:0}
 </style></head><body>
 <header>5中文</header>
-<main><div id="msg">리포트를 불러오는 중입니다…</div><div id="app" hidden></div></main>
+<main><div id="msg">리포트를 불러오고 있어요…</div><div id="app" hidden></div></main>
 <script>
-// Set to the deployed getParentReport address (Cloud Functions, asia-northeast3).
+// The deployed getParentReport address (Cloud Functions, asia-northeast3). The same page as 5English 1.2.0, with the app's Chinese names.
 var ENDPOINT = 'https://asia-northeast3-dailychinese00.cloudfunctions.net/getParentReport';
 var $ = function (id) { return document.getElementById(id); };
 function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
@@ -50,60 +58,110 @@ var PAL = {
   hsk2: { ink: '#1F4A48', inkSoft: '#2E4544', textMuted: '#566E6C', textFaint: '#788B89', accentStrong: '#2A6C66', accent: '#357D76', accentLight: '#9CCAC4', borderStrong: '#C9E0DC', border: '#D5E8E5', tint: '#EBF5F3', tintStrong: '#E2F0ED', tintSoft: '#F3F9F8' },
   hsk3: { ink: '#4A1E3A', inkSoft: '#43303D', textMuted: '#77606E', textFaint: '#887784', accentStrong: '#7A2E5E', accent: '#8E4372', accentLight: '#C79AB6', borderStrong: '#E3CCDA', border: '#EBD8E3', tint: '#F7EDF3', tintStrong: '#F2E4EC', tintSoft: '#FAF4F8' }
 };
+// the app's picture (读解记)
+var LOGO = '/5language/images/dujieji-192.png';
 function applyTheme(id) { var p = PAL[id] || PAL.hsk1, root = document.documentElement; if (!root || !root.style) return; Object.keys(p).forEach(function (k) { root.style.setProperty('--' + k, p[k]); }); }
 var WEEK = ['日', '一', '二', '三', '四', '五', '六'];
-function shortDay(d) { return Number(d.slice(5, 7)) + '/' + Number(d.slice(8)); } // 11/14
-// Table dates: two digits so the rows line up, e.g. 11/03(二).
-function tableDay(d) { return d.slice(5, 7) + '/' + d.slice(8) + '(' + weekday(d) + ')'; }
-// Chinese with its pinyin above (as in the app). A node can be placed once, so each call makes a new one.
-function zh(text, py) {
-  var chars = text.split(''), syl = py.split(' '), r = document.createElement('ruby');
-  // one syllable over each character when the counts match (so a long reading does not spread the word apart)
-  (syl.length === chars.length ? chars : [text]).forEach(function (c, i) { var rt = document.createElement('rt'); r.appendChild(document.createTextNode(c)); rt.textContent = syl.length === chars.length ? syl[i] : py; r.appendChild(rt); });
-  return r;
+// The three parts as in the app (src/lib/labels.js partLabels), the same in every course; the Korean beside the card titles.
+function partsOf() { return { read: '读', solve: '解', memorize: '记' }; }
+var P = partsOf(), KO = {};
+function num(d, a, b) { return Number(d.slice(a, b)); }
+function md(d) { return num(d, 5, 7) + '월 ' + num(d, 8, 10) + '일'; }
+function dot(d) { return num(d, 5, 7) + '.' + num(d, 8, 10); }
+function weekday(d) { return WEEK[new Date(num(d, 0, 4), num(d, 5, 7) - 1, num(d, 8, 10)).getDay()]; }
+// 2026년 12월 17일–23일, 2026년 11월 24일–12월 23일
+function range(a, b) {
+  if (a === b) return num(b, 0, 4) + '년 ' + md(b);
+  if (a.slice(0, 7) === b.slice(0, 7)) return num(a, 0, 4) + '년 ' + md(a) + '–' + num(b, 8, 10) + '일';
+  return num(a, 0, 4) + '년 ' + md(a) + '–' + (a.slice(0, 4) === b.slice(0, 4) ? '' : num(b, 0, 4) + '년 ') + md(b);
 }
-// An element from a list of strings and nodes, e.g. line(['读', ' · 소리 내어 읽기'], 'n').
-function line(items, cls, tag) { var e = el(tag || 'div', null, cls); items.forEach(function (x) { e.appendChild(typeof x === 'string' ? document.createTextNode(x) : x); }); return e; }
-// The three parts of a day, the same in every course: 读 解 记 (the mascot's name 读解记).
-function partsOf() { return { read: function () { return zh('读', 'dú'); }, solve: function () { return zh('解', 'jiě'); }, memorize: function () { return zh('记', 'jì'); } }; }
-function weekday(d) { var p = d.split('-').map(Number); return WEEK[new Date(p[0], p[1] - 1, p[2]).getDay()]; }
+function shortRange(a, b) { return a === b ? dot(a) : a.slice(0, 4) !== b.slice(0, 4) ? a.slice(2, 4) + '.' + dot(a) + '부터' : dot(a) + '–' + dot(b); }
 function pct(c, t) { return t ? Math.round(100 * c / t) + '%' : '—'; }
-function fmtDays(v) { return v % 1 === 0 ? String(v) : v.toFixed(1); }
+function p0(v) { return Math.round(v || 0) + '%'; }
 function comma(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+function has(v) { return v !== null && v !== undefined; }
 var data = null;
-function card(title, sub) { var c = el('div', null, 'card'), h = typeof title === 'string' ? el('h2', title) : line(title, null, 'h2'); if (sub) h.appendChild(el('small', sub)); c.appendChild(h); return c; }
-function bar(title, correct, total) { var b = el('div', null, 'bar'), row = el('div', null, 'row'), tr = el('div', null, 'track'), i = el('i'); row.appendChild(el('span', title)); row.appendChild(el('span', pct(correct, total) + ' · ' + correct + '/' + total)); i.style.width = total ? (correct * 100 / total) + '%' : '0%'; tr.appendChild(i); b.appendChild(row); b.appendChild(tr); return b; }
-// Line chart of the daily read-aloud accuracy (0-100): the range starts just under the lowest result, a week shows each value and weekday, a longer period the first and last date.
-function chartMin(values) {
-  var rec = values.filter(function (v) { return v !== null && v !== undefined; });
-  if (!rec.length) return 0;
-  return Math.min(60, Math.max(0, Math.floor((Math.min.apply(null, rec) - 5) / 20) * 20));
+// A white card: the name of the part at the left, its number and what the number is at the right.
+function card(title, value, caption) {
+  var c = el('div', null, 'card'), h = el('div', null, 'head'), h2 = el('h2', title); h2.dataset.title = title; if (KO[title]) h2.appendChild(el('small', ' · ' + KO[title])); h.appendChild(h2);
+  if (has(value)) { var s = el('div', null, 'sum'); s.appendChild(el('b', value)); s.appendChild(el('span', caption)); h.appendChild(s); }
+  c.appendChild(h); return c;
 }
-function lineChart(points) {
-  var W = 600, H = 140, PAD = 16, n = points.length, min = chartMin(points.map(function (p) { return p.value; }));
-  var x = function (i) { return PAD + (n > 1 ? (W - 2 * PAD) * i / (n - 1) : (W - 2 * PAD) / 2); };
-  var y = function (v) { return PAD + (H - 2 * PAD) * (1 - (v - min) / (100 - min)); };
-  var rec = []; points.forEach(function (p, i) { if (p.value !== null && p.value !== undefined) rec.push({ i: i, day: p.day, v: p.value, px: x(i), py: y(p.value) }); });
-  var week = n <= 7, s = svg('svg', { 'class': 'line', viewBox: '0 0 ' + W + ' ' + (H + 22), role: 'img' });
-  for (var t = min; t <= 100; t += 20) { s.appendChild(svg('line', { x1: 0, x2: W, y1: y(t), y2: y(t), stroke: 'var(--tint)', 'stroke-width': 1 })); s.appendChild(svg('text', { x: W, y: y(t) - 3, 'text-anchor': 'end', 'font-size': 10, fill: 'var(--textFaint)' }, t + '%')); }
-  if (rec.length > 1) {
-    var d = 'M' + rec[0].px + ' ' + rec[0].py;
-    for (var k = 1; k < rec.length; k++) { var a = rec[k - 1], b = rec[k], cx = (a.px + b.px) / 2; d += ' C' + cx + ' ' + a.py + ',' + cx + ' ' + b.py + ',' + b.px + ' ' + b.py; }
-    var base = y(min);
-    s.appendChild(svg('path', { d: d + ' L' + rec[rec.length - 1].px + ' ' + base + ' L' + rec[0].px + ' ' + base + ' Z', fill: 'var(--tintStrong)' }));
-    s.appendChild(svg('path', { d: d, fill: 'none', stroke: 'var(--accent)', 'stroke-width': 3, 'stroke-linecap': 'round' }));
-  }
-  if (n <= 31) rec.forEach(function (p) { s.appendChild(svg('circle', { cx: p.px, cy: p.py, r: 5, fill: 'var(--accent)', stroke: '#fff', 'stroke-width': 2 })); });
-  if (week) rec.forEach(function (p) { s.appendChild(svg('text', { x: p.px, y: p.py + 19, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: 'var(--ink)' }, String(p.v))); });
-  if (week) points.forEach(function (p, i) { s.appendChild(svg('text', { x: x(i), y: H + 14, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--ink)', opacity: p.value === null ? 0.45 : 1 }, weekday(p.day))); });
-  else { s.appendChild(svg('text', { x: 0, y: H + 14, 'font-size': 11, fill: 'var(--ink)' }, shortDay(points[0].day))); s.appendChild(svg('text', { x: W, y: H + 14, 'text-anchor': 'end', 'font-size': 11, fill: 'var(--ink)' }, shortDay(points[n - 1].day))); }
-  return s;
+function row2(left, right) { var r = el('div', null, 'two'); r.appendChild(el('span', left)); r.appendChild(el('span', right)); return r; }
+function bar(title, correct, total) { var b = el('div', null, 'bar'), tr = el('div', null, 'track'), i = el('i'); b.appendChild(row2(title, pct(correct, total) + ' · ' + correct + '/' + total)); i.style.width = total ? (correct * 100 / total) + '%' : '0%'; tr.appendChild(i); b.appendChild(tr); return b; }
+// 읽기 counts sentences, never how well they were read, as in the app (src/lib/dailyScores.js readBars and readCount; compared in
+// tests/parentPage.test.mjs). An older server sends no `reading`: then 7일 and 30일 are counted from the days, and 전체 has no number.
+var STEPS = ['초급', '중급', '고급']; // the app: src/lib/articleLevels.js ARTICLE_STEPS
+function readingOf(r, through) {
+  if (r.reading) return r.reading;
+  if (!r.scores) return null;
+  var rows = r.scores.rows.filter(function (d) { return d.day <= through; }).reverse(), sum = function (kind) { return rows.reduce(function (n, d) { return n + (d.reKind === kind ? d.reRead : 0); }, 0); };
+  return { sentences: sum('article'), passages: sum('questions'), weekly: false, bars: rows.map(function (d) { return { day: d.day, value: d.reRead || 0, done: DONE.read(d) }; }) };
 }
+function readCount(x) {
+  var old = !x.sentences && x.passages > 0, value = old ? x.passages : x.sentences;
+  return { value: value || null, unit: old ? '지문' : '문장', also: x.sentences && x.passages ? '+ 지문 ' + x.passages + '개' : '' };
+}
+// The levels of one day; one group without a name from an older server.
+function levelsOf(levels, kind, read, total, quiz, title) { return levels || (kind === 'article' || quiz ? [{ level: null, title: title || '', read: kind === 'article' ? read : 0, total: total, quiz: quiz }] : []); }
+// What was read on one day, each level together: its title, the sentences read and, when it was sent, the quiz (the app: ReadLevels.jsx).
+function readLevels(box, levels, passages) {
+  var line = function (b, name, text, part, all) { var tr = el('div', null, 'track'), i = el('i'); i.style.width = (all ? Math.min(100, 100 * part / all) : 0) + '%'; tr.appendChild(i); b.appendChild(row2(name, text)); b.appendChild(tr); };
+  if (passages) { var p = el('div', null, 'level'); line(p, '읽음', passages.total + '지문 중 ' + passages.read + '지문', passages.read, passages.total); box.appendChild(p); return; }
+  levels.forEach(function (v) {
+    var b = el('div', null, 'level'), q = v.quiz;
+    if (has(v.level)) b.appendChild(el('div', STEPS[v.level], 'step'));
+    if (v.title) b.appendChild(el('div', v.title, 'name'));
+    if (v.read > 0) line(b, '읽음', v.total + '문장 중 ' + v.read + '문장', v.read, v.total);
+    if (q) line(b, '이해 확인', pct(q.correct, q.total) + ' · ' + q.correct + '/' + q.total, q.correct, q.total);
+    box.appendChild(b);
+  });
+}
+function oneWeek(points) { return points.length > 0 && points.length <= 7 && (Date.parse(points[points.length - 1].day) - Date.parse(points[0].day)) / 86400000 < 7; }
+function chartWidth() { return Math.max(260, Math.min(600, ((document.querySelector && document.querySelector('main') || {}).clientWidth || 390) - 78)); }
+// Bars for the days of a period (for weeks in a long record). o: title, points [{ day, value, light }] (value null: no bar), ticks, unit, last, numbers (a
+// line of numbers under a week), legend
+function barChart(box, o) {
+  var points = o.points, n = points.length, W = mq && mq.matches ? 430 : chartWidth(), H = 140, PAD = 16, w = W - 34, slot = w / n, b = Math.max(3, Math.min(26, slot * 0.72)), m = Math.floor((n - 1) / 2), week = oneWeek(points), max = o.ticks[o.ticks.length - 1];
+  var x = function (i) { return slot * (i + 0.5); }, y = function (v) { return PAD + (H - 2 * PAD) * (1 - v / max); };
+  var head = el('div', o.title, 'sub2'); if (o.legend) { var row = el('div', null, 'chart-head'); row.appendChild(head); row.appendChild(o.legend); box.appendChild(row); } else box.appendChild(head);
+  var s = svg('svg', { 'class': 'line', viewBox: '0 0 ' + W + ' ' + (H + (week && o.numbers ? 36 : 20)), role: 'img', 'aria-label': o.label + ': ' + points.filter(function (p) { return has(p.value); }).map(function (p) { return md(p.day) + ' ' + p.value + o.unit; }).join(', ') });
+  o.ticks.forEach(function (t) { s.appendChild(svg('line', { x1: 0, x2: W, y1: y(t), y2: y(t), stroke: 'var(--border)', 'stroke-width': 1 })); s.appendChild(svg('text', { x: W, y: y(t) - 3, 'text-anchor': 'end', 'font-size': 10, fill: 'var(--textFaint)' }, t + (o.unit === '%' ? '%' : ''))); });
+  points.forEach(function (p, i) {
+    if (has(p.value)) { var top = Math.min(y(p.value), y(0) - 2), k = Math.min(5, b / 3, y(0) - top), l = x(i) - b / 2; s.appendChild(svg('path', { d: 'M' + l + ' ' + y(0) + 'V' + (top + k) + 'q0 ' + -k + ' ' + k + ' ' + -k + 'h' + (b - 2 * k) + 'q' + k + ' 0 ' + k + ' ' + k + 'V' + y(0) + 'Z', fill: p.light ? 'var(--accentLight)' : 'var(--accent)' })); }
+    if (!week) return;
+    var dim = has(p.value) ? 1 : 0.45; s.appendChild(svg('text', { x: x(i), y: H + 13, 'text-anchor': 'middle', 'font-size': 12, fill: 'var(--ink)', opacity: dim }, weekday(p.day)));
+    if (o.numbers) s.appendChild(svg('text', { x: x(i), y: H + 30, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--textMuted)', opacity: dim }, has(p.value) ? String(p.value) : '–'));
+  });
+  if (!week) [[0, 'start', points[0].day], [x(m), 'middle', points[m].day], [w, 'end', o.last || points[n - 1].day]].forEach(function (e) { s.appendChild(svg('text', { x: e[0], y: H + 13, 'text-anchor': e[1], 'font-size': 11, fill: 'var(--ink)' }, dot(e[2]))); });
+  box.appendChild(s);
+}
+// The lines of a chart that counts things: up to four round steps. The app: src/lib/chartScale.js countTicks, compared in tests/parentPage.test.mjs.
+function countTicks(max) {
+  var step = 1; for (var i = 0; step * 4 < max; i++) step = [1, 2, 5][(i + 1) % 3] * Math.pow(10, Math.floor((i + 1) / 3));
+  var ticks = [0]; while (ticks[ticks.length - 1] < Math.max(max, 1)) ticks.push(ticks[ticks.length - 1] + step);
+  return ticks;
+}
+// The sentences read each day, all levels together: dark when the day's reading was finished, light when not; one colour for weeks (ReadBars in the app).
+function readBars(box, reading, last) {
+  if (!reading) { box.appendChild(el('div', '읽은 기록을 지금은 보여 드릴 수 없어요. 잠시 후 다시 열어 주세요.', 'empty')); return; }
+  var bars = reading.bars, most = Math.max.apply(null, bars.map(function (b) { return b.value; })), lg = null;
+  if (!most) { box.appendChild(el('div', '아직 소리 내어 읽은 기록이 없어요.', 'empty')); return; }
+  if (!reading.weekly) { lg = el('div', null, 'legend key'); lg.appendChild(swatch('끝낸 날', 'var(--accent)')); lg.appendChild(swatch('덜 읽은 날', 'var(--accentLight)')); }
+  var what = reading.sentences && reading.passages ? '읽은 양' : reading.passages ? '읽은 지문' : '읽은 문장', title = (reading.weekly ? '주별 ' : '날짜별 ') + what;
+  barChart(box, { title: title, label: title, points: bars.map(function (b) { return { day: b.day, value: b.value || null, light: b.done === false }; }), ticks: countTicks(most), unit: '', last: last, numbers: true, legend: lg });
+}
+// The article quizzes of the period, a bar for each level; nothing when there was none.
+function quizBars(box, list) { if (!list || !list.length) return; box.appendChild(el('div', '이해 확인', 'sub2')); list.forEach(function (q) { box.appendChild(bar(STEPS[q.level] || '독해', q.correct, q.total)); }); }
+// The share of right answers, one bar a day (a week in a long record), on the whole scale of 0 to 100%, as in the app (DayRates).
+function dayRates(box, r) {
+  var weekly = r.solvePoints.length < (r.counted || r.days);
+  barChart(box, { title: weekly ? '주별' : '날짜별', label: weekly ? '주별 정답률' : '날짜별 정답률', points: r.solvePoints, ticks: [0, 20, 40, 60, 80, 100], unit: '%', last: r.last });
+}
+function swatch(text, color) { var s = el('span'), i = el('i'); i.style.background = color; s.appendChild(i); s.appendChild(document.createTextNode(text)); return s; }
 function stackedBars(w) {
-  var wrap = el('div'), lg = el('div', null, 'legend'), l1 = el('span'), l2 = el('span'), sw1 = el('i'), sw2 = el('i');
-  sw1.style.background = 'var(--accent)'; sw2.style.background = 'var(--accentLight)';
-  l1.appendChild(sw1); l1.appendChild(document.createTextNode('공부한 단어 ' + comma(w.totals.studied))); l2.appendChild(sw2); l2.appendChild(document.createTextNode('아는 단어 ' + comma(w.totals.known)));
-  lg.appendChild(l1); lg.appendChild(l2); wrap.appendChild(lg);
+  var wrap = el('div'), lg = el('div', null, 'legend');
+  lg.appendChild(swatch('공부한 단어 ' + comma(w.totals.studied), 'var(--accent)')); lg.appendChild(swatch('아는 단어 ' + comma(w.totals.known), 'var(--accentLight)')); wrap.appendChild(lg);
   var plot = el('div', null, 'stack'), unit = 130 / w.max;
   w.bars.forEach(function (b) {
     var slot = el('div', null, 'slot'), bar = el('div', null, 'b'), total = b.studied + b.known;
@@ -112,146 +170,210 @@ function stackedBars(w) {
     if (b.studied > 0) { var s = el('div'); s.style.flex = b.studied; s.style.background = 'var(--accent)'; bar.appendChild(s); }
     slot.appendChild(bar); plot.appendChild(slot);
   });
-  // a thin dashed line at 5 words (the daily Studied target) shows the size of each bar
+  // a thin dashed line at 5 words (the day's share of new words) shows the size of each bar
   var goal = el('div', null, 'goal'); goal.style.bottom = (5 * unit) + 'px'; goal.appendChild(el('span', '5')); plot.appendChild(goal);
   wrap.appendChild(plot);
-  var ax = el('div', null, 'axisx' + (w.bars.length <= 7 ? '' : ' ends'));
-  if (w.bars.length <= 7) w.bars.forEach(function (b) { ax.appendChild(el('span', weekday(b.day))); }); else { ax.appendChild(el('span', shortDay(w.bars[0].day))); ax.appendChild(el('span', shortDay(w.bars[w.bars.length - 1].day))); }
+  var week = oneWeek(w.bars), ax = el('div', null, 'axisx beside' + (week ? '' : ' ends'));
+  if (week) w.bars.forEach(function (b) { ax.appendChild(el('span', weekday(b.day))); }); else { ax.appendChild(el('span', dot(w.bars[0].day))); ax.appendChild(el('span', dot(w.bars[w.bars.length - 1].day))); }
   wrap.appendChild(ax); return wrap;
 }
-function metric(title, value, unit, wide, sub) { var m = el('div', null, 'metric' + (wide ? ' wide' : '')); m.appendChild(typeof title === 'string' ? el('div', title, 'n') : line([title], 'n')); if (sub) m.appendChild(el('div', sub, 'n')); var b = el('div', value, 'big'); if (unit) b.appendChild(el('small', unit)); m.appendChild(b); return m; }
-var shown = 7, mq = window.matchMedia ? window.matchMedia('(min-width:760px)') : null;
+// How far each box of 오늘 is filled (0 to 1), the same as in the app: src/lib/todayReport.js partFill, compared in tests/partFill.test.mjs.
+function partFill(t) {
+  function share(band, value) { return band === 'full' ? 1 : value >= 1 ? 0.95 : Math.max(0, value || 0); }
+  var r = t.read, w = t.words;
+  return { read: r.read ? share(t.bands.read, r.total ? r.read / r.total : 0) : 0, solve: t.solve.submitted ? 1 : 0, words: w.total ? share(t.bands.words, Math.max((w.total - w.known) / 5, w.known / 10)) : 0 };
+}
+// One box, four lines on every tab: the part, the number, what the number is, how much was done.
+function metric(title, value, what, detail, fill) {
+  var m = el('div', null, 'metric'), n = el('div', title, 'n'); m.dataset.part = title;
+  if (fill !== undefined) { m.className = 'metric open'; m.style.setProperty('--done', fill * 100 + '%'); m.dataset.state = fill === 1 ? '끝냈어요' : detail === '아직이에요' ? '' : '아직 다 끝내지 않았어요'; }
+  m.appendChild(n); m.appendChild(el('div', value, 'big')); m.appendChild(el('div', what, 'what')); m.appendChild(el('div', detail || '\u00a0', 'n' + (detail && detail.length > 12 ? ' long' : ''))); return m;
+}
+// The boxes at the top lead to the card of the same name, as in the app. A box without a card (no records) stays plain text.
+function linkBoxes(app) {
+  var cards = {}; app.querySelectorAll('.card h2').forEach(function (h) { cards[h.dataset.title || h.textContent] = h; });
+  // The period above the boxes leads to the card of the days; 오늘 and 전체 have no such card.
+  var daily = cards['날짜별 기록'], days = app.querySelector('.top .days');
+  if (daily) { var p = el('button', days.textContent, 'days'); p.type = 'button'; p.onclick = function () { goTo(daily); }; days.replaceWith(p); }
+  app.querySelectorAll('.metric').forEach(function (m) {
+    var h = cards[m.dataset.part]; if (!h) return;
+    var b = el('button', null, m.className); b.type = 'button'; b.dataset.part = m.dataset.part; b.style.cssText = m.style.cssText; if (m.dataset.state) b.setAttribute('aria-label', [].map.call(m.children, function (x) { return x.textContent.trim(); }).concat(m.dataset.state).join(', ')); while (m.firstChild) b.appendChild(m.firstChild);
+    b.onclick = function () { goTo(h); }; m.replaceWith(b);
+  });
+}
+function still() { return window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches; }
+function goTo(h) {
+  var c = h.parentNode.parentNode, r = c.getBoundingClientRect();
+  if (r.top < 0 || r.bottom > window.innerHeight) c.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'start' }); // a card in full view stays where it is
+  h.tabIndex = -1; h.focus({ preventScroll: true }); // a screen reader goes on from the card
+  c.classList.add('flash'); setTimeout(function () { c.classList.remove('flash'); }, 1400);
+}
+function boxes(list) { var b = el('div', null, 'metrics'); list.forEach(function (m) { if (m) b.appendChild(m); }); return b; }
+// The page opens on 오늘, as the app's report does; on 7일 when an older server sends no 오늘.
+var shown = 'today', mq = window.matchMedia ? window.matchMedia('(min-width:760px)') : null;
 // The card layout (two columns on wide screens) is built in JavaScript, so it is rebuilt when the window crosses the width limit.
 if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (data) render(shown); });
-function render(period) {
-  shown = period;
-  var r = data.reports[period], app = $('app'); app.textContent = '';
-  var course = data.course || {}; applyTheme(course.id); var parts = partsOf(course.id);
-  var top = el('div', null, 'top'), img = el('img'); img.src = '/5language/images/dujieji-192.png'; img.alt = ''; top.appendChild(img);
-  var tt = el('div', null, 't'); // Parents read Korean: the course name is shown with 급 (the app writes HSK 1级; the server sends the app's name).
-  tt.appendChild(el('h1', '5中文 · ' + String(course.name || course.shortName || '').replace(/级/g, '급')));
-  var gen = new Date(data.generatedAt), z = function (n) { return String(n).padStart(2, '0'); };
-  tt.appendChild(el('div', (data.student ? '학생 ' + data.student + ' · ' : '') + gen.getFullYear() + '.' + z(gen.getMonth() + 1) + '.' + z(gen.getDate()) + ' ' + z(gen.getHours()) + ':' + z(gen.getMinutes()), 'sub'));
-  top.appendChild(tt); app.appendChild(top);
+// The server from before app 1.1.0 does not say what was read: those were the passages of the questions.
+function olderAnswer(j) { if (!j.todayPart) Object.keys(j.reports).forEach(function (k) { ((j.reports[k].scores || {}).rows || []).forEach(function (d) { if (!d.reKind && d.reRead) d.reKind = 'questions'; }); }); return j; }
+// 오늘 and 전체 come from the server since app 1.1.0; without them (an older server) only 7일 and 30일 are shown.
+function tabList() { return (data.todayPart ? ['today'] : []).concat([7, 30], 'all' in data ? ['all'] : []); }
+function render(tab) {
+  if (tab === 'today' && !data.todayPart) tab = 7;
+  shown = tab;
+  var app = $('app'), course = data.course || {}, through = data.through || data.today, r = tab === 'today' ? null : tab === 'all' ? data.all : data.reports[tab]; app.textContent = ''; applyTheme(course.id); P = partsOf(); KO = {}; KO[P.read] = '소리 내어 읽기'; KO[P.solve] = '문제 풀이'; KO[P.memorize] = '단어 외우기';
+  var none = tab !== 'today' && (!r || r.counted === 0), level = (data.all || data.reports[7]).level;
   var tabs = el('div', null, 'tabs');
-  [7, 30].forEach(function (p) { var b = el('button', '최근 ' + p + '일'); b.appendChild(el('small', shortDay(data.reports[p].tabFirst || data.reports[p].rangeFirst) + ' ~ ' + shortDay(data.through || data.today))); if (p === period) b.className = 'on'; b.onclick = function () { render(p); }; tabs.appendChild(b); });
-  app.appendChild(tabs);
-  var t = r.totals, all = { correct: t.new.correct + t.review.correct + t.sample.correct, total: t.new.total + t.review.total + t.sample.total };
-  // Every box answers one question: how much did I do, what is my level, how accurate was reading, how many questions right, how many words known.
-  var passages = r.readAloud && r.readAloud.read ? r.readAloud.read : 0, known = r.words ? r.words.totals.known : 0, studied = r.words ? r.words.totals.studied : 0;
-  var boxes = el('div', null, 'metrics');
-  function box(cls, title, value, unit, detail, sub) { var m = metric(title, value, unit, false, sub); m.className += ' ' + cls; if (detail) m.appendChild(el('div', detail, 'n')); boxes.appendChild(m); }
-  // First box: CR (the average daily completion, same as Period Avg below) and how many days had at least one thing done.
-  var through = data.through || data.today, cr = r.scores && r.scores.average ? r.scores.average.days : 0;
-  // No study before today yet (the server sends no period average): say so instead of a one-day range at 0%.
-  if (r.scores && r.scores.average) box('d', shortDay(r.rangeFirst) + ' ~ ' + shortDay(through), p0(cr), null, (r.practiced != null ? r.practiced : 0) + ' / ' + r.days + '일 학습');
-  else box('d', '기록 없음', '—', null, '어제까지의 기록이 아직 없어요');
-  box('l', zh('阶段', 'jiē duàn'), r.level != null ? Number(r.level).toFixed(1) : '—', null, null, '단계');
-  box('r', parts.read(), r.readAloud && r.readAloud.score != null ? r.readAloud.score + '%' : '—', null, passages ? '글 ' + passages + '개' : '', '소리 내어 읽기');
-  box('s', parts.solve(), pct(all.correct, all.total), null, all.total ? all.correct + ' / ' + all.total : '', '문제 풀이');
-  box('m', parts.memorize(), r.memorize && known + studied ? pct(known, known + studied) : '—', null, r.memorize && known + studied ? known + ' / ' + (known + studied) : '', '단어 외우기');
-  app.appendChild(boxes);
-
-  // Reading passage
-  var reading = card([parts.read(), ' · 소리 내어 읽기']);
-  reading.appendChild(el('div', (r.readPoints.length < r.daily.length ? '주별' : '하루') + ' 평균 일치율' + (r.readAloud && r.readAloud.score != null ? ' · 평균 ' + r.readAloud.score + '%' : ''), 'note'));
-  if (r.readPoints.some(function (p) { return p.value !== null && p.value !== undefined; })) reading.appendChild(lineChart(r.readPoints)); else reading.appendChild(el('div', '아직 소리 내어 읽은 기록이 없어요.', 'empty'));
-  // Solving question
-  var solve = card([parts.solve(), ' · 문제 풀이']), hd = solve.firstChild; hd.className = ''; solve.removeChild(hd);
-  var head = el('div', null, 'head'), hl = el('div'); hl.appendChild(hd); var sm = el('div', null, 'sum'); sm.appendChild(el('b', pct(all.correct, all.total))); sm.appendChild(el('span', '(' + all.correct + ' / ' + all.total + ')')); head.appendChild(hl); head.appendChild(sm); solve.insertBefore(head, solve.firstChild);
-  solve.appendChild(el('div', '영역별 정답률', 'sub2'));
-  Object.keys(r.domains).forEach(function (k) { solve.appendChild(bar((course.domainLabels && course.domainLabels[k]) || k, r.domains[k].correct, r.domains[k].total)); });
-  solve.appendChild(el('div', '단계별 정답률', 'sub2'));
-  Object.keys(r.levels).forEach(function (k) { solve.appendChild(bar('阶段 ' + k, r.levels[k].correct, r.levels[k].total)); });
-  (r.evaluations || []).filter(function (e) { return e.before !== e.after; }).forEach(function (e) {
-    var ev = el('div', null, 'eval'); ev.appendChild(el('b', '단계 ' + Number(e.before).toFixed(1) + ' → ' + Number(e.after).toFixed(1)));
-    ev.appendChild(el('div', e.day + ' · ' + (e.type === 'chose' ? '직접 조정' : e.correct + '/30 (' + pct(e.correct, 30) + ') · ' + (e.after > e.before ? '단계 올라감' : '단계 내려감')), 'note')); solve.appendChild(ev);
+  tabList().forEach(function (p) {
+    var b = el('button', p === 'today' ? '今天' : p === 'all' ? '全部' : '最近' + p + '天');
+    b.appendChild(el('small', p === 'today' ? dot(data.today) : p === 'all' ? (data.all ? shortRange(data.all.rangeFirst, through) : '기록 없음') : shortRange(data.reports[p].tabFirst || data.reports[p].rangeFirst, through)));
+    if (p === tab) b.className = 'on'; b.onclick = function () { render(p); }; tabs.appendChild(b);
   });
-  // Memorizing words
+  app.appendChild(tabs);
+  var top = el('div', null, 'top'), img = el('img'), tt = el('div', null, 't'), lv = el('div', null, 'lv'); img.src = LOGO; img.alt = ''; top.appendChild(img);
+  tt.appendChild(el('h1', '5中文 · ' + String(course.name || course.shortName || '').replace(/级/g, '급')));
+  tt.appendChild(el('div', tab === 'today' || none ? range(data.today, data.today) : range(r.rangeFirst, through), 'days')); top.appendChild(tt);
+  lv.appendChild(el('span', '等级')); lv.appendChild(el('b', has(level) ? Number(level).toFixed(1) : '—')); top.appendChild(lv); app.appendChild(top);
+  if (tab === 'today') renderToday(app, data.todayPart); else if (none) { app.appendChild(boxes([metric(P.read, '—', '문장'), metric(P.solve, '—', '정답률'), metric(P.memorize, '—', '단어')])); app.appendChild(emptyCard('아직 학습 기록이 없어요', '첫 학습을 하면 여기에 하루하루 쌓여요. 오늘 조금만 시작해도 충분해요.')); } else renderPeriod(app, r, tab);
+  linkBoxes(app);
+  var gen = new Date(data.generatedAt), z = function (n) { return String(n).padStart(2, '0'); };
+  app.appendChild(el('div', (data.student ? '학생 ' + data.student + ' · ' : '') + gen.getFullYear() + '.' + z(gen.getMonth() + 1) + '.' + z(gen.getDate()) + ' ' + z(gen.getHours()) + ':' + z(gen.getMinutes()) + ' 기준', 'foot'));
+}
+function emptyCard(title, text) { var c = el('div', null, 'card kind'); c.appendChild(el('b', title)); c.appendChild(el('div', text, 'note')); return c; }
+function renderToday(app, t) {
+  var b = t.bands, w = t.words, s = t.solve, read = t.read, unit = read.kind === 'questions' ? '지문' : '문장', fill = partFill(t), state = function (k) { return b[k] === 'none' ? '아직이에요' : '하는 중이에요'; };
+  var count = has(read.count) ? read.count : read.read, levels = levelsOf(read.levels, read.kind, read.read, read.total, read.quiz, read.title), begun = levels.filter(function (v) { return v.read > 0; });
+  // finished, or how far it is (the app: readProgress)
+  var progress = !read.read ? state('read') : b.read === 'full' ? '끝냈어요' : begun.length > 2 ? '글 ' + begun.length + '개' : begun.length > 1 ? begun.map(function (v) { return STEPS[v.level]; }).join(' + ') : read.total + unit + ' 중 ' + read.read;
+  app.appendChild(boxes([
+    metric(P.read, count ? comma(count) : '—', unit, progress, fill.read),
+    metric(P.solve, s.submitted ? pct(s.correct, s.total) : '—', '정답률', s.submitted ? s.total + '문제 중 ' + s.correct : state('solve'), fill.solve),
+    metric(P.memorize, w.total ? comma(w.total) : '—', '단어', w.total ? '아는 단어 ' + w.known : state('words'), fill.words)]));
+  var any = b.read !== 'none' || b.solve !== 'none' || b.words !== 'none' || read.korean || levels.length, k = t.streak;
+  if (k.count > 0) app.appendChild(el('div', k.lit ? k.count + '일 연속으로 공부하고 있어요' : '어제까지 ' + k.count + '일 연속으로 공부했어요', 'streak'));
+  if (!any) app.appendChild(el('div', '오늘은 아직 시작하지 않았어요. 시작하면 오늘 한 것이 여기에 바로 보여요.', 'note center'));
+  var c = card(P.read, count ? comma(count) : null, unit);
+  var trio = el('div', null, 'trio'), side = el('div'); // Read takes one half, Solve and Memorize the other
+  if (read.read || levels.length) readLevels(c, levels, read.kind === 'questions' ? { read: read.read, total: read.total } : null);
+  else c.appendChild(el('div', '아직 읽지 않았어요.', 'say'));
+  if (read.korean) { var l = el('div', null, 'title'); l.appendChild(el('i', '✓')); l.appendChild(el('span', read.korean + ' (한글)')); c.appendChild(l); }
+  if (b.read !== 'full') c.appendChild(el('div', P.read + '는 독해 글을 소리 내어 읽는 거예요. 눈으로만 읽으면 표시되지 않아요. 모든 문장을 소리 내어 읽으면 ' + P.read + '가 끝나요.', 'note')); // only while it is not finished
+  trio.appendChild(c);
+  c = card(P.solve, s.submitted ? pct(s.correct, s.total) : null, '(' + s.correct + ' / ' + s.total + ')');
+  if (s.submitted) {   // filled by the number correct, not question by question
+    var cells = el('div', null, 'cells'); for (var i = 0; i < s.total; i++) cells.appendChild(el('i', null, i < s.correct ? 'on' : '')); c.appendChild(cells);
+    c.appendChild(el('div', s.total + '문제 중 ' + s.correct + '문제를 맞혔어요.', 'say'));
+  } else c.appendChild(el('div', b.solve === 'part' ? '문제를 풀고 있어요. 제출하면 결과가 보여요.' : '아직 풀지 않았어요.', 'say'));
+  if (has(t.levelFrom)) { var ev = el('div', null, 'eval'); ev.appendChild(el('b', '等级 ' + Number(t.levelFrom).toFixed(1) + ' → ' + Number(t.level).toFixed(1))); c.appendChild(ev); }
+  side.appendChild(c);
+  c = card(P.memorize, w.total ? comma(w.total) : null, '단어');
+  c.appendChild(el('div', w.total ? '단어 ' + w.total + '개를 공부했어요.' + (w.known ? ' 그중 ' + w.known + '개는 아는 단어였어요.' : '') : '아직 외우지 않았어요.', 'say')); side.appendChild(c); trio.appendChild(side); app.appendChild(trio);
+  if (data.free) app.appendChild(el('div', '프리미엄을 준비하는 동안 무료로 볼 수 있어요.', 'note center free')); // seen through the server's switch, not by a premium account
+}
+function renderPeriod(app, r, tab) {
+  var t = r.totals, all = { correct: t.new.correct + t.review.correct + t.sample.correct, total: t.new.total + t.review.total + t.sample.total }, course = data.course || {};
+  var days = r.counted || r.days, f = r.finished, on = function (k) { return f ? days + '일 중 ' + f[k] + '일 끝냄' : ''; }, reading = readingOf(r, data.through || data.today), read = readCount(reading || {});
+  var words = tab === 'all' ? r.wordCount : r.words.totals.studied + r.words.totals.known;
+  app.appendChild(boxes([metric(P.read, read.value ? comma(read.value) : '—', read.unit, on('read')), metric(P.solve, pct(all.correct, all.total), '정답률', on('solve')),
+    r.memorize ? metric(P.memorize, words ? comma(words) : '—', '단어', on('words')) : null]));
+  // Read
+  var readCard = card(P.read, read.value ? comma(read.value) : '—', (read.unit + ' ' + read.also).trim()); readBars(readCard, reading, r.last); quizBars(readCard, r.quizzes);
+  // Solve; the skill names as the app shows them (K-Middle keeps short codes in the records)
+  var solve = card(P.solve, pct(all.correct, all.total), '(' + all.correct + ' / ' + all.total + ')');
+  solve.appendChild(el('div', '영역별', 'sub2'));
+  Object.keys(r.domains).forEach(function (k) { solve.appendChild(bar((course.domainLabels && course.domainLabels[k]) || k, r.domains[k].correct, r.domains[k].total)); });
+  var lv = Object.keys(r.levels), byLevel = el('div', '레벨별', 'sub2 ask-row'); solve.appendChild(byLevel);
+  if (data.levelUpdate) byLevel.appendChild(askButton('레벨이 바뀌는 방법', levelHelp, 'small'));
+  if (!lv.length && has(r.level)) solve.appendChild(bar('等级 ' + Math.floor(r.level), 0, 0));
+  lv.forEach(function (k) { solve.appendChild(bar('等级 ' + k, r.levels[k].correct, r.levels[k].total)); });
+  (r.evaluations || []).filter(function (e) { return e.before !== e.after; }).forEach(function (e) {
+    var ev = el('div', null, 'eval'); ev.appendChild(el('b', '等级 ' + Number(e.before).toFixed(1) + ' → ' + Number(e.after).toFixed(1)));
+    ev.appendChild(el('div', md(e.day) + ' · ' + (e.type === 'chose' ? '직접 바꿨어요' : '30문제 중 ' + e.correct + '문제 정답 · ' + (e.after > e.before ? '레벨이 올랐어요' : '알맞은 레벨로 맞췄어요')), 'note')); solve.appendChild(ev);
+  });
+  if (all.total && r.solvePoints) dayRates(solve, r); // an older server does not send the days
+  // Memorize
   var memo = null;
   if (r.memorize) {
-    memo = card([parts.memorize(), ' · 단어 외우기']);
-    // The rate at the right of the title with the words it comes from underneath: (known / (studied + known)).
-    if (known + studied > 0) {
-      var mh = memo.firstChild, mhead = el('div', null, 'head'), mleft = el('div'), msum = el('div', null, 'sum');
-      memo.removeChild(mh); mleft.appendChild(mh); msum.appendChild(el('b', pct(known, known + studied))); msum.appendChild(el('span', '(' + known + ' / (' + studied + ' + ' + known + '))'));
-      mhead.appendChild(mleft); mhead.appendChild(msum); memo.insertBefore(mhead, memo.firstChild);
-    }
-    if (r.words.empty) memo.appendChild(el('div', '아직 단어 기록이 없어요.', 'empty')); else memo.appendChild(stackedBars(r.words)); }
-  var wide = !!(mq && mq.matches);
-  if (wide) {
+    memo = card(P.memorize, tab !== 'all' && words ? comma(words) : null, '단어');
+    if (tab === 'all') {
+      var st = r.wordStatus, tr = el('div', null, 'split'), lg = el('div', null, 'legend mid');
+      memo.appendChild(row2((course.shortName || '') + ' 단어', comma(st.known + st.learning) + (st.total ? ' / ' + comma(st.total) : '')));
+      [['learning', '공부한 단어', 'var(--accent)'], ['known', '아는 단어', 'var(--accentLight)'], ['rest', '아직 안 본 단어', 'var(--border)']].forEach(function (p) { var v = st[p[0]] || 0, i = el('i'); if (p[0] === 'rest' && !st.total) return; i.style.flex = v; i.style.background = p[2]; if (v) tr.appendChild(i); lg.appendChild(swatch(p[1] + ' ' + comma(v), p[2])); });
+      memo.appendChild(tr); memo.appendChild(lg);
+    } else if (r.words.empty) memo.appendChild(el('div', '이 기간에 공부한 단어가 없어요.', 'empty')); else memo.appendChild(stackedBars(r.words));
+  }
+  if (mq && mq.matches) {
     var cols = el('div', null, 'cols'), left = el('div', null, 'col'), right = el('div', null, 'col');
-    left.appendChild(reading); if (memo) left.appendChild(memo); right.appendChild(solve); cols.appendChild(left); cols.appendChild(right); app.appendChild(cols);
-  } else { app.appendChild(reading); app.appendChild(solve); if (memo) app.appendChild(memo); }
-  var sc = scoreCard(r, parts); if (sc) app.appendChild(sc);
+    left.appendChild(readCard); if (memo) left.appendChild(memo); right.appendChild(solve); cols.appendChild(left); cols.appendChild(right); app.appendChild(cols);
+  } else { app.appendChild(readCard); app.appendChild(solve); if (memo) app.appendChild(memo); }
+  if (tab !== 'all') app.appendChild(dailyCard(r));
 }
-function p0(v) { return Math.round(v || 0) + '%'; }
-// One calculation line: abbreviation, "=" and what it stands for (an empty label continues the line above).
-function popup(title, lines, notes, sub) {
-  var old = $('pop'); if (old) old.remove();
-  var o = el('div'); o.id = 'pop'; var box = el('div', null, 'box'); box.appendChild(el('h3', title)); if (sub) box.appendChild(el('div', sub, 'note'));
-  // a { right: text } line sits under the line above at the right edge (the divisor of the 단어 formula)
-  lines.forEach(function (l) { if (l.right) { box.appendChild(el('div', l.right, 'eqr')); return; } var row = el('div', null, 'eq'); row.appendChild(el('b', l[0])); row.appendChild(el('i', '=')); row.appendChild(el('span', l[1])); box.appendChild(row); });
-  (notes || []).forEach(function (n) { box.appendChild(el('div', n, 'note')); });
-  var close = el('button', '닫기'); close.onclick = function () { o.remove(); }; box.appendChild(close);
-  o.onclick = function (e) { if (e.target === o) o.remove(); }; o.appendChild(box); document.body.appendChild(o);
-}
-// The 단어 row: "40% = 아는 단어 23 ÷" on one line, the divisor under it at the right edge.
-function wordsLines(rate, known, studied) { return known + studied ? [['단어', p0(rate) + ' = 아는 단어 ' + known + ' ÷'], { right: '(아는 단어 ' + known + ' + 공부한 단어 ' + studied + ')' }] : [['단어', p0(rate) + ' (단어 기록 없음)']]; }
-function dayPopup(d, isToday) {
-  var notes = [];
-  if (d.reReadable > 0 && d.reRead > 0 && d.parts.read === 0) notes.push('모든 글을 읽어야 완성률에 읽기가 들어가요.');
-  if (d.meKnown + d.meStudied > 0 && d.parts.words === 0) notes.push('그날의 단어를 끝내야 완성률에 단어가 들어가요.');
-  popup(tableDay(d.day) + (isToday ? ' (오늘)' : ''), [
-    ['완성률', p0(d.att)],
-    { right: '= 읽기 ' + d.parts.read + '% + 풀이 ' + d.parts.solve + '% + 단어 ' + d.parts.words + '%' },
-    ['읽기', d.reRead ? p0(d.re) + ' = 글 ' + d.reRead + '개의 일치율 평균' : p0(d.re) + ' (읽은 기록 없음)'],
-    ['풀이', d.soTotal ? p0(d.so) + ' = 정답 ' + d.soCorrect + ' ÷ 전체 문제 ' + d.soTotal : p0(d.so) + ' (푼 문제 없음)'],
-  ].concat(wordsLines(d.me, d.meKnown, d.meStudied)), notes);
-}
-// A number when there is data, "-" when there is none: a day with nothing at all (the period row: no record in the whole period).
-function dash(has, v) { return has ? String(Math.round(v || 0)) : '-'; }
-function scoreCard(r, parts) {
-  var s = r.scores; if (!s) return null;
-  var a = s.average, period = s.rows.length - 1, c = card([zh('每日记录', 'měi rì jì lù'), ' · 날짜별 기록 (%)']), t = el('table', null, 'dt'), h = el('tr');
-  [[zh('日期', 'rì qī'), '날짜'], [zh('完成率', 'wán chéng lǜ'), '완성률'], [parts.read(), '읽기'], [parts.solve(), '풀이'], [parts.memorize(), '단어']].forEach(function (x, i) { var th = line([x[0], ' '], i ? 'c' : null, 'th'), ko = el('span', x[1]); ko.style.fontWeight = '400'; th.appendChild(ko); h.appendChild(th); }); t.appendChild(h);
-  function cells(tr, d) {
-    var has = d.active; // any record that day: a number in every column (0 for what was not done); only an empty day shows dashes
-    [[has, d.att], [has, d.re], [has, d.so], [has, d.me]].forEach(function (x) { var v = dash(x[0], x[1]); tr.appendChild(el('td', v, 'n' + (v === '-' ? ' z' : ''))); });
+// A window over the page. days: { before, after }, the arrows beside the title that go to another day; the window then stays open.
+var popShut = null, popFrom = null;
+function popup(title, content, days) {
+  var again = !!popShut; if (popShut) popShut(true); else popFrom = document.activeElement;
+  var o = el('div'), box = el('div', null, 'box'), h = el('h3', title), from = popFrom; o.id = 'pop'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', title);
+  var arrows = [];
+  if (days) {
+    var hd = el('div', null, 'days'), arrow = function (text, label, go) { var b = el('button', text, 'arrow'); b.type = 'button'; b.setAttribute('aria-label', label); b.disabled = !go; b.onclick = go; arrows.push(b); return b; };
+    hd.appendChild(arrow('\u2039', '전날', days.before)); hd.appendChild(h); hd.appendChild(arrow('\u203a', '다음 날', days.after)); box.appendChild(hd);
+  } else box.appendChild(h);
+  var body = el('div', null, days ? 'body day' : 'body'); content.forEach(function (n) { body.appendChild(n); }); box.appendChild(body);
+  var close = el('button', '닫기', 'close'); close.type = 'button';
+  function shut(stay) { document.removeEventListener('keydown', key); o.remove(); popShut = null; if (stay !== true && from && from.focus) from.focus({ preventScroll: true }); }
+  function key(e) {
+    if (e.key === 'Escape') shut();
+    if (days && e.key === 'ArrowLeft' && days.before) days.before(); else if (days && e.key === 'ArrowRight' && days.after) days.after();
+    if (e.key === 'Tab') { var all = [].filter.call(box.querySelectorAll('button'), function (b) { return !b.disabled; }), at = all.indexOf(document.activeElement); e.preventDefault(); all[(at + (e.shiftKey ? all.length - 1 : 1)) % all.length].focus(); }
   }
-  s.rows.forEach(function (d, i) {
-    var tr = el('tr', null, 'click' + (i === 0 ? ' today' : '')); tr.appendChild(el('td', tableDay(d.day)));
-    cells(tr, d);
-    tr.onclick = function () { dayPopup(d, i === 0); }; t.appendChild(tr);
+  popShut = shut; document.addEventListener('keydown', key); close.onclick = shut; box.appendChild(close);
+  o.onclick = function (e) { if (e.target === o) shut(); }; o.appendChild(box); document.body.appendChild(o);
+  var to = again && days && days.focus !== undefined && !arrows[days.focus].disabled ? arrows[days.focus] : close; to.focus({ preventScroll: true });
+}
+function eq(name, text) { var row = el('div', null, 'eq'); row.appendChild(el('b', name)); row.appendChild(el('span', text)); return row; }
+function note(text) { return el('div', text, 'note'); }
+function askButton(label, open, cls) { var b = el('button', '?', 'ask' + (cls ? ' ' + cls : '')); b.type = 'button'; b.setAttribute('aria-label', label); b.onclick = open; return b; }
+// Finished, by the same rule as the app: the whole text read aloud, the questions submitted, the day's words done.
+var DONE = { read: function (d) { return d.parts.read > 0 && d.reCount > 0; }, solve: function (d) { return d.parts.solve > 0; }, words: function (d) { return d.parts.words > 0; } };
+function wordsText(known, studied) { return known + studied ? (known + studied) + '개 (공부한 단어 ' + studied + ', 아는 단어 ' + known + ')' : '없음'; }
+function dayWindow(rows, i, focus) {
+  var d = rows[i], article = d.reKind === 'article', out = [];
+  var old = d.reKind === 'questions', levels = levelsOf(d.reLevels, d.reKind, d.reRead, d.reReadable, d.reQuiz), count = old ? d.reRead : has(d.reSentences) ? d.reSentences : d.reRead;
+  out.push(eq(P.read, count ? count + (old ? '지문' : '문장') : '없음'));
+  if (levels.length || old) { var group = el('div', null, 'levels'); readLevels(group, levels, old ? { read: d.reRead, total: d.reReadable } : null); out.push(group); }
+  out.push(eq(P.solve, d.soTotal ? p0(d.so) + ' (' + d.soTotal + '문제 중 ' + d.soCorrect + '문제 정답)' : '없음')); out.push(eq(P.memorize, wordsText(d.meKnown, d.meStudied)));
+  if (d.reRead > 0 && !DONE.read(d)) out.push(note(P.read + '는 ' + (article ? '모든 문장' : '모든 지문') + '을 소리 내어 읽으면 끝나요.'));
+  if (d.meKnown + d.meStudied > 0 && !DONE.words(d)) out.push(note(P.memorize + '는 새 단어 5개를 공부하거나 아는 단어가 10개면 끝나요.'));
+  popup(md(d.day) + '(' + weekday(d.day) + ')' + (d.day === data.today ? ' 今天' : ''), out, { focus: focus, before: i > 0 ? function () { dayWindow(rows, i - 1, 0); } : null, after: i < rows.length - 1 ? function () { dayWindow(rows, i + 1, 1); } : null });
+}
+// The ? at the right end of the 날짜별 기록 title: when a day counts as finished. The app has the same window (src/components/FinishedHelp.jsx).
+function ruleHelp(memorize) {
+  popup('끝낸 날', [note('진한 색이 끝낸 것이에요.')].concat([[P.read, '글 전체를 소리 내어 읽기'], [P.solve, '문제 제출하기'], [P.memorize, '단어 5개 공부 또는 10개 이미 앎']].slice(0, memorize ? 3 : 2).map(function (l) { return eq(l[0], l[1]); }), [note('날짜를 누르면 그날 자세히 볼 수 있어요.')]));
+}
+// The ? beside 레벨별: how many questions are left until the level is worked out again, and what each result does. The app: src/components/LevelHelp.jsx.
+function levelHelp() { // the rate so far is rounded down, so 79.6% is not shown as the 80% of the first row
+  var u = data.levelUpdate, change = function (v) { return v ? '等级 ' + (v > 0 ? '+' : '−') + Math.abs(v).toFixed(1) : '그대로'; }, high = 100 * data.levelUpdate.upAt / data.levelUpdate.size, low = 100 * data.levelUpdate.stayAt / data.levelUpdate.size, tr = el('div', null, 'track tall'), i = el('i'); i.style.width = 100 * u.answered / u.size + '%'; tr.appendChild(i); tr.setAttribute('role', 'img'); tr.setAttribute('aria-label', u.size + '문제 중 ' + u.answered + '문제를 풀었어요');
+  popup('레벨이 바뀌는 방법', [el('div', u.left + '문제를 더 풀면 새로 정해져요', 'say'), tr].concat(u.answered ? el('div', '지금까지 정답률 ' + Math.floor(100 * u.correct / u.answered) + '% (' + u.answered + '문제 중 ' + u.correct + '개)', 'say strong') : [], el('div', u.size + '문제를 다 풀었을 때', 'sub2'),
+    [[high + '% 이상', u.upAt + '개 이상', u.up], [low + '~' + (high - 1) + '%', u.stayAt + '~' + (u.upAt - 1) + '개', 0], [low + '% 미만', u.stayAt - 1 + '개 이하', u.down]].map(function (l) { var row = el('div', null, 'rule'); var name = el('span', l[0] + ' '); name.appendChild(el('small', '(' + u.size + '문제 중 ' + l[1] + ')')); row.appendChild(name); row.appendChild(el('b', change(l[2]))); return row; }), [note('복습 문제는 세지 않아요.')]));
+}
+// 날짜별 기록: did the learner finish each part, day by day. One bar a day in pieces, 읽기, 풀기 and 외우기 from the top: dark when the part was
+// finished, pale when not. At the end of each row the finished days, the numbers of the boxes at the top. As in the app (DailyPractice.jsx).
+function dailyCard(r) {
+  var through = data.through || data.today, rows = r.scores.rows.filter(function (d) { return d.day <= through; }).reverse(), n = rows.length, parts = [[P.read, 'read'], [P.solve, 'solve'], [P.memorize, 'words']].slice(0, r.memorize ? 3 : 2);
+  var count = parts.map(function (p) { return r.finished ? r.finished[p[1]] : rows.filter(DONE[p[1]]).length; }), c = card('날짜별 기록'), head = c.firstChild; head.className = 'head beside';
+  var sum = el('span', count.reduce(function (a, b) { return a + b; }, 0) + ' / ' + n * parts.length, 'count'); sum.setAttribute('aria-label', '모두 ' + n * parts.length + '개 중 ' + sum.textContent.split(' ')[0] + '개 끝냄'); head.appendChild(sum); head.appendChild(askButton('끝낸 날 설명', function () { ruleHelp(r.memorize); }));
+  var g = el('div', null, 'prac'), names = el('div', null, 'names'), mid = el('div', null, 'mid'), ends = el('div', null, 'names ends'), bars = el('div', null, 'pbars');
+  parts.forEach(function (p, k) { names.appendChild(el('div', p[0])); var e = el('div', String(count[k])); e.setAttribute('aria-label', p[0] + ' ' + count[k] + '일 끝냄'); ends.appendChild(e); });
+  rows.forEach(function (d, i) {
+    var b = el('button', null, 'pday'); b.type = 'button'; b.setAttribute('aria-label', md(d.day) + '(' + weekday(d.day) + '): ' + parts.map(function (p) { return p[0] + (DONE[p[1]](d) ? ' 끝냄' : ' 끝내지 않음'); }).join(', '));
+    parts.forEach(function (p) { b.appendChild(el('i', null, DONE[p[1]](d) ? 'on' : '')); }); b.onclick = function () { dayWindow(rows, i); }; bars.appendChild(b);
   });
-  if (a) {
-    var hasData = s.rows.slice(1).some(function (d) { return d.active; });
-    var rangeText = shortDay(r.rangeFirst) + ' ~ ' + shortDay(data.through || data.today);
-    // The end of the table, each part under its column: the accuracy (the results of the period), then the period average of the
-    // completion (the day completions added up, divided by the days of the period). Tapping a row explains the numbers.
-    var total = s.rows.slice(1).reduce(function (sum, d) { return sum + (d.att || 0); }, 0);
-    function endRow(cls, label, parts4, bold) {
-      var tr = el('tr', null, 'click avg ' + cls); tr.appendChild(el('td', label));
-      parts4.forEach(function (text, i) { tr.appendChild(el('td', text, 'n' + (bold.indexOf(i) >= 0 ? '' : ' w'))); });
-      tr.onclick = function () {
-        popup('기간 평균', [
-          ['완성률', p0(a.days) + ' = ' + Math.round(total) + ' ÷ ' + period + '일'],
-          ['읽기', a.reCount ? p0(a.re) + ' = 글 ' + a.reCount + '개의 일치율 평균' : p0(a.re) + ' (읽은 기록 없음)'],
-          ['풀이', a.soTotal ? p0(a.so) + ' = 정답 ' + a.soCorrect + ' ÷ 전체 문제 ' + a.soTotal : p0(a.so) + ' (푼 문제 없음)'],
-        ].concat(wordsLines(a.me, a.meKnown, a.meStudied)),
-          ['완성률은 기간 일수의 평균이고, 정확도는 학습 결과의 평균입니다.'], rangeText + ' · ' + period + '일 · 오늘 제외');
-      };
-      t.appendChild(tr);
-    }
-    function pctCell(v) { return hasData ? Math.round(v || 0) + '%' : '-'; }
-    endRow('acc', '정확도 평균', ['', pctCell(a.re), pctCell(a.so), pctCell(a.me)], [1, 2, 3]);
-    endRow('per', '기간 평균', [hasData ? String(Math.round(total)) : '-', '/ ' + period + '天', hasData ? '= ' + Math.round(a.days) + '%' : '-', ''], [0, 2]);
-  }
-  c.appendChild(t); return c;
+  var week = oneWeek(rows), ax = el('div', null, 'axisx' + (week ? '' : ' ends'));
+  if (week) rows.forEach(function (d) { ax.appendChild(el('span', weekday(d.day))); }); else [rows[0], rows[Math.floor((n - 1) / 2)], rows[n - 1]].forEach(function (d) { ax.appendChild(el('span', dot(d.day))); });
+  mid.appendChild(bars); mid.appendChild(ax); g.appendChild(names); g.appendChild(mid); g.appendChild(ends); c.appendChild(g); return c;
 }
 function fail(text, retry) {
   var m = $('msg'); m.textContent = text; m.hidden = false; $('app').hidden = true;
-  if (retry) { var b = el('button', '다시 시도'); b.style.cssText = 'display:block;margin:16px auto 0;padding:10px 20px;border:0;border-radius:10px;background:var(--ink);color:#fff;font-weight:700;font-size:15px'; b.onclick = load; m.appendChild(b); }
+  if (retry) { var b = el('button', '다시 시도'); b.style.cssText = 'display:block;margin:16px auto 0;padding:10px 20px;border:0;border-radius:10px;background:var(--accentStrong);color:#fff;font-weight:700;font-size:15px'; b.onclick = load; m.appendChild(b); }
 }
 var KEY = 'parentToken';
 function readToken() {
@@ -262,18 +384,18 @@ function readToken() {
 }
 function load() {
   var token = readToken();
-  $('msg').textContent = '리포트를 불러오는 중입니다…'; $('msg').hidden = false; $('app').hidden = true;
-  if (!token) { fail('링크 주소가 없습니다. 받으신 링크를 그대로 열어 주세요.'); return; }
-  if (!/^[A-Za-z0-9_-]{22}$/.test(token)) { try { sessionStorage.removeItem(KEY); } catch (e) {} fail('유효하지 않은 링크입니다.'); return; }
+  $('msg').textContent = '리포트를 불러오고 있어요…'; $('msg').hidden = false; $('app').hidden = true;
+  if (!token) { fail('링크 주소가 없어요. 받으신 링크를 그대로 열어 주세요.'); return; }
+  if (!/^[A-Za-z0-9_-]{22}$/.test(token)) { try { sessionStorage.removeItem(KEY); } catch (e) {} fail('맞지 않는 링크예요. 받으신 링크를 다시 확인해 주세요.'); return; }
   fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token: token }), referrerPolicy: 'no-referrer' })
     .then(function (res) { if (res.status === 404) throw new Error('gone'); if (!res.ok) throw new Error('fail'); return res.json(); })
     .then(function (j) {
-      data = j; render(7);
+      data = olderAnswer(j); render(shown);
       $('msg').hidden = true; $('app').hidden = false;
     })
     .catch(function (e) {
-      if (e.message === 'gone') { try { sessionStorage.removeItem(KEY); } catch (x) {} fail('이 링크는 더 이상 사용할 수 없습니다. 공유가 중단되었거나 만료되었습니다.'); }
-      else fail('리포트를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.', true);
+      if (e.message === 'gone') { try { sessionStorage.removeItem(KEY); } catch (x) {} fail('이 링크는 더 이상 쓸 수 없어요. 공유가 중단되었거나 만료되었어요.'); }
+      else fail('리포트를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', true);
     });
 }
 window.addEventListener('hashchange', function () { if (location.hash) load(); });
